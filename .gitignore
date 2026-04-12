@@ -9,3 +9,6 @@ data/
 eval_pass_*/
 migrated_files/
 _docs/
+
+# Claude Code worktree and session data
+.claude/
