@@ -1,0 +1,14 @@
+{
+  "total_evaluated": 50,
+  "total_passed_failure": 39,
+  "total_failed_failure": 11,
+  "failure_mode_counts": {
+    "incomplete_answer": 8,
+    "safety_violations": 0,
+    "unrealistic_tools": 0,
+    "overcomplicated_solution": 2,
+    "missing_context": 7,
+    "poor_quality_tips": 4
+  },
+  "evaluation_errors": 0
+}

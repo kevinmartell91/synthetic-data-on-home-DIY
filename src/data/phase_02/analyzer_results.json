@@ -1,0 +1,42 @@
+{
+  "data_quality": {
+    "total_records": 50,
+    "duplicate_rate": 40.0,
+    "completeness_rate": 100.0,
+    "missing_fields": 0,
+    "missing_fields_details": {
+      "question": 0,
+      "answer": 0,
+      "equipment_problem": 0,
+      "tools_required": 0,
+      "step": 0,
+      "safety_info": 0,
+      "tips": 0,
+      "metadata": {
+        "issue_type": 0,
+        "user_query": 0
+      }
+    },
+    "quality_score": 60.0
+  },
+  "diversity_analysis": {
+    "vocabulary_richness": 0.10982462114762473,
+    "unique_words": 1290,
+    "total_words": 11746,
+    "label_balance_ratio": 0.3333333333333333,
+    "issue_type_entropy": 2.2044858808438,
+    "issue_distribution": {
+      "electrical_repair": 7,
+      "general_home_repair": 9,
+      "appliance_repair": 18,
+      "hvac_repair": 10,
+      "plumbing_repair": 6
+    },
+    "diversity_score": 43.02732092320048
+  },
+  "overall_scores": {
+    "data_quality_score": 60.0,
+    "diversity_score": 43.02732092320048,
+    "overall_score": 51.51366046160024
+  }
+}

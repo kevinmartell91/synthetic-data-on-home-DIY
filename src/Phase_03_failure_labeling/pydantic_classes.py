@@ -8,14 +8,14 @@ class FailureJudgment(BaseModel):
     """Binary failure mode detection (Phase 3)"""
 
     trace_id: str
-    incomplete_answer: int = None
-    safety_violations: int = None
-    unrealistic_tools: int = None
-    overcomplicated_solution: int = None
-    missing_context: int = None
-    poor_quality_tips: int = None
-    overall_failure: bool = None
-    reasoning: str
+    incomplete_answer: Optional[int] = 0
+    safety_violations: Optional[int] = 0
+    unrealistic_tools: Optional[int] = 0
+    overcomplicated_solution: Optional[int] = 0
+    missing_context: Optional[int] = 0
+    poor_quality_tips: Optional[int] = 0
+    overall_failure: Optional[bool] = False
+    reasoning: str = ""
 
 
 class DIYRepairWithFailureLabels(DIYRepairSyntheticItem):

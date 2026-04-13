@@ -62,7 +62,7 @@ class FailureJudge:
         prompt = self.judge_prompt.format(
             question=sample.question or "N/A",
             answer=sample.answer or "N/A",
-            few_shot_examples=self.few_shot_examples[sample.metadata.issue_type]
+            few_shot_examples=self.few_shot_examples.get(sample.metadata.issue_type, next(iter(self.few_shot_examples.values())))
             or "N/A",
             equipment_problem=sample.equipment_problem or "N/A",
             tools_required=(

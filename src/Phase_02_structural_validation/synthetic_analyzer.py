@@ -125,7 +125,7 @@ class SyntheticAnalyzer:
                 + " "
                 + (item.safety_info if item.safety_info else "")
                 + " "
-                + (item.tips if item.tips else "")
+                + (" ".join(item.tips) if item.tips else "")
                 for item in self.input_data
             ]
         )

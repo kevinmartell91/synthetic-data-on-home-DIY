@@ -1,0 +1,34 @@
+{
+  "total_samples": 50,
+  "overall_failure_rate": 0.24,
+  "overall_quality_pass_rate": 0.96,
+  "failed_samples": 12,
+  "quality_pass_samples": 48,
+  "worst_category_by_failure": {
+    "category": "appliance_repair",
+    "failure_rate": 0.364
+  },
+  "worst_quality_dimension": {
+    "dimension": "tool_realism",
+    "failure_rate": 0.02
+  },
+  "top_failure_quality_pairs": [],
+  "failure_mode_frequencies": {
+    "incomplete_answer": 10,
+    "safety_violations": 0,
+    "unrealistic_tools": 0,
+    "overcomplicated_solution": 0,
+    "missing_context": 9,
+    "poor_quality_tips": 3
+  },
+  "quality_dimension_pass_rates": {
+    "answer_coherence": 1.0,
+    "step_actionability": 1.0,
+    "tool_realism": 0.98,
+    "safety_specificity": 0.98,
+    "tip_usefulness": 1.0,
+    "problem_answer_alignment": 1.0,
+    "appropriate_scope": 1.0,
+    "category_accuracy": 1.0
+  }
+}
