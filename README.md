@@ -117,29 +117,55 @@ This is **how real MLOps teams operate**. Generate → Evaluate → Diagnose →
 
 ## Key Results
 
-**Sample Benchmark Run (50 items)**:
-```json
-{
-  "total_samples": 50,
-  "quality_pass_rate": 86%,
-  "dimension_scores": {
-    "answer_coherence": 100%,
-    "step_actionability": 98%,
-    "safety_specificity": 94%,
-    "tip_usefulness": 92%
-  },
-  "judge_calibration": "well_calibrated"
-}
-```
+> Last updated: 2026-04-12 — commit `4b08b94` (full pipeline run with judge calibration and two-pass improvement loop)
+
+### Phase 07 — Benchmark Comparison (50 samples)
+
+| Metric | Benchmark | Generated | Gap |
+|---|---|---|---|
+| **Overall pass rate** | 88% | **92%** | +4% (generated exceeds benchmark) |
+| Answer coherence | 100% | 100% | 0% |
+| Step actionability | 98% | 98% | 0% |
+| Tool realism | 100% | 100% | 0% |
+| Safety specificity | 96% | 94% | -2% |
+| Tip usefulness | 90% | **100%** | +10% |
+| Problem/answer alignment | 100% | 100% | 0% |
+| Appropriate scope | 100% | 100% | 0% |
+| Category accuracy | 100% | 100% | 0% |
+
+> **Judge calibration**: benchmark pass rate = 88% (threshold: 95% — not yet met). Average quality score across all dimensions: **0.98**.
+
+### Two-Pass Improvement Loop (Pass 1 → Pass 2)
+
+| Metric | Pass 1 | Pass 2 | Delta |
+|---|---|---|---|
+| **Overall failure rate** | 24% | 22% | -8.3% |
+| **Quality pass rate** | 96% | **100%** | +4% |
+| Incomplete answers | 10 | 8 | -2 |
+| Missing context | 9 | 7 | -2 |
+| Poor quality tips | 3 | 4 | +1 |
+| Safety violations | 0 | 0 | — |
+| Unrealistic tools | 0 | 0 | — |
+| Overcomplicated solutions | 0 | 2 | +2 |
+
+> **Success criteria** (≥80% failure rate reduction): ⚠️ Not yet met (8.3% achieved). Further prompt iterations required.
+
+### Phase 06 — Prompt Corrections Applied
+
+11 targeted corrections were applied across 4 repair categories:
+- **Appliance repair**: 3 corrections (`incomplete_answer`, `missing_context`, `poor_quality_tips`)
+- **Electrical repair**: 3 corrections (`incomplete_answer`, `missing_context`, `poor_quality_tips`)
+- **HVAC repair**: 3 corrections (`incomplete_answer`, `missing_context`, `poor_quality_tips`)
+- **General home repair**: 2 corrections (`incomplete_answer`, `missing_context`)
 
 **Pattern Example**:
 ```
 Failure Analysis reveals:
-  - Missing context ↔ Incomplete answer (0.72 correlation)
-  → Solution: Add explicit safety checklists to prompts
-  
-  - Electrical repair has 3× more failures
-  → Solution: Tighten electrical safety template
+  - Missing context ↔ Incomplete answer (dominant co-occurrence)
+  → Solution: Added explicit context-completeness instructions per template
+
+  - Appliance repair had highest failure concentration (36% incomplete_answer)
+  → Solution: Tightened appliance repair template with structured answer requirements
 ```
 
 ---
