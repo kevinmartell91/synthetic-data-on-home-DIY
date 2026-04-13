@@ -1,0 +1,86 @@
+{
+  "timestamp": "2026-04-12T23:38:30.484963",
+  "baseline": {
+    "total_evaluated": 50,
+    "total_failed": 12,
+    "failure_rate": 0.24,
+    "failure_mode_counts": {
+      "incomplete_answer": 10,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 9,
+      "poor_quality_tips": 3
+    }
+  },
+  "categories_affected": [
+    "hvac_repair",
+    "general_home_repair",
+    "appliance_repair",
+    "electrical_repair"
+  ],
+  "categories_unchanged": [],
+  "correlated_root_causes": {},
+  "corrections_applied": [
+    {
+      "change": "Added explicit instruction targeting 'incomplete_answer'",
+      "reason": "'incomplete_answer' failure rate was 36% in baseline (4/11 items in appliance_repair)",
+      "template_affected": "appliance_repair"
+    },
+    {
+      "change": "Added explicit instruction targeting 'missing_context'",
+      "reason": "'missing_context' failure rate was 27% in baseline (3/11 items in appliance_repair)",
+      "template_affected": "appliance_repair"
+    },
+    {
+      "change": "Added explicit instruction targeting 'poor_quality_tips'",
+      "reason": "'poor_quality_tips' failure rate was 9% in baseline (1/11 items in appliance_repair)",
+      "template_affected": "appliance_repair"
+    },
+    {
+      "change": "Added explicit instruction targeting 'incomplete_answer'",
+      "reason": "'incomplete_answer' failure rate was 22% in baseline (2/9 items in electrical_repair)",
+      "template_affected": "electrical_repair"
+    },
+    {
+      "change": "Added explicit instruction targeting 'missing_context'",
+      "reason": "'missing_context' failure rate was 22% in baseline (2/9 items in electrical_repair)",
+      "template_affected": "electrical_repair"
+    },
+    {
+      "change": "Added explicit instruction targeting 'poor_quality_tips'",
+      "reason": "'poor_quality_tips' failure rate was 11% in baseline (1/9 items in electrical_repair)",
+      "template_affected": "electrical_repair"
+    },
+    {
+      "change": "Added explicit instruction targeting 'incomplete_answer'",
+      "reason": "'incomplete_answer' failure rate was 9% in baseline (1/11 items in hvac_repair)",
+      "template_affected": "hvac_repair"
+    },
+    {
+      "change": "Added explicit instruction targeting 'missing_context'",
+      "reason": "'missing_context' failure rate was 9% in baseline (1/11 items in hvac_repair)",
+      "template_affected": "hvac_repair"
+    },
+    {
+      "change": "Added explicit instruction targeting 'poor_quality_tips'",
+      "reason": "'poor_quality_tips' failure rate was 9% in baseline (1/11 items in hvac_repair)",
+      "template_affected": "hvac_repair"
+    },
+    {
+      "change": "Added explicit instruction targeting 'incomplete_answer'",
+      "reason": "'incomplete_answer' failure rate was 27% in baseline (3/11 items in general_home_repair)",
+      "template_affected": "general_home_repair"
+    },
+    {
+      "change": "Added explicit instruction targeting 'missing_context'",
+      "reason": "'missing_context' failure rate was 27% in baseline (3/11 items in general_home_repair)",
+      "template_affected": "general_home_repair"
+    }
+  ],
+  "success_criteria": {
+    "requirement": ">80% reduction in overall failure rate",
+    "status": "PENDING — re-run pipeline with corrected prompts to measure"
+  },
+  "next_step": "Re-run Phase 01 with corrected prompts, then Phases 02-04, and compare failure rates against baseline above."
+}

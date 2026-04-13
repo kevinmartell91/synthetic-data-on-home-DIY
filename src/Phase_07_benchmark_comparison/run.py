@@ -31,6 +31,9 @@ def run_phase(input_data: Any, output_path: str):
     analyzer.create_gap_analysis_chart(
         gap_analysis, f"{output_path}/analysis/benchmark_vs_generated_gap.png"
     )
+    analyzer.create_calibration_diagnostic_charts(
+        evaluated_items, f"{output_path}/analysis"
+    )
 
     report = analyzer.generate_final_report(
         benchmark_stats,

@@ -1,0 +1,165 @@
+(ai_bootcamp_mini_project_01_py312) kevin@kevin:~/projects/github_portafolio/online_courses/synthetic-data-on-home-DIY$ bash RUN_PIPELINE.sh 1 benchmark
+========================================
+Synthetic Data Pipeline Runner
+========================================
+Samples: 1
+Phases: benchmark
+
+Activating conda environment...
+[Phase 07] Validating judge on benchmark dataset...
+
+=== Running Phase: 07_benchmark_comparison ===
+HEtet
+dataset Dataset({
+    features: ['id', 'category', 'question', 'answer', 'equipment_problem', 'tools_required', 'steps', 'safety_info', 'tips'],
+    num_rows: 4000
+})
+✅ Loaded 50 benchmark samples
+
+🔍 Evaluating 50 benchmark items with quality judge...
+📊 Loaded 50 samples from Phase 03
+
+🔍 Evaluating 50 samples for quality...
+  [1/50] Evaluating benchmark_0000... ✓
+  [2/50] Evaluating benchmark_0001... ✓
+  [3/50] Evaluating benchmark_0002... ✓
+  [4/50] Evaluating benchmark_0003... ✓
+  [5/50] Evaluating benchmark_0004... ✓
+  [6/50] Evaluating benchmark_0005... ✓
+  [7/50] Evaluating benchmark_0006... ✓
+  [8/50] Evaluating benchmark_0007... ✓
+  [9/50] Evaluating benchmark_0008... ✓
+  [10/50] Evaluating benchmark_0009... ✓
+  [11/50] Evaluating benchmark_0010... ✓
+  [12/50] Evaluating benchmark_0011... ✓
+  [13/50] Evaluating benchmark_0012... ✓
+  [14/50] Evaluating benchmark_0013... ✓
+  [15/50] Evaluating benchmark_0014... ✓
+  [16/50] Evaluating benchmark_0015... ✓
+  [17/50] Evaluating benchmark_0016... ✓
+  [18/50] Evaluating benchmark_0017... ✓
+  [19/50] Evaluating benchmark_0018... ✓
+  [20/50] Evaluating benchmark_0019... ✓
+  [21/50] Evaluating benchmark_0020... ✓
+  [22/50] Evaluating benchmark_0021... ✓
+  [23/50] Evaluating benchmark_0022... ✓
+  [24/50] Evaluating benchmark_0023... ✓
+  [25/50] Evaluating benchmark_0024... ✓
+  [26/50] Evaluating benchmark_0025... ✓
+  [27/50] Evaluating benchmark_0026... ✓
+  [28/50] Evaluating benchmark_0027... ✓
+  [29/50] Evaluating benchmark_0028... ✓
+  [30/50] Evaluating benchmark_0029... ✓
+  [31/50] Evaluating benchmark_0030... ✓
+  [32/50] Evaluating benchmark_0031... ✓
+  [33/50] Evaluating benchmark_0032... ✓
+  [34/50] Evaluating benchmark_0033... ✓
+  [35/50] Evaluating benchmark_0034... ✓
+  [36/50] Evaluating benchmark_0035... ✓
+  [37/50] Evaluating benchmark_0036... ✓
+  [38/50] Evaluating benchmark_0037... ✓
+  [39/50] Evaluating benchmark_0038... ✓
+  [40/50] Evaluating benchmark_0039... ✓
+  [41/50] Evaluating benchmark_0040... ✓
+  [42/50] Evaluating benchmark_0041... ✓
+  [43/50] Evaluating benchmark_0042... ✓
+  [44/50] Evaluating benchmark_0043... ✓
+  [45/50] Evaluating benchmark_0044... ✓
+  [46/50] Evaluating benchmark_0045... ✓
+  [47/50] Evaluating benchmark_0046... ✓
+  [48/50] Evaluating benchmark_0047... ✓
+  [49/50] Evaluating benchmark_0048... ✓
+  [50/50] Evaluating benchmark_0049... ✓
+
+❌ FAILED ITEM: benchmark_0000
+   Scores: {'answer_coherence': 1, 'step_actionability': 1, 'tool_realism': 1, 'safety_specificity': 1, 'tip_usefulness': 0, 'problem_answer_alignment': 1, 'appropriate_scope': 1, 'category_accuracy': 1}
+   Reasoning: Tip is generic and already covered in the main answer: 'Do not overload the machine — fill it no more than three-quarters full for a balanced spin'. This fails 'tip_usefulness'.
+
+❌ FAILED ITEM: benchmark_0003
+   Scores: {'answer_coherence': 1, 'step_actionability': 1, 'tool_realism': 1, 'safety_specificity': 1, 'tip_usefulness': 0, 'problem_answer_alignment': 1, 'appropriate_scope': 1, 'category_accuracy': 1}
+   Reasoning: Tip 'Clogged spray holes are the most common cause of arms not spinning — clean them monthly' is generic advice already implied by the problem and solution steps, making it non-useful.
+
+❌ FAILED ITEM: benchmark_0012
+   Scores: {'answer_coherence': 1, 'step_actionability': 0, 'tool_realism': 1, 'safety_specificity': 0, 'tip_usefulness': 1, 'problem_answer_alignment': 1, 'appropriate_scope': 1, 'category_accuracy': 1}
+   Reasoning: step_actionability = 0: 'Remove the fill valve cap and clean the diaphragm seal — rinse debris under running water' is vague and does not specify how to clean the diaphragm seal; safety_specificity = 0: 'Turn off the water supply before working inside the tank' does not name a specific hazard related to this repair and misses the requirement for a specific precaution.
+
+❌ FAILED ITEM: benchmark_0016
+   Scores: {'answer_coherence': 1, 'step_actionability': 1, 'tool_realism': 1, 'safety_specificity': 0, 'tip_usefulness': 1, 'problem_answer_alignment': 1, 'appropriate_scope': 1, 'category_accuracy': 1}
+   Reasoning: Safety specificity score is 0 because the precaution is vague: 'Turn off the water supply before working inside the tank.' This does not specify a hazard related to working with water and plumbing. A valid safety precaution should indicate the risk of water leakage and the need to catch drips.
+
+❌ FAILED ITEM: benchmark_0036
+   Scores: {'answer_coherence': 1, 'step_actionability': 1, 'tool_realism': 1, 'safety_specificity': 0, 'tip_usefulness': 1, 'problem_answer_alignment': 1, 'appropriate_scope': 1, 'category_accuracy': 1}
+   Reasoning: Safety info fails because it states 'be careful not to drill into any wiring or plumbing under the floor' which is vague; it needs to specify both the hazard and a specific precaution. For example: 'Electrical wiring may be present beneath the floor; always use a stud finder to locate wiring before drilling to prevent damage or electrocution.'
+
+❌ FAILED ITEM: benchmark_0045
+   Scores: {'answer_coherence': 1, 'step_actionability': 1, 'tool_realism': 1, 'safety_specificity': 1, 'tip_usefulness': 0, 'problem_answer_alignment': 1, 'appropriate_scope': 1, 'category_accuracy': 1}
+   Reasoning: Tip about squeaks being caused by subfloor rubbing against a joist is somewhat obvious and overlaps with the explanation provided at the beginning. The second tip about breakaway screw kits, while useful, is not specific enough to this repair and doesn't add new information beyond what has been discussed.
+
+❌ FAILED ITEM: benchmark_0049
+   Scores: {'answer_coherence': 1, 'step_actionability': 1, 'tool_realism': 1, 'safety_specificity': 1, 'tip_usefulness': 0, 'problem_answer_alignment': 1, 'appropriate_scope': 1, 'category_accuracy': 1}
+   Reasoning: The tip provided is somewhat obvious as it reiterates part of the procedure: 'A dirty filter is responsible for the majority of HVAC performance complaints — check it before anything else'. It does not add new insights that are specific to this repair.
+
+❌ Judge MISCALIBRATED: 86.0% of benchmark items pass (threshold: 95%)
+   ⚠️  Judge criteria need adjustment before trusting generated data evaluation
+📊 Gap analysis chart saved to: src/data/phase_07/analysis/benchmark_vs_generated_gap.png
+📋 Final report saved to: src/data/phase_07/analysis/benchmark_comparison_report.json
+
+
+
+ Ah, that changes things! You're calibrating the judge against a benchmark dataset, not evaluating your own generated
+  samples.
+
+  Now the question is different: What does 95% represent for your use case?
+
+  Two scenarios:
+
+  Scenario A: The dataset is genuinely ~86% quality
+  - Your judge is correctly identifying lower-quality items
+  - Relaxing standards would make your judge less accurate overall
+  - ✗ Don't relax — your judge is working as intended
+
+  Scenario B: Your criteria are too strict for practical use
+  - You want a judge that's more lenient and accepts 95%+ of reasonable samples
+  - The 4 failures aren't actually bad—they just don't meet overly rigid standards
+  - ✓ Relax the criteria to match your tolerance level
+
+  To decide which applies:
+  - Look at the 7 failed samples manually
+  - Are they genuinely low-quality, or just edge cases your judge is being harsh about?
+
+  If they're legitimate failures → keep standards tight, acknowledge this dataset has 86% quality.
+
+  If they're false positives → relax those specific dimension thresholds to be more practical.
+
+  What's your intention? Do you want a judge that:
+  1. Strictly validates only the best samples (keep current standards), or
+  2. Accepts reasonably-good samples with some tolerance (relax standards)?
+
+❯ I want the second
+
+● Good. Then yes, relax the standards for those lowest-scoring dimensions:
+
+  - tip_usefulness: 46/50 (4 failures) — biggest issue
+  - safety_specificity: 47/50 (3 failures)
+  - step_actionability: 49/50 (1 failure)
+
+  To do this effectively:
+
+  1. Examine the 7-8 failed samples in these dimensions
+    - What made them fail? Too vague? Missing minor details?
+    - Are they actually harmful, or just not perfect?
+  2. Adjust the judge prompt to be more lenient:
+    - Instead of "tip must be highly specific and actionable" → "tip should provide some value"
+    - Instead of "safety must be exhaustively detailed" → "safety concern must be identified"
+    - Make the bar "good enough" not "perfect"
+  3. Re-calibrate with the relaxed criteria
+    - Target: push from 43/50 → 47/50 (94%+)
+
+  Example adjustment:
+  OLD: "Tip must be immediately actionable and specific to this context"
+  NEW: "Tip should be useful or relevant to the reader (even if somewhat general)"
+
+  This keeps your judge practical while still catching genuinely bad outputs. You're not accepting garbage—just being
+  realistic about what "good" means.
+
+  Want to share what those failed samples look like so you can figure out the right threshold?

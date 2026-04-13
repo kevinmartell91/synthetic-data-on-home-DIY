@@ -3,7 +3,7 @@ Synthetic gnerator for DIY repair QA for repair resolution
 This module generates synthetic QA pair for LLM-as-judge evaluation.
 """
 
-import random, json
+import os, random, json
 from datetime import datetime
 from typing import Dict, List, Any, Type, TypeVar, Optional, Tuple, Union
 from ..pydantic_classes import (
@@ -22,6 +22,11 @@ from ._ai_generated_queries import *
 
 T = TypeVar("T", bound=BaseModel)
 
+_SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+_CORRECTED_PROMPTS_PATH = os.path.normpath(
+    os.path.join(_SCRIPT_DIR, "..", "data", "phase_06", "analysis", "corrected_prompts.json")
+)
+
 
 class SyntheticGenerator:
     """Generates a Synthetic DIY repair QA pairs - Synthtic generatetor class"""
@@ -34,9 +39,25 @@ class SyntheticGenerator:
 
         self.issue_types = issue_types
 
-        self.templates = templates
+        self.templates = self._load_templates()
 
         self.ai_generated_queries = ai_generated_queries
+
+    def _load_templates(self) -> Dict[str, str]:
+        """
+        Load corrected prompts from Phase 06 if available,
+        otherwise fall back to the original templates from _templates.py.
+        """
+        if os.path.exists(_CORRECTED_PROMPTS_PATH):
+            try:
+                with open(_CORRECTED_PROMPTS_PATH, "r", encoding="utf-8") as f:
+                    corrected = json.load(f)
+                print(f"[Phase 01] ✅ Using corrected prompts from Phase 06: {_CORRECTED_PROMPTS_PATH}")
+                return corrected
+            except Exception as e:
+                print(f"[Phase 01] ⚠️  Could not load corrected prompts ({e}). Falling back to originals.")
+        print("[Phase 01] Using original templates (no corrected prompts found)")
+        return templates
 
     def generate_query(self, issue_type: str) -> str:
 

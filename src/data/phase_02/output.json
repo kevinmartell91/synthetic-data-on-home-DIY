@@ -1,0 +1,1484 @@
+[
+  {
+    "question": "I replaced an outlet but now it doesn’t seem to have any power.",
+    "answer": "Check to see if the circuit breaker has tripped, which may happen if the outlet is overloaded. Reset the breaker by flipping it off and then back on. If the outlet still has no power, ensure all wires are securely connected by removing the outlet cover and inspecting the connections.",
+    "equipment_problem": "outlet not receiving power",
+    "tools_required": [
+      "screwdriver",
+      "voltage tester"
+    ],
+    "steps": [
+      "Identify the circuit breaker panel in your home.",
+      "Locate the breaker that corresponds to the room where the outlet is installed.",
+      "Flip the breaker switch to the 'off' position and then back to 'on' to reset it.",
+      "Turn off the power at the circuit breaker for safety before inspecting the outlet.",
+      "Remove the outlet cover plate using a screwdriver.",
+      "Unscrew the outlet from the electrical box to access the wiring.",
+      "Check the wire connections to the outlet, ensuring that the black (hot) wire, white (neutral) wire, and bare or green (ground) wire are secure and correctly attached."
+    ],
+    "safety_info": "Always turn off the power at the circuit breaker to avoid electric shock before working on any electrical component. Use a voltage tester to confirm that the power is off before touching any wiring.",
+    "tips": [
+      "Label your circuit breakers for easier identification in the future.",
+      "Use a multi-meter to check if voltage is reaching the outlet after you have confirmed secure connections.",
+      "If you have any confusion or uncertainty, do not hesitate to contact a licensed electrician for assistance to ensure safety."
+    ],
+    "id": "qa_001",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "I replaced an outlet but now it doesn’t seem to have any power."
+    },
+    "error": null
+  },
+  {
+    "question": "What should I do to fix my cabinet door that fell off because the hinge screws pulled out of the wood?",
+    "answer": "To fix your cabinet door, you'll need to re-secure the hinges. You can use wood glue or wood filler to strengthen the hole, or insert wooden dowels for added support. Finally, reattach the hinges with new screws.",
+    "equipment_problem": "cabinet door hinge failure",
+    "tools_required": [
+      "Screwdriver",
+      "Wood glue or wood filler",
+      "Wooden dowels (optional)",
+      "Drill (if using dowels)",
+      "Clamps (optional)",
+      "New screws"
+    ],
+    "steps": [
+      "Remove the door from the cabinet by unscrewing the remaining hinges.",
+      "Assess the screw holes; if they are too damaged for screws, apply wood glue or wood filler to strengthen them.",
+      "If adding wood filler, let it cure as per the manufacturer's instructions, then drill new pilot holes if necessary.",
+      "If using wooden dowels, drill holes for the dowels and insert them into the cabinet, then re-drill for hinge screws after the glue has dried.",
+      "Reattach the hinges using new screws, ensuring they are firmly secured to prevent future failures."
+    ],
+    "safety_info": "Wear safety glasses when drilling or using tools. Ensure the cabinet is stable and supported while you work.",
+    "tips": [
+      "Consider using larger screws if the wood has significant wear.",
+      "Check if the hinges are bent or damaged; replace if necessary to ensure proper alignment.",
+      "Use clamps to hold the door in place while the adhesive sets for better accuracy."
+    ],
+    "id": "qa_002",
+    "metadata": {
+      "issue_type": "general_home_repair",
+      "user_query": "The cabinet door fell off because the hinge screws pulled out of the wood."
+    },
+    "error": null
+  },
+  {
+    "question": "My dryer spins but doesn’t produce any heat.",
+    "answer": "To fix your dryer that spins but doesn't produce heat, check the heating element, thermal fuse, and thermostat to diagnose the issue. Replace any faulty components to restore heat.",
+    "equipment_problem": "Dryer not heating",
+    "tools_required": [
+      "Screwdriver",
+      "Multimeter",
+      "Wire cutters",
+      "Replacement thermal fuse",
+      "Replacement heating element"
+    ],
+    "steps": [
+      "Unplug the dryer to ensure safety, preventing electrical shock while you work on the appliance.",
+      "Remove the access panel on the back of the dryer using a screwdriver to expose the heating element and thermal fuse.",
+      "Test the thermal fuse with a multimeter for continuity; if there's no continuity, replace it as it usually indicates an overheating issue.",
+      "Check the heating element for visible signs of damage or using the multimeter for continuity; replace it if faulty.",
+      "Inspect the thermostat similarly for continuity and replace if it shows no continuity.",
+      "Reassemble the dryer by reinstalling the access panel and plugging the unit back in.",
+      "Run a test cycle to see if the dryer now produces heat."
+    ],
+    "safety_info": "Always unplug the dryer before starting any repair work. Wear safety glasses to protect your eyes from dust and debris.",
+    "tips": [
+      "Always check your user manual for the specific layout and component locations, as they can vary by dryer model.",
+      "Keep a vacuum or soft brush handy to clean dust buildup inside the dryer while you have it disassembled; this can improve efficiency.",
+      "Before replacing parts, take a picture of the wiring connections to avoid confusion during reassembly."
+    ],
+    "id": "qa_003",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "My dryer spins but doesn’t produce any heat."
+    },
+    "error": null
+  },
+  {
+    "question": "There’s barely any airflow coming from the vents in one room.",
+    "answer": "Check for blockages, ensure your air filter is clean, and verify the damper settings on your vents. This will help restore airflow and maintain efficient HVAC operation.",
+    "equipment_problem": "Insufficient airflow from vents",
+    "tools_required": [
+      "Phillips screwdriver",
+      "flashlight",
+      "vacuum cleaner with brush attachment"
+    ],
+    "steps": [
+      "Inspect the vent covers for any visible obstructions like furniture or debris; clear them away to ensure unimpeded airflow.",
+      "Remove the vent cover by unscrewing it with the Phillips screwdriver and check for dust buildup; clean with a vacuum to prevent blockages.",
+      "Locate the damper on the ducting near the vent; adjust it to the fully open position to maximize airflow."
+    ],
+    "safety_info": "Always turn off your HVAC system before inspecting or cleaning vents to prevent injury or damage.",
+    "tips": [
+      "Consider using a flashlight to see inside ductwork more clearly and spot hidden obstructions.",
+      "Regularly check and replace your air filter every 1-3 months to maintain optimal airflow and system efficiency.",
+      "Ensure that no insulation or debris is obstructing ductwork in crawl spaces or attics, as these can also restrict airflow."
+    ],
+    "id": "qa_004",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "There’s barely any airflow coming from the vents in one room."
+    },
+    "error": null
+  },
+  {
+    "question": "The air filter looks dirty and I’m not sure how to replace it.",
+    "answer": "To replace your dirty air filter, first turn off your HVAC system to prevent any damage. Second, locate the filter compartment, usually near the air handler. Finally, remove the old filter, install a new one ensuring it’s oriented correctly, and close the compartment before turning the system back on.",
+    "equipment_problem": "dirty air filter",
+    "tools_required": [
+      "none"
+    ],
+    "steps": [
+      "Turn off the HVAC system at the thermostat to ensure safety while working.",
+      "Locate the air filter compartment, which is typically found on the furnace or air handler.",
+      "Remove the access panel or cover to reveal the old air filter.",
+      "Take out the old filter, noting the direction of airflow indicated by arrows on the filter frame.",
+      "Insert a new filter in the same direction, ensuring it fits snugly in the compartment.",
+      "Close the access panel securely.",
+      "Turn the HVAC system back on at the thermostat."
+    ],
+    "safety_info": "Always ensure the HVAC system is powered down before performing maintenance to avoid electrical hazards.",
+    "tips": [
+      "Check the size of your air filter before purchasing a replacement to ensure a proper fit.",
+      "Using a filter with a higher MERV rating can improve air quality but may require more frequent changes depending on your system.",
+      "Consider marking your calendar for monthly filter checks to maintain optimal system performance."
+    ],
+    "id": "qa_005",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "The air filter looks dirty and I’m not sure how to replace it."
+    },
+    "error": null
+  },
+  {
+    "question": "My front door sticks and won’t close smoothly anymore.",
+    "answer": "To resolve a sticking front door, adjust the hinges and check the alignment. If necessary, sand down areas where paint may have built up.",
+    "equipment_problem": "Sticking front door",
+    "tools_required": [
+      "Screwdriver",
+      "Wood file or sandpaper",
+      "Level",
+      "Tape measure",
+      "Lubricant (like WD-40)"
+    ],
+    "steps": [
+      "Inspect the door hinges and screws to ensure they are tight; loosen or tighten as needed because loose screws can affect alignment.",
+      "Check the door alignment by placing a level against the top of the door; if it tilts, measure the gap between the door and the frame.",
+      "If the door is misaligned, adjust the hinges by adding or removing spacers, or by tightening screws to raise or lower the door.",
+      "Sand any spots on the door that are rubbing against the frame, especially if paint buildup is visible; this eases movement and prevents further sticking.",
+      "Apply lubricant to the hinges for smoother operation; this reduces friction and keeps the door moving freely."
+    ],
+    "safety_info": "Wear gloves while sanding and use eye protection if necessary to prevent dust or debris from causing injury.",
+    "tips": [
+      "Consider using a new door sweep or threshold if gaps exist, as this can improve closure.",
+      "Regularly maintain hinges by cleaning and re-lubricating them to prevent future sticking issues.",
+      "If the door is still sticking after adjustments, check for warping or damage that may need repairing or replacing."
+    ],
+    "id": "qa_006",
+    "metadata": {
+      "issue_type": "general_home_repair",
+      "user_query": "My front door sticks and won’t close smoothly anymore."
+    },
+    "error": null
+  },
+  {
+    "question": "My front door sticks and won’t close smoothly anymore.",
+    "answer": "To fix your front door that sticks, first, identify the source of the sticking. You can do this by observing where the door is rubbing against the frame. Next, adjust the hinges, trim the door, or align the strike plate as necessary.",
+    "equipment_problem": "sticking front door",
+    "tools_required": [
+      "Screwdriver",
+      "Hinge pin removal tool (or a flathead screwdriver)",
+      "Chisel",
+      "Sandpaper",
+      "Level"
+    ],
+    "steps": [
+      "1. Inspect the door and frame to identify where the sticking occurs, as this will determine your repair approach.",
+      "2. Tighten any loose screws in the hinges using a screwdriver to ensure the door aligns properly, which is essential to smooth closing.",
+      "3. Use a level to check the alignment of the door; if it's not level, adjust the hinges by tightening or loosening, as this will help the door swing freely.",
+      "4. If the door still sticks, remove it from the hinges using a hinge pin removal tool and carefully trim areas that are rubbing with a chisel, then sand the edges smooth.",
+      "5. Rehang the door and check for smooth operation; readjust as necessary until the door closes without sticking."
+    ],
+    "safety_info": "Wear safety glasses when using tools to protect your eyes. Ensure the work area is clear to prevent tripping hazards.",
+    "tips": [
+      "Before trimming the door, mark the high spots with a pencil to know precisely where to make adjustments.",
+      "If you need to adjust the strike plate, place a piece of cardboard behind it and re-tighten the screws to shift it slightly for alignment.",
+      "Keep the hinges lubricated with WD-40 or a similar product to prevent future sticking."
+    ],
+    "id": "qa_007",
+    "metadata": {
+      "issue_type": "general_home_repair",
+      "user_query": "My front door sticks and won’t close smoothly anymore."
+    },
+    "error": null
+  },
+  {
+    "question": "The window won’t stay open—it keeps sliding down on its own.",
+    "answer": "To fix a window that won’t stay open, you will need to replace the window balance mechanism, which supports the weight of the window. Start by removing the window sash (the part that holds the glass) to access the balance mechanism, then take out the old balance and install the new one. Finally, reinsert the window sash and test to ensure it stays open.",
+    "equipment_problem": "window won’t stay open",
+    "tools_required": [
+      "screwdriver",
+      "utility knife",
+      "measuring tape",
+      "level"
+    ],
+    "steps": [
+      "1. Remove any window stops or trim from the interior side of the window frame to access the window sash.",
+      "2. Carefully lift the window sash out of the frame.",
+      "3. Locate the balance mechanism (usually on both sides of the window) and uninstall it by removing screws or clips.",
+      "4. Measure the old balance (if needed) and purchase a suitable replacement from a hardware store.",
+      "5. Install the new balance by attaching it in the same location as the old one, securing it with screws or clips.",
+      "6. Replace the window sash back in the frame, making sure it glides smoothly.",
+      "7. Reinstall the window stops or trim to secure everything in place."
+    ],
+    "safety_info": "Wear safety goggles to protect your eyes from any debris. Ensure a stable ladder if needed, and avoid heavy lifting to prevent injury.",
+    "tips": [
+      "Check for any obstructions in the window track that may cause the window to slide down.",
+      "Clean the window tracks thoroughly to ensure smooth operation.",
+      "Consider lubricating the track with silicone spray to improve sliding performance."
+    ],
+    "id": "qa_008",
+    "metadata": {
+      "issue_type": "general_home_repair",
+      "user_query": "The window won’t stay open—it keeps sliding down on its own."
+    },
+    "error": null
+  },
+  {
+    "question": "The toilet keeps running after flushing and won’t stop unless I jiggle the handle.",
+    "answer": "This issue is likely caused by a worn flapper or improper chain length. Replacing the flapper usually solves the problem.",
+    "equipment_problem": "running toilet",
+    "tools_required": [
+      "pliers",
+      "screwdriver",
+      "bucket"
+    ],
+    "steps": [
+      "Turn off the water supply to the toilet.",
+      "Remove the tank lid and check the chain connected to the flapper for proper length and any tangles.",
+      "If the flapper is warped or damaged, remove it and replace it with a new one, then reattach the chain.",
+      "Turn the water supply back on and check for leaks or proper operation."
+    ],
+    "safety_info": "Ensure the water supply is turned off before working on the toilet to prevent spills and accidents.",
+    "tips": [
+      "If you're unsure about the right flapper size, take the old one to the store for comparison.",
+      "Make sure the chain has a little slack, which helps the flapper seal properly once you flush."
+    ],
+    "id": "qa_009",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "The toilet keeps running after flushing and won’t stop unless I jiggle the handle."
+    },
+    "error": null
+  },
+  {
+    "question": "The washing machine won’t drain and leaves clothes soaking wet.",
+    "answer": "To resolve your washing machine's draining issue, first, check the drain hose for kinks or clogs. Then, inspect the pump filter for debris by removing the access panel, ensuring you have a bucket ready to catch any water. If both components are clear, you may need to test the drain pump with a multimeter for continuity, and replace it if it's faulty.",
+    "equipment_problem": "Washing machine won't drain",
+    "tools_required": [
+      "Flat-head screwdriver",
+      "Phillips screwdriver",
+      "Bucket",
+      "Multimeter"
+    ],
+    "steps": [
+      "1. Unplug the washing machine to ensure safety during the repair.",
+      "2. Locate and examine the drain hose for kinks or clogs; if found, straighten or clear it.",
+      "3. Position a bucket under the pump access panel to catch any water, then use a screwdriver to remove the panel.",
+      "4. Remove the pump filter and clean it thoroughly to ensure free flow.",
+      "5. If the issue persists, set your multimeter to the resistance setting and test the drain pump for continuity; if there is no reading, replace the pump."
+    ],
+    "safety_info": "Always unplug the washing machine before performing any repairs to avoid electrical shock. Ensure there is no standing water in the machine before accessing the lower components.",
+    "tips": [
+      "Before handling the drain hose or pump, check the user manual for specific steps regarding your washing machine model.",
+      "Consider using a wet/dry vacuum to remove excess water from the tub before beginning the repair if necessary.",
+      "When testing the drain pump with a multimeter, ensure the wiring harness is connected properly and look for any signs of wear or corrosion."
+    ],
+    "id": "qa_010",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "The washing machine won’t drain and leaves clothes soaking wet."
+    },
+    "error": null
+  },
+  {
+    "question": "Why does my oven take too long to preheat and sometimes shut off mid-cycle?",
+    "answer": "To resolve your oven's slow preheating and unexpected shutdowns, first, check the heating element for visible damage or breaks, ensuring proper heat generation. Next, test the thermostat by using a multimeter to check for correct temperature readings, as a malfunctioning thermostat may cause inaccurate heating. If these components are functioning correctly, inspect the oven wiring for loose connections or shorts that could impact performance.",
+    "equipment_problem": "Oven takes too long to preheat and shuts off mid-cycle",
+    "tools_required": [
+      "Multimeter",
+      "Socket wrench",
+      "Screwdriver set",
+      "Flashlight"
+    ],
+    "steps": [
+      "1. Unplug the oven or turn off the circuit breaker to ensure safety before beginning repairs.",
+      "2. Remove the heating element by unscrewing it with a socket wrench, then visually inspect it for any cracks or breaks.",
+      "3. Use a multimeter to test the heating element for continuity; if it shows no continuity, replace the element.",
+      "4. Locate the thermostat and disconnect its wires before using the multimeter to check its resistance against the manufacturer's specifications.",
+      "5. Inspect the oven's wiring for any loose connections or burnt wires; repair or replace as necessary, ensuring secure connections."
+    ],
+    "safety_info": "Always disconnect the power supply to the oven before performing any repairs to avoid electric shock. Wear safety glasses when handling tools and parts.",
+    "tips": [
+      "Consider using an infrared thermometer to double-check the temperature inside the oven during preheating to compare with the thermostat readings.",
+      "Keep a vacuum on hand to clean dust and debris from electrical components to prevent overheating.",
+      "When reattaching wires, label them or take a picture of their arrangement to ensure correct reconnection."
+    ],
+    "id": "qa_011",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "The oven takes too long to preheat and sometimes shuts off mid-cycle."
+    },
+    "error": null
+  },
+  {
+    "question": "The window won’t stay open—it keeps sliding down on its own.",
+    "answer": "To repair a window that won't stay open, you'll want to replace the window sash balance. Steps include: Identify the type of window (single or double-hung), order a replacement sash balance, and follow the specific manufacturer's instructions for installation.",
+    "equipment_problem": "window won’t stay open",
+    "tools_required": [
+      "screwdriver",
+      "tape measure",
+      "utility knife",
+      "ladder"
+    ],
+    "steps": [
+      "1. Identify the type of window: Determine if it's a single or double-hung window as this affects repair methods.",
+      "2. Measure the length and type of the existing sash balance using a tape measure to ensure correct replacement.",
+      "3. Order a replacement sash balance from a home improvement store or online based on your measurements.",
+      "4. Remove the window sash by loosening any screws with a screwdriver and carefully lifting it out.",
+      "5. Cut any cord or retaining clips holding the old sash balance in place with a utility knife.",
+      "6. Install the new sash balance according to the manufacturer’s instructions, ensuring it provides the necessary tension for the window.",
+      "7. Reinsert the window sash and secure it with screws to test if it stays open."
+    ],
+    "safety_info": "Wear safety goggles while working with tools and ensure the ladder is stable when accessing higher windows.",
+    "tips": [
+      "Check online tutorials or manufacturer videos for specific sash balance types for additional guidance.",
+      "Keep the work area clean and organized to avoid losing any small parts.",
+      "Take a photo of the window mechanism before disassembly for reference."
+    ],
+    "id": "qa_012",
+    "metadata": {
+      "issue_type": "general_home_repair",
+      "user_query": "The window won’t stay open—it keeps sliding down on its own."
+    },
+    "error": null
+  },
+  {
+    "question": "The air filter looks dirty and I’m not sure how to replace it.",
+    "answer": "Replacing a dirty air filter is essential for ensuring your HVAC system operates efficiently. This can improve indoor air quality and reduce energy costs. Follow the steps below to replace it.",
+    "equipment_problem": "Dirty air filter",
+    "tools_required": [
+      "Flathead screwdriver (if your filter is secured with screws)",
+      "Replacement air filter"
+    ],
+    "steps": [
+      "Turn off the HVAC system at the thermostat to ensure safety during filter replacement.",
+      "Locate the air filter; it's usually found in the return air duct or blower compartment.",
+      "Remove any screws or latches if necessary, and gently slide out the old filter, noting the direction of airflow indicated on the filter.",
+      "Insert the new filter, making sure it is oriented correctly according to the airflow arrows.",
+      "Secure any screws or latches back in place if applicable.",
+      "Turn the HVAC system back on at the thermostat."
+    ],
+    "safety_info": "Always turn off the HVAC system at the thermostat before beginning any maintenance to prevent accidents or electric shocks.",
+    "tips": [
+      "Choose a filter with a higher MERV rating for better air quality, if suitable for your system.",
+      "Set a reminder on your smartphone or calendar to check and replace your air filter every 1-3 months, depending on usage.",
+      "Before purchasing a new filter, compare the size of the old filter with the new one to ensure it fits properly."
+    ],
+    "id": "qa_013",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "The air filter looks dirty and I’m not sure how to replace it."
+    },
+    "error": null
+  },
+  {
+    "question": "The dishwasher isn’t cleaning dishes well and leaves residue.",
+    "answer": "Clean the spray arms, filter, and check water temperature to resolve cleaning issues.",
+    "equipment_problem": "Dishwasher leaving residue on dishes",
+    "tools_required": [
+      "Screwdriver",
+      "Soft brush or toothbrush",
+      "Bucket"
+    ],
+    "steps": [
+      "1. Turn off the dishwasher and unplug it to ensure safety during maintenance.",
+      "2. Remove the bottom rack and locate the spray arms; unscrew them if necessary to detach.",
+      "3. Clean the spray arms using a soft brush or toothbrush to clear any clogs from the holes; rinse them thoroughly.",
+      "4. Locate and remove the filter, then rinse it under warm water to dislodge debris and buildup.",
+      "5. Check the water temperature; run hot water in the sink before starting the dishwasher to ensure optimal cleaning conditions.",
+      "6. Reassemble the filter and spray arms, securing them properly, then plug the dishwasher back in."
+    ],
+    "safety_info": "Always unplug the dishwasher before performing any maintenance to prevent electric shock. Handle sharp components with care.",
+    "tips": [
+      "Regularly check and clean the filter every month to prevent buildup that affects performance.",
+      "Use a mixture of vinegar and baking soda to clean the interior of the dishwasher to eliminate odors and remove stubborn stains.",
+      "Ensure not to overload the dishwasher, as it can prevent water from effectively reaching all dishes."
+    ],
+    "id": "qa_014",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "The dishwasher isn’t cleaning dishes well and leaves residue."
+    },
+    "error": null
+  },
+  {
+    "question": "The cabinet door fell off because the hinge screws pulled out of the wood.",
+    "answer": "Use wood filler to repair the hinge area and then reattach the cabinet door securely.",
+    "equipment_problem": "Cabinet door fallen due to loose hinge screws",
+    "tools_required": [
+      "Screwdriver",
+      "Wood filler",
+      "Putty knife",
+      "Drill",
+      "Wood screws",
+      "Sandpaper"
+    ],
+    "steps": [
+      "REMOVE any remaining screws and the hinge from the cabinet and door to clear the workspace.",
+      "CLEAN the area around the hinge holes of any debris or old wood filler to ensure a smooth application.",
+      "FILL the holes with wood filler, using a putty knife to press it in firmly, and allow it to dry according to the manufacturer's instructions.",
+      "SAND the filled area until smooth to ensure the hinge sits flush against the cabinet.",
+      "REATTACH the hinge by aligning it over the filled holes and inserting new screws firmly to secure the door."
+    ],
+    "safety_info": "Wear safety glasses to protect your eyes from dust while sanding and handle tools carefully to avoid injury.",
+    "tips": [
+      "Allow sufficient drying time for the wood filler before sanding to ensure a strong bond.",
+      "Use screws slightly longer than the original ones if the wood is compromised to gain better hold.",
+      "For a more durable repair, consider using a wooden dowel in the hole with glue and re-drilling for the hinge if the damage is significant."
+    ],
+    "id": "qa_015",
+    "metadata": {
+      "issue_type": "general_home_repair",
+      "user_query": "The cabinet door fell off because the hinge screws pulled out of the wood."
+    },
+    "error": null
+  },
+  {
+    "question": "My washing machine won’t drain and leaves clothes soaking wet. What should I do?",
+    "answer": "To resolve the draining issue, start by checking the drain hose for clogs. Next, confirm the pump filter is clean. Lastly, ensure the washer is not overloaded to facilitate proper drainage.",
+    "equipment_problem": "Washing machine not draining",
+    "tools_required": [
+      "Flathead screwdriver",
+      "Phillips screwdriver",
+      "Bucket or towel"
+    ],
+    "steps": [
+      "1. Unplug the washing machine from the power source to ensure safety during the repair.",
+      "2. Move the washer away from the wall to access the back and inspect the drain hose for kinks or clogs. Remove kinks corrected by straightening out the hose.",
+      "3. Using a bucket or towel, catch any water that might spill when you disconnect the drain hose. Remove the hose and check for clogs; flush it with water if necessary.",
+      "4. Locate the pump filter, typically behind a panel at the bottom of the machine. Unscrew the panel, remove the filter, and clean it thoroughly of any debris.",
+      "5. Reattach the filter and the drain hose securely. Plug the washing machine back in.",
+      "6. Run a short cycle to test if the water drains properly."
+    ],
+    "safety_info": "Always unplug the washing machine before servicing to prevent electrical shock. If water is present, ensure the floor is dry to avoid slipping.",
+    "tips": [
+      "While inspecting the drain hose, check both connections at the washer and wall; a loose hose can cause draining issues.",
+      "If cleaning the pump filter does not resolve the issue, listen for unusual sounds from the pump; this could indicate a mechanical failure needing replacement.",
+      "Occasionally, overloaded washers can lead to imbalanced loads; always refer to the manufacturer's load guidelines to prevent recurrence."
+    ],
+    "id": "qa_016",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "The washing machine won’t drain and leaves clothes soaking wet."
+    },
+    "error": null
+  },
+  {
+    "question": "The light switch feels loose and sometimes doesn't turn the light on.",
+    "answer": "To repair a loose light switch, first turn off the circuit breaker to prevent electric shock. Next, remove the switch cover plate by unscrewing it, allowing access to the switch. Unscrew the switch from the electrical box, inspect the wiring for any damages, and securely reconnect any loose wires before reassembling everything.",
+    "equipment_problem": "loose light switch",
+    "tools_required": [
+      "screwdriver",
+      "voltage tester"
+    ],
+    "steps": [
+      "Turn off the circuit breaker that controls the light switch to ensure safety.",
+      "Use a screwdriver to remove the screws from the switch cover plate and take it off.",
+      "Unscrew the switch from the electrical box and gently pull it out to inspect the wiring.",
+      "Check for any loose or frayed wires and reconnect any that have come undone, making sure connections are tight.",
+      "Reinsert the switch into the electrical box and secure it with screws.",
+      "Replace the cover plate and screw it back in place. Finally, turn the circuit breaker back on to test the switch."
+    ],
+    "safety_info": "Always turn off the circuit breaker before starting any electrical work to avoid the risk of electric shock. Use a voltage tester to verify that the power is off before handling any wires.",
+    "tips": [
+      "If you’re not confident in your wiring skills, consider taking a photo of the wiring setup before disconnecting anything for reference.",
+      "Make sure to tighten the screws on the switch securely to prevent future looseness and avoid movement when toggling the switch.",
+      "Consider replacing the switch if it is old or shows signs of wear, as this can prevent further issues down the line."
+    ],
+    "id": "qa_017",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "The light switch feels loose and sometimes doesn’t turn the light on."
+    },
+    "error": null
+  },
+  {
+    "question": "The light switch feels loose and sometimes doesn’t turn the light on.",
+    "answer": "To fix a loose light switch that intermittently fails, first, tighten the screws on the switch plate. If that doesn't work, turn off the circuit breaker, remove the switch, and inspect the wiring for loose connections or damage. Finally, replace the switch if any faults are found.",
+    "equipment_problem": "loose light switch",
+    "tools_required": [
+      "screwdriver",
+      "wire stripper",
+      "voltage tester"
+    ],
+    "steps": [
+      "Turn off the circuit breaker that controls the light switch to ensure safety.",
+      "Use a screwdriver to remove the switch plate cover, then tighten any loose screws on the switch itself.",
+      "Remove the switch from the electrical box by unscrewing it to access the wiring.",
+      "Inspect the wiring connections for any loose or damaged wires; use a wire stripper to fix any frayed ends.",
+      "If the wiring is intact, consider replacing the switch with a new one, reconnecting it according to the same configuration.",
+      "Reattach the switch to the electrical box, replace the switch plate, and turn the circuit breaker back on."
+    ],
+    "safety_info": "Always ensure the circuit is powered off before working on electrical devices. Use a voltage tester to double-check that the switch is not live.",
+    "tips": [
+      "When removing the switch, take a photo of the wiring arrangement to help with reinstallation.",
+      "If the switch still feels loose after tightening, consider replacing it, as older switches can wear out and become unreliable.",
+      "Always confirm compatibility of the new switch with your existing wiring to avoid potential electrical hazards."
+    ],
+    "id": "qa_018",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "The light switch feels loose and sometimes doesn’t turn the light on."
+    },
+    "error": null
+  },
+  {
+    "question": "My thermostat won’t turn on even after replacing the batteries.",
+    "answer": "Start by checking the power supply. Ensure both the HVAC system and the thermostat are powered on. Next, inspect the wiring behind the thermostat for any loose connections, as this can prevent it from receiving power. If the connections are secure, locate the circuit breaker and reset it to see if that resolves the issue.",
+    "equipment_problem": "thermostat not turning on",
+    "tools_required": [
+      "screwdriver",
+      "flashlight"
+    ],
+    "steps": [
+      "Check the HVAC system's power switch to ensure it is turned on.",
+      "Inspect the thermostat for a power indicator light; if it is not lit, move to the next step.",
+      "Remove the thermostat cover carefully with a screwdriver, ensuring not to damage any clips.",
+      "Examine the wires for any frayed or loose connections; tighten them if necessary, as a secure connection is essential for powering the thermostat.",
+      "If the wiring looks good, locate the circuit breaker for your HVAC system and reset it by turning it off and on again."
+    ],
+    "safety_info": "Always turn off the power to your HVAC system at the circuit breaker before inspecting the thermostat wiring to prevent electric shock.",
+    "tips": [
+      "Label each wire when disconnecting them to avoid confusion during reconnection.",
+      "Use a flashlight to clearly see the wiring and any potential issues inside the thermostat.",
+      "If you often replace batteries, consider getting a rechargeable thermostat or one with a direct power supply to improve reliability."
+    ],
+    "id": "qa_019",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "My thermostat won’t turn on even after replacing the batteries."
+    },
+    "error": null
+  },
+  {
+    "question": "There’s barely any airflow coming from the vents in one room.",
+    "answer": "To fix low airflow from your vents, first, check and replace your air filter if it's dirty. Next, inspect the vent for blockages and ensure it's fully opened. Lastly, examine the ductwork for any leaks or disconnections that could hinder airflow.",
+    "equipment_problem": "Low airflow from vents",
+    "tools_required": [
+      "Screwdriver",
+      "Vacuum cleaner",
+      "New air filter (if needed)"
+    ],
+    "steps": [
+      "1. Turn off the HVAC system to ensure safety while working.",
+      "2. Remove the vent cover using a screwdriver to check for blockages or dirt buildup.",
+      "3. Clean the vent cover and surrounding area using a vacuum.",
+      "4. Check the air filter; if it's dirty or clogged, replace it with a new one.",
+      "5. Inspect the duct leading to the vent for any visible damage or disconnections.",
+      "6. Reattach the vent cover securely and turn the HVAC system back on."
+    ],
+    "safety_info": "Always turn off the HVAC unit before performing any maintenance to prevent injury or damage.",
+    "tips": [
+      "Check the position of the vent damper to ensure it's open, as it could restrict airflow.",
+      "Consider scheduling regular duct cleaning every few years to prevent buildup that could affect airflow.",
+      "Ensure no furniture or curtains are obstructing the vent in the affected room."
+    ],
+    "id": "qa_020",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "There’s barely any airflow coming from the vents in one room."
+    },
+    "error": null
+  },
+  {
+    "question": "What should I do if my dishwasher isn’t cleaning dishes well and leaves residue?",
+    "answer": "To improve your dishwasher's cleaning performance, clean the filter, inspect the spray arms, and check for proper water temperature. These steps ensure debris isn't obstructing water flow, which is crucial for effective cleaning.",
+    "equipment_problem": "Dishwasher leaving residue on dishes",
+    "tools_required": [
+      "Screwdriver",
+      "Soft brush",
+      "Dish soap",
+      "Bucket or towel"
+    ],
+    "steps": [
+      "TURN OFF the dishwasher and unplug it to ensure safety during the repair process.",
+      "REMOVE the bottom rack to gain access to the filter and debris trap.",
+      "UNSCREW and LIFT out the filter; rinse it under warm water using a soft brush to clear any stuck debris.",
+      "INSPECT the spray arms for clogs by removing them and flushing each nozzle under running water; clean any blockages with a toothpick if necessary.",
+      "CHECK that the water temperature is at least 120°F by running hot water from the kitchen faucet; adjust the water heater if needed."
+    ],
+    "safety_info": "Always unplug the dishwasher before performing maintenance to prevent electrical shock. Ensure to use gloves when handling sharp components.",
+    "tips": [
+      "Run a hot water cycle with a cup of white vinegar placed on the top rack to help dissolve grease and mineral buildup.",
+      "Regularly check and clean the filter every month to prevent future cleaning issues.",
+      "Use a dishwasher cleaner every few months to maintain optimal performance and eliminate residue buildup."
+    ],
+    "id": "qa_021",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "The dishwasher isn’t cleaning dishes well and leaves residue."
+    },
+    "error": null
+  },
+  {
+    "question": "Why won't my washing machine drain and leaves clothes soaking wet?",
+    "answer": "To resolve the drainage issue, first ensure the machine is unplugged to prevent electrical hazards. Next, check the drain hose for kinks or clogs; straighten or clear them as needed. Then, inspect the pump filter for debris and clean it if blocked; ensure water can flow freely. Finally, if problems persist, test the pump by activating a drain cycle and listening for operation; replace the pump if it's silent or non-functional.",
+    "equipment_problem": "Washing machine won't drain",
+    "tools_required": [
+      "Flathead screwdriver",
+      "Phillips screwdriver",
+      "Bucket",
+      "Towel"
+    ],
+    "steps": [
+      "Unplug the washing machine to ensure safety before starting any repair.",
+      "Inspect the drain hose for any kinks or obstructions that might prevent water flow, and fix or replace as necessary.",
+      "Locate and remove the pump filter, usually found at the bottom front of the machine, and clean it thoroughly to remove debris.",
+      "After cleaning, reassemble and perform a drain cycle to check if the pump operates correctly; listen for noises indicating the pump is working."
+    ],
+    "safety_info": "Always unplug the washing machine before starting repairs to avoid electrical shock. Wear gloves if handling sharp objects or debris.",
+    "tips": [
+      "Have a bucket and towel on hand to catch any water that might drain out when you check the filter.",
+      "If the drain hose is clogged, try using a mixture of vinegar and baking soda to break down the buildup before attempting to clear it manually.",
+      "Regularly check and clean the pump filter every few months to prevent future drainage issues."
+    ],
+    "id": "qa_022",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "The washing machine won’t drain and leaves clothes soaking wet."
+    },
+    "error": null
+  },
+  {
+    "question": "Why won't my washing machine drain and why are my clothes still soaking wet?",
+    "answer": "To troubleshoot your washing machine that won't drain, first, check for clogs in the drain hose. Then, inspect the pump filter for debris. Finally, verify that the drain pump is functioning properly. If any parts are damaged or obstructed, replace them as necessary.",
+    "equipment_problem": "Washing machine won't drain",
+    "tools_required": [
+      "Screwdriver (Phillips and flathead)",
+      "Bucket",
+      "Towels",
+      "Pliers"
+    ],
+    "steps": [
+      "1. UNPLUG the washing machine to ensure safety while working on it.",
+      "2. LOCATE the drain hose at the back of the machine and DISCONNECT it from the drain or sink, then PLACE the end of the hose in a bucket to catch any water.",
+      "3. INSPECT the drain hose for kinks or clogs; CLEAN or REPLACE it if found obstructed.",
+      "4. LOCATE and OPEN the pump filter access panel (usually located at the front bottom of the machine) using a screwdriver.",
+      "5. REMOVE the pump filter and CLEAN it under running water to remove lint and debris.",
+      "6. CHECK the drain pump for any visible blockages or damages, TURN the pump manually to ensure it is not stuck.",
+      "7. REASSEMBLE all parts securely, including reattaching the drain hose and the pump filter panel.",
+      "8. PLUG the washing machine back in and RUN a drain cycle to test if the issue is resolved."
+    ],
+    "safety_info": "Always disconnect the washing machine from power before performing repairs to prevent electrical shock. Use caution when handling any sharp objects or tools.",
+    "tips": [
+      "Keep a bucket and towels handy to manage any excess water during the clog inspection to avoid spills.",
+      "Use a flashlight to examine dark areas of the washer, such as behind the pump filter, to spot blockages easily.",
+      "Regularly check and clean the pump filter to avoid future drainage issues, as this can significantly affect machine performance."
+    ],
+    "id": "qa_023",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "The washing machine won’t drain and leaves clothes soaking wet."
+    },
+    "error": null
+  },
+  {
+    "question": "My refrigerator is making a loud humming noise and not cooling properly.",
+    "answer": "To resolve the humming noise and cooling issue, start by inspecting the condenser coils for dirt and dust, as this can impair cooling efficiency. Next, check the evaporator fan in the freezer compartment for obstructions or malfunctions, which can contribute to improper cooling. Finally, examine the compressor for unusual noise or overheating, as a failing compressor may need replacement.",
+    "equipment_problem": "Refrigerator making loud humming noise and not cooling",
+    "tools_required": [
+      "Screwdriver",
+      "Vacuum cleaner with brush attachment",
+      "Multimeter",
+      "Flashlight"
+    ],
+    "steps": [
+      "Unplug the refrigerator to ensure safety while inspecting components.",
+      "Locate the condenser coils, usually at the back or underneath, and clean them thoroughly using a vacuum with a brush attachment to remove any built-up dirt and dust, as this step is crucial for maintaining proper airflow.",
+      "Open the freezer compartment to access the evaporator fan; listen for its operation. If it's not running, check for any ice blockages or disconnects in power using a multimeter to test for voltage.",
+      "Inspect the compressor: gently touch it to see if it's running hot to the touch, which can indicate a failure or problem with the overload protector. If you suspect a fault, test it with a multimeter to check for continuity."
+    ],
+    "safety_info": "Always unplug the refrigerator before beginning any repairs to avoid electric shock. Use caution when handling sharp tools or working in tight spaces.",
+    "tips": [
+      "If the condenser coils are excessively dirty, consider an annual professional cleaning to prevent long-term cooling issues.",
+      "Listen for vibrations that may indicate loose panels or components; tightening screws can quiet the hum.",
+      "Document the disassembly process with pictures if needed, especially when accessing hard-to-reach components, to ensure proper reassembly."
+    ],
+    "id": "qa_024",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "My refrigerator is making a loud humming noise and not cooling properly."
+    },
+    "error": null
+  },
+  {
+    "question": "The window won’t stay open—it keeps sliding down on its own.",
+    "answer": "To fix a window that won’t stay open, you need to replace or adjust the window's balance mechanism to ensure it holds its position. This involves assessing the existing balance, removing the window, and installing a new balance or adjusting the tension as required.",
+    "equipment_problem": "window balance issue",
+    "tools_required": [
+      "screwdriver",
+      "utility knife",
+      "level",
+      "measuring tape",
+      "safety goggles"
+    ],
+    "steps": [
+      "1. Identify the type of window and inspect the balance mechanism to determine if it is damaged or needs adjustment.",
+      "2. Remove any screws or fasteners holding the window in place, and carefully lift the window out of the frame.",
+      "3. Replace the balance mechanism if it is damaged, or adjust the tension as needed to ensure it securely holds the window open."
+    ],
+    "safety_info": "Always wear safety goggles to protect your eyes when working with tools, and ensure the area is clear of obstacles to prevent accidents.",
+    "tips": [
+      "If you're replacing the balance mechanism, make sure to get the correct size and type for your window model.",
+      "Take photographs of each step during disassembly to assist with reassembly.",
+      "Test the window several times after making adjustments to ensure it stays open securely."
+    ],
+    "id": "qa_025",
+    "metadata": {
+      "issue_type": "general_home_repair",
+      "user_query": "The window won’t stay open—it keeps sliding down on its own."
+    },
+    "error": null
+  },
+  {
+    "question": "I installed a new ceiling light fixture but it flickers constantly.",
+    "answer": "Check the connections and voltage supply at the fixture to resolve flickering. Start by turning off the power to the light fixture at the circuit breaker to ensure safety. Next, carefully remove the light fixture to expose the wiring. Inspect and tighten all wire connections to ensure they are secure. Finally, reassemble and restore power to check if the flickering persists. If it continues, consider consulting a licensed electrician as there may be an issue with the circuit or fixture itself.",
+    "equipment_problem": "flickering ceiling light fixture",
+    "tools_required": [
+      "screwdriver",
+      "wire stripper",
+      "voltage tester"
+    ],
+    "steps": [
+      "Turn off the power to the ceiling light fixture at the circuit breaker.",
+      "Remove the light fixture by unscrewing it from the mounting bracket.",
+      "Inspect the wire connections: gently pull the wires apart and check for loose connections.",
+      "Tighten any loose wire nuts or screws to ensure all connections are secure.",
+      "Use a voltage tester to confirm power is being supplied to the fixture correctly.",
+      "Reassemble the light fixture and reinstall it onto the mounting bracket.",
+      "Restore power at the circuit breaker and test the fixture."
+    ],
+    "safety_info": "Always turn off power at the circuit breaker before working on electrical fixtures to avoid electric shock. Use a voltage tester to ensure the wires are not live before handling them.",
+    "tips": [
+      "Label the circuit breaker before turning it off for easy identification later.",
+      "If you encounter frayed or damaged wires, replace them promptly to prevent further issues.",
+      "Consider using a higher wattage-rated LED bulb to reduce flickering caused by underpowered lighting."
+    ],
+    "id": "qa_026",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "I installed a new ceiling light fixture but it flickers constantly."
+    },
+    "error": null
+  },
+  {
+    "question": "I replaced an outlet but now it doesn’t seem to have any power.",
+    "answer": "First, check your circuit breaker to ensure the circuit isn't tripped. Next, turn off the power to the outlet at the breaker box to ensure safety. Remove the outlet cover and outlet itself, and check for loose wires or connections. Tighten any loose wire connections and ensure the wires are properly placed in their corresponding terminals. Replace the outlet, securely fasten the cover, and then restore power at the breaker.",
+    "equipment_problem": "outlet not receiving power",
+    "tools_required": [
+      "screwdriver",
+      "voltage tester",
+      "wire stripper",
+      "flashlight"
+    ],
+    "steps": [
+      "Check the circuit breaker for any tripped switches, as this can cause the outlet to lose power.",
+      "Turn off the power to the outlet by flipping the circuit breaker off. This is crucial for your safety to prevent electrical shock.",
+      "Remove the outlet cover and the outlet itself carefully using a screwdriver to access the wiring.",
+      "Inspect the wires for any loose connections or damaged insulation. Secure any loose connections by tightening the screws on the outlet terminals.",
+      "Reattach the outlet and cover securely, making sure all screws are tight.",
+      "Restore power at the circuit breaker and test the outlet with a voltage tester to ensure it is working properly."
+    ],
+    "safety_info": "Always ensure power is turned off at the circuit breaker before working on electrical outlets to avoid shock. Wear rubber-soled shoes and avoid working on wet surfaces.",
+    "tips": [
+      "Use a voltage tester to confirm the outlet is dead before touching any wires; this adds an extra layer of safety.",
+      "Label the circuit breaker if you frequently work on electrical outlets to easily identify which breaker controls each outlet.",
+      "If uncertain about wire connections, take a photo of the original connections before removal. This can guide you in reconnecting them correctly."
+    ],
+    "id": "qa_027",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "I replaced an outlet but now it doesn’t seem to have any power."
+    },
+    "error": null
+  },
+  {
+    "question": "The air filter looks dirty and I’m not sure how to replace it.",
+    "answer": "To replace your air filter, first, turn off your HVAC system to ensure safety. Next, locate the filter compartment, usually near the blower unit or return vent. Remove the old filter by sliding it out gently, then insert the new filter with the airflow arrows pointing in the correct direction. Finally, restart your HVAC system and check for any unusual noises.",
+    "equipment_problem": "Dirty air filter",
+    "tools_required": [
+      "Screwdriver (if needed to remove the cover)",
+      "New air filter"
+    ],
+    "steps": [
+      "Turn off your HVAC system to prevent any injuries or damage.",
+      "Locate the air filter compartment and remove any cover if necessary.",
+      "Slide out the dirty air filter carefully without damaging the surrounding area.",
+      "Check the filter size on the old filter or its packaging to ensure you purchase the right replacement.",
+      "Insert the new filter into the compartment with the airflow arrows pointing in the correct direction.",
+      "Replace any cover, if applicable, and ensure it is secured properly.",
+      "Turn your HVAC system back on and observe for normal operation."
+    ],
+    "safety_info": "Always turn off power to your HVAC system before performing maintenance to avoid electrical shock.",
+    "tips": [
+      "Check your filter type; some are washable and can be cleaned instead of replaced, extending their lifespan.",
+      "Mark your calendar or set a reminder to change your filter every 1-3 months based on use.",
+      "Inspect the condition of the filter during seasonal maintenance to ensure optimal air quality and system efficiency."
+    ],
+    "id": "qa_028",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "The air filter looks dirty and I’m not sure how to replace it."
+    },
+    "error": null
+  },
+  {
+    "question": "Why won't my washing machine drain, leaving clothes soaking wet?",
+    "answer": "To fix your washing machine that won’t drain, you need to check and clear the drain hose, inspect the pump filter for clogs, and ensure the drain pump is functioning properly. Begin by unplugging the machine for safety, then follow the steps outlined below to diagnose and repair the issue.",
+    "equipment_problem": "Washing machine won't drain",
+    "tools_required": [
+      "Flathead screwdriver",
+      "Phillips screwdriver",
+      "Bucket",
+      "Towels"
+    ],
+    "steps": [
+      "UNPLUG the washing machine from the electrical outlet to ensure your safety during the repair.",
+      "LOCATE the drain hose at the back of the machine, DISCONNECT it from both the machine and the wall drain, and CHECK for kinks, clogs, or blockages. CLEAR any obstructions found.",
+      "PLACE a bucket beneath the drain filter access panel, USUALLY located at the front bottom of the machine, then OPEN the panel by removing screws using a screwdriver.",
+      "DRAIN any residual water from the machine by opening the filter cap slowly. CLEAN any lint, coins, or debris found in the filter and around the pump area.",
+      "REASSEMBLE the filter and the access panel, RECONNECT the drain hose, then PLUG the washing machine back in and TEST the drain cycle."
+    ],
+    "safety_info": "Always unplug the washing machine before performing any repairs to prevent electric shock. Wear gloves when handling components to avoid injury from sharp edges.",
+    "tips": [
+      "If the hose appears clear but water still won’t drain, listen for unusual sounds when attempting to drain—this could indicate a faulty pump.",
+      "Regular maintenance, such as cleaning the filter every few months, can help prevent future drainage issues.",
+      "Consider checking your home's plumbing for any additional blockages if issues persist after addressing the machine."
+    ],
+    "id": "qa_029",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "The washing machine won’t drain and leaves clothes soaking wet."
+    },
+    "error": null
+  },
+  {
+    "question": "There’s a constant drip from my bathroom faucet even when it’s turned off.",
+    "answer": "To fix a dripping faucet, you will typically need to replace the washer or cartridge. Start by turning off the water supply and drain the faucet. Disassemble the faucet, inspect the washer or cartridge for wear, and replace it as needed before reassembling the faucet.",
+    "equipment_problem": "dripping faucet",
+    "tools_required": [
+      "screwdriver",
+      "adjustable wrench",
+      "plumber's tape"
+    ],
+    "steps": [
+      "Turn off the water supply to the faucet.",
+      "Drain any remaining water by opening the faucet.",
+      "Use a screwdriver to remove the handle and then an adjustable wrench to unscrew the faucet assembly.",
+      "Inspect the washer or cartridge for damage and replace it if needed.",
+      "Reassemble the faucet, ensuring all parts are tightened properly.",
+      "Turn the water supply back on and test for leaks."
+    ],
+    "safety_info": "Wear safety goggles to protect your eyes from potential splashes and ensure the area is dry to prevent slips.",
+    "tips": [
+      "Take the old washer or cartridge to the hardware store to ensure you get an exact match.",
+      "Keep a towel handy to wipe up any drips during the repair.",
+      "If you're unsure about any step, consult a plumbing guide or video specific to your faucet model."
+    ],
+    "id": "qa_030",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "There’s a constant drip from my bathroom faucet even when it’s turned off."
+    },
+    "error": null
+  },
+  {
+    "question": "There’s a constant drip from my bathroom faucet even when it’s turned off.",
+    "answer": "To fix a dripping faucet, start by turning off the water supply. Then, remove the faucet handle to access the cartridge or washer, which is often the cause of the leak. Replace the faulty part, reassemble the faucet, and turn the water supply back on to test.",
+    "equipment_problem": "dripping faucet",
+    "tools_required": [
+      "screwdriver",
+      "adjustable wrench",
+      "replacement cartridge or washer"
+    ],
+    "steps": [
+      "1. Turn off the water supply to avoid flooding.",
+      "2. Remove the faucet handle by unscrewing it.",
+      "3. Access and inspect the cartridge or washer for damage.",
+      "4. Replace the faulty part with a new one.",
+      "5. Reassemble the faucet and turn the water supply back on."
+    ],
+    "safety_info": "Always ensure the water supply is shut off before starting repairs to prevent water damage and potential injury.",
+    "tips": [
+      "Take the old cartridge or washer with you to the hardware store to ensure you get the correct replacement.",
+      "Keep a towel nearby to catch any remaining water in the faucet.",
+      "Make sure all parts are tightened properly to avoid future leaks."
+    ],
+    "id": "qa_031",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "There’s a constant drip from my bathroom faucet even when it’s turned off."
+    },
+    "error": null
+  },
+  {
+    "question": "My AC unit outside is making a rattling noise and vibrating. What should I do?",
+    "answer": "To diagnose and resolve the rattling noise and vibration in your AC unit, first, turn off the power to the unit at the circuit breaker to ensure safety. Next, inspect the exterior of the unit for loose screws or debris that may be causing the noise, and tighten or remove as needed. Then, check the fan blades for any damage or obstruction; clear any debris and, if necessary, replace any damaged blades. Lastly, restore power to the unit and observe if the noise persists.",
+    "equipment_problem": "AC unit making rattling noise and vibrating",
+    "tools_required": [
+      "Screwdriver",
+      "Wrench",
+      "Garden hose",
+      "Flashlight"
+    ],
+    "steps": [
+      "Turn off the power to the AC unit at the circuit breaker to prevent electrical shock.",
+      "Inspect the outer casing for loose screws and tighten them to secure any parts that may vibrate.",
+      "Examine the fan blades for debris or damage; remove any obstruction and replace blades if necessary.",
+      "Check for any loose wiring and secure them to prevent additional rattling.",
+      "Restore power at the circuit breaker and listen for any remaining noise."
+    ],
+    "safety_info": "Always ensure the power is turned off before working on the AC unit to prevent electrical hazards. Wear gloves to protect your hands from sharp edges.",
+    "tips": [
+      "Before starting, jot down which screws or parts you disassemble to make reassembly easier.",
+      "Using a flashlight can help you inspect hard-to-see areas inside the unit.",
+      "Consider checking the manufacturer's manual for specific troubleshooting tips related to your unit model."
+    ],
+    "id": "qa_032",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "The AC unit outside is making a rattling noise and vibrating."
+    },
+    "error": null
+  },
+  {
+    "question": "The cabinet door fell off because the hinge screws pulled out of the wood.",
+    "answer": "Use toothpicks with wood glue to repair the hole where the screws pulled out. This creates a stronger grip for the screws in the wood. Reinsert the screws once the glue dries.",
+    "equipment_problem": "Cabinet door hinge screws pulled out of wood",
+    "tools_required": [
+      "Screwdriver",
+      "Wood glue",
+      "Toothpicks",
+      "Drill (if necessary)"
+    ],
+    "steps": [
+      "Remove any remaining screws and detach the hinge from the cabinet door.",
+      "Fill the screw holes with a generous amount of wood glue and insert toothpicks into the holes until they are full.",
+      "Allow the wood glue to dry completely according to the manufacturer's instructions.",
+      "Trim any excess toothpick that sticks out from the holes.",
+      "Reattach the hinge to the cabinet and tighten the screws securely."
+    ],
+    "safety_info": "Wear safety glasses when using drill or screws to prevent injury from debris.",
+    "tips": [
+      "Consider using larger screws for extra support if the wood is still in good condition.",
+      "If the wood is damaged, consider using a wood filler to repair the area before reinserting screws."
+    ],
+    "id": "qa_033",
+    "metadata": {
+      "issue_type": "general_home_repair",
+      "user_query": "The cabinet door fell off because the hinge screws pulled out of the wood."
+    },
+    "error": null
+  },
+  {
+    "question": "I set the heat to 70 but the house stays cold and the system runs constantly.",
+    "answer": "Check the thermostat calibration and inspect the furnace for blockages. If the thermostat is not accurate, recalibrate or replace it. If everything seems fine, consider checking the air filters and vents for dirt accumulation which can impede airflow.",
+    "equipment_problem": "Thermostat malfunction or airflow issues",
+    "tools_required": [
+      "Screwdriver",
+      "Vacuum cleaner with brush attachment",
+      "Replacement air filter (if necessary)"
+    ],
+    "steps": [
+      "Turn off the thermostat and set it to a lower temperature to stop the system temporarily.",
+      "Remove the cover of the thermostat using a screwdriver and check for loose wiring or signs of wear; reconnect or replace as needed to ensure proper functioning.",
+      "Inspect the air filter in the HVAC system; if it's dirty or clogged, replace it with a new one to promote better airflow.",
+      "Check all vents and registers around your home; vacuum any dust or debris that could be blocking airflow."
+    ],
+    "safety_info": "Always turn off the power to the HVAC system before performing any maintenance to avoid electric shock.",
+    "tips": [
+      "Consider using a digital thermostat that can provide more accurate temperature readings and scheduling options.",
+      "Schedule regular seasonal HVAC maintenance to keep your system efficient and prevent issues from arising.",
+      "Monitor your home’s insulation levels; inadequate insulation can prevent warm air from staying in your home."
+    ],
+    "id": "qa_034",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "I set the heat to 70 but the house stays cold and the system runs constantly."
+    },
+    "error": null
+  },
+  {
+    "question": "My dryer spins but doesn’t produce any heat.",
+    "answer": "To fix a dryer that spins but doesn't heat, first verify the power supply by checking the circuit breaker and ensuring that the dryer is plugged in. Next, inspect the thermal fuse located near the exhaust vent; if it's blown, it needs replacement. Finally, examine the heating element for continuity using a multimeter; replace it if necessary. Testing these components helps identify and resolve heat-related issues effectively.",
+    "equipment_problem": "Dryer not producing heat",
+    "tools_required": [
+      "Screwdriver",
+      "Multimeter",
+      "Replacement thermal fuse",
+      "Replacement heating element"
+    ],
+    "steps": [
+      "Check the dryer’s power supply by ensuring it's plugged in and inspecting the circuit breaker to reset if tripped. This is crucial as insufficient power can prevent the heating element from functioning.",
+      "Remove the back panel of the dryer using a screwdriver to access the thermal fuse. Inspect this fuse for any signs of damage or continuity using the multimeter. A blown thermal fuse interrupts the heating circuit, which is a common cause for lack of heat.",
+      "If the thermal fuse is intact, locate the heating element and check for continuity with the multimeter. Replace the heating element if it shows no continuity as this indicates it is faulty and must be replaced to restore heating functionality."
+    ],
+    "safety_info": "Always disconnect the dryer from the power outlet before starting any repairs to avoid electric shock. Wear gloves to protect your hands from sharp edges.",
+    "tips": [
+      "Label wires and components as you disconnect them to simplify reassembly later.",
+      "If you need to replace the thermal fuse, ensure you get one rated specifically for your dryer model for compatibility.",
+      "While accessing the heating element, clean out any lint buildup inside the dryer as this will improve efficiency and reduce fire hazards."
+    ],
+    "id": "qa_035",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "My dryer spins but doesn’t produce any heat."
+    },
+    "error": null
+  },
+  {
+    "question": "There’s barely any airflow coming from the vents in one room.",
+    "answer": "Start by checking and replacing the air filter, which can restrict airflow if clogged. Next, inspect the vents for blockages, like furniture or dirt, and clean them. Finally, ensure the air registers in the affected room are open to allow for maximum airflow.",
+    "equipment_problem": "insufficient airflow from vents",
+    "tools_required": [
+      "screwdriver",
+      "vacuum cleaner",
+      "replacement air filter"
+    ],
+    "steps": [
+      "Turn off the HVAC system to ensure safety during maintenance.",
+      "Locate and remove the air filter; check if it is dirty or clogged and replace it if necessary.",
+      "Inspect the vents in the affected room; clear any obstructions like furniture or debris to enhance airflow.",
+      "Open the air registers in the room; ensure they are fully functional and not closed.",
+      "Turn the HVAC system back on and check the airflow again."
+    ],
+    "safety_info": "Always ensure the HVAC system is turned off before performing maintenance to avoid electrical hazards.",
+    "tips": [
+      "Check the air filter every month, especially during peak usage seasons, to maintain optimal airflow.",
+      "Use a high-efficiency particulate air (HEPA) filter if you have allergies; it can improve air quality and system efficiency.",
+      "Consider scheduling annual HVAC maintenance to catch issues before they affect airflow."
+    ],
+    "id": "qa_036",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "There’s barely any airflow coming from the vents in one room."
+    },
+    "error": null
+  },
+  {
+    "question": "I replaced an outlet but now it doesn’t seem to have any power.",
+    "answer": "Check if the circuit breaker has tripped and reset it if necessary. Inspect the outlet connections to ensure wires are tightened correctly. Lastly, use a multimeter to verify there's voltage at the outlet.",
+    "equipment_problem": "outlet not receiving power",
+    "tools_required": [
+      "screwdriver",
+      "multimeter",
+      "voltage tester"
+    ],
+    "steps": [
+      "Turn off the circuit breaker that supplies power to the outlet to ensure safety during inspection.",
+      "Remove the cover plate and unscrew the outlet from the electrical box to access the wiring.",
+      "Check if the wires are securely connected to the outlet screws, making sure both the hot (black or red) and neutral (white) wires are attached properly.",
+      "Reset any tripped circuit breakers that may have cut power to the outlet before replacing the outlet cover.",
+      "Use a multimeter or voltage tester to check for voltage at the terminals of the outlet; this confirms if the outlet is functioning."
+    ],
+    "safety_info": "Always turn off power at the circuit breaker before starting any electrical work to prevent electric shock. Use insulated tools and wear rubber-soled shoes to minimize risk.",
+    "tips": [
+      "If the outlet still does not power on after checking the connections, consider whether other outlets or devices on the same circuit are affected, as that may indicate a larger issue.",
+      "Keep the circuit diagram or outlet wiring color codes handy while working; this can help identify proper connections and troubleshoot effectively."
+    ],
+    "id": "qa_037",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "I replaced an outlet but now it doesn’t seem to have any power."
+    },
+    "error": null
+  },
+  {
+    "question": "What can I do if my dishwasher isn’t cleaning dishes well and leaves residue?",
+    "answer": "To improve your dishwasher's cleaning performance, first, clean the filter by removing it and rinsing it under running water to remove debris. Next, inspect the spray arms for clogs by detaching them and using a toothpick to clear any obstructions. Finally, check the detergent dispenser for any residue buildup and clean it if necessary, ensuring that the detergent is not expired for optimal cleaning efficiency.",
+    "equipment_problem": "Dishwasher not cleaning dishes properly",
+    "tools_required": [
+      "Phillips screwdriver",
+      "Toothpick",
+      "Soft cloth"
+    ],
+    "steps": [
+      "Turn off and unplug the dishwasher to ensure safety during repairs.",
+      "Remove the filter by twisting it counterclockwise and rinsing it under clean water to clear food particles and debris, necessary for proper water flow and cleaning performance.",
+      "Detach the spray arms by unscrewing them using a Phillips screwdriver and inspect for clogs, using a toothpick to clean out any food particles or mineral buildup that might obstruct spray patterns.",
+      "Wipe down the detergent dispenser with a soft cloth to remove any residue, ensuring the detergent can flow freely during the wash cycle, which is essential for effective cleaning.",
+      "Reassemble the spray arms and filter back into place, making sure they are secured tightly to prevent leaks."
+    ],
+    "safety_info": "Always unplug the dishwasher before conducting any repairs to avoid electrical shocks. Allow the appliance to cool down if it has been recently used.",
+    "tips": [
+      "Use a vinegar wash cycle once a month to help dissolve mineral buildup inside the dishwasher.",
+      "Run hot water in the sink before starting the dishwasher to ensure the appliance begins with hot water, which enhances cleaning efficiency.",
+      "Avoid overloading the dishwasher; ensure that dishes are spaced appropriately to allow for optimal water flow."
+    ],
+    "id": "qa_038",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "The dishwasher isn’t cleaning dishes well and leaves residue."
+    },
+    "error": null
+  },
+  {
+    "question": "Why is my washing machine not draining and leaving clothes soaking wet?",
+    "answer": "To address a washing machine that won't drain, first unplug the machine to ensure safety. Next, remove the drain hose from the back of the machine and check for clogs by running water through it. After that, inspect the filter located at the front bottom of the machine; clean it thoroughly to remove debris. Finally, reassemble everything and plug the machine back in to test the drain function.",
+    "equipment_problem": "Washing machine not draining",
+    "tools_required": [
+      "Screwdriver",
+      "Bucket",
+      "Towel"
+    ],
+    "steps": [
+      "Unplug the washing machine to ensure safety while you work on it.",
+      "Locate the drain hose at the back of the machine, and detach it from its connector.",
+      "Inspect and clean the drain hose by running water through it; clear any blockages.",
+      "Access the filter, usually located at the front bottom of the machine; remove it and clean any lint or debris.",
+      "Reattach the drain hose and filter securely before reconnecting the machine to power.",
+      "Run a quick drain cycle to test if the issue has been resolved."
+    ],
+    "safety_info": "Always unplug the washing machine before performing any maintenance to prevent electrical shock.",
+    "tips": [
+      "Place a bucket under the drain hose during the cleaning process to catch any residual water.",
+      "Keep a towel handy to wipe up spills when removing the hose or filter.",
+      "Inspect the drain pump for any foreign objects if the problem persists after cleaning the hose and filter."
+    ],
+    "id": "qa_039",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "The washing machine won’t drain and leaves clothes soaking wet."
+    },
+    "error": null
+  },
+  {
+    "question": "My dryer spins but doesn’t produce any heat.",
+    "answer": "To diagnose and fix a dryer spinning without heat, first, check the thermal fuse for continuity, as this safety device prevents overheating. If the fuse is blown, replace it with a new one. Secondly, inspect the heating element for breaks; if damaged, it must be replaced. Finally, verify that the dryer vent is not obstructed, as restricted airflow can prevent proper heating.",
+    "equipment_problem": "Dryer spins but does not heat",
+    "tools_required": [
+      "Multimeter",
+      "Screwdriver",
+      "Wrench",
+      "Replacement thermal fuse",
+      "Replacement heating element"
+    ],
+    "steps": [
+      "Unplug the dryer to ensure safety before any repairs.",
+      "Locate and remove the rear access panel using a screwdriver to access the thermal fuse.",
+      "Test the thermal fuse with a multimeter for continuity; if it shows no continuity, replace it.",
+      "Check the heating element for visible damage or breaks; replace it if defective.",
+      "Reassemble the dryer by replacing the access panel and plugging it back in.",
+      "Run the dryer on a heat cycle to confirm the repair."
+    ],
+    "safety_info": "Always unplug the dryer before performing any repairs to avoid electrical shock. Wear gloves to protect your hands from sharp edges.",
+    "tips": [
+      "Keep track of the screws and small parts by using a magnetic tray during disassembly.",
+      "Check the vent ducts for lint buildup; clean them thoroughly to improve dryer efficiency.",
+      "If unsure about the multimeter readings, consult a user manual or seek assistance to avoid misdiagnosis."
+    ],
+    "id": "qa_040",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "My dryer spins but doesn’t produce any heat."
+    },
+    "error": null
+  },
+  {
+    "question": "I replaced an outlet but now it doesn’t seem to have any power.",
+    "answer": "Check the connection of the wires inside the outlet and the circuit breaker. Ensure the wires are securely fastened to the outlet's terminals, and reset the circuit breaker if necessary. Finally, use a multimeter to test for voltage at the outlet, confirming whether the problem is with the outlet or the wiring.",
+    "equipment_problem": "outlet not receiving power",
+    "tools_required": [
+      "screwdriver",
+      "multimeter",
+      "wire stripper"
+    ],
+    "steps": [
+      "Turn off the power at the circuit breaker to prevent any electrical shock.",
+      "Unscrew the outlet cover plate and the outlet itself to access the wiring.",
+      "Examine and tighten all wire connections at the outlet: ensure the hot (black) wire is on the brass screw, the neutral (white) wire on the silver screw, and ground (green or bare) wire on the ground screw.",
+      "Reset the circuit breaker by turning it off and then back on. Check if the outlet now has power.",
+      "Use a multimeter set to AC voltage to test the outlet: place one probe in each slot. If the reading is below 110-120 volts, consult a professional."
+    ],
+    "safety_info": "Always ensure the power is off before working on electrical components. Use insulated tools to minimize the risk of shock, and avoid touching wires with bare hands.",
+    "tips": [
+      "Use wire nuts to add stability to the connections, ensuring they do not come loose over time.",
+      "Label the breakers when you find which one controls the outlet to avoid future confusion.",
+      "If unsure about any step or if you encounter unexpected issues, consider contacting a licensed electrician to prevent hazards."
+    ],
+    "id": "qa_041",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "I replaced an outlet but now it doesn’t seem to have any power."
+    },
+    "error": null
+  },
+  {
+    "question": "My front door sticks and won’t close smoothly anymore.",
+    "answer": "To fix a sticking front door, adjust the door hinges and check for misalignment.",
+    "equipment_problem": "sticking front door",
+    "tools_required": [
+      "screwdriver",
+      "door shim or thin cardboard",
+      "level",
+      "sandpaper"
+    ],
+    "steps": [
+      "1. Inspect the hinges and screws to see if they are loose. Tighten them if necessary, as loose hinges can cause misalignment.",
+      "2. Use a level to check if the door is properly aligned in the frame. If it's tilted, place a shim or thin cardboard under the lower hinge to lift it slightly.",
+      "3. If the door still sticks, sand the edges where it rubs against the frame, removing any excess material."
+    ],
+    "safety_info": "Wear safety goggles when sanding to protect your eyes from dust and debris.",
+    "tips": [
+      "Lubricate the hinges with WD-40 or a similar product after adjustment to ensure smooth operation.",
+      "If the door continues to stick after sanding, check for warped wood or replace the hinges."
+    ],
+    "id": "qa_042",
+    "metadata": {
+      "issue_type": "general_home_repair",
+      "user_query": "My front door sticks and won’t close smoothly anymore."
+    },
+    "error": null
+  },
+  {
+    "question": "My washing machine won't drain and leaves clothes soaking wet. What should I do?",
+    "answer": "To fix your washing machine that won't drain, check and clear the drain pump filter, inspect the drain hose for clogs or kinks, and test the pump's operation.",
+    "equipment_problem": "Washing machine not draining",
+    "tools_required": [
+      "Flathead screwdriver",
+      "Bucket",
+      "Towels",
+      "Pliers"
+    ],
+    "steps": [
+      "1. UNPLUG the washing machine to ensure safety from electric shock.",
+      "2. LOCATE the drain pump filter, usually found at the front bottom of the machine, and OPEN the access panel using a screwdriver.",
+      "3. PLACE a bucket under the filter to catch any water and REMOVE the filter by turning it counterclockwise; CLEAN any debris that may block it.",
+      "4. CHECK the drain hose for any visible clogs or kinks; STRAIGHTEN or CLEAR it if necessary.",
+      "5. PLUG the machine back in and RUN a rinse cycle to TEST if it drains properly."
+    ],
+    "safety_info": "Always unplug the machine before performing any repairs to avoid electrocution. Wear gloves to protect your hands from sharp edges during the repair.",
+    "tips": [
+      "Before checking the filter, lay down towels to soak up any spillage when you remove it.",
+      "If the drain hose is clogged, you can use a plumbing snake to reach deeper into the hose to clear obstructions.",
+      "Check the owner's manual for the specific location of the drain pump filter and for any specific instructions on accessing it."
+    ],
+    "id": "qa_043",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "The washing machine won’t drain and leaves clothes soaking wet."
+    },
+    "error": null
+  },
+  {
+    "question": "The toilet keeps running after flushing and won’t stop unless I jiggle the handle.",
+    "answer": "The issue is likely with the flapper valve or the fill valve. You'll need to inspect and possibly replace these components to stop the leak.",
+    "equipment_problem": "Toilet running continuously",
+    "tools_required": [
+      "Adjustable wrench",
+      "Screwdriver",
+      "Bucket or towel"
+    ],
+    "steps": [
+      "Turn off the water supply to the toilet.",
+      "Remove the tank lid and check the flapper; ensure it sits correctly on the flush valve.",
+      "If the flapper is worn out, replace it and also check the fill valve for proper functioning."
+    ],
+    "safety_info": "Always turn off the water supply before working on plumbing fixtures to prevent flooding and ensure safe working conditions.",
+    "tips": [
+      "Take the old flapper with you to the store to match it correctly.",
+      "Test the flapper by lifting it manually; it should seal tightly down.",
+      "Make sure to check the chain length; it shouldn't be too tight or too loose."
+    ],
+    "id": "qa_044",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "The toilet keeps running after flushing and won’t stop unless I jiggle the handle."
+    },
+    "error": null
+  },
+  {
+    "question": "Why is my washing machine not draining and leaving my clothes soaking wet?",
+    "answer": "To resolve your washing machine's draining issue, follow these steps: 1. **Unplug the washing machine** to ensure safety before performing any repairs. 2. **Check the drain hose** for kinks or blockages; this step is crucial because a blocked drain prevents water from exiting the machine. Clear any obstructions or straighten bends. 3. **Inspect the filter** or pump for debris. Remove the access panel if necessary, as a clogged filter can restrict water flow and cause drainage failures. Clean the filter thoroughly. 4. **Test the drain pump** by turning on the machine to see if it activates; a malfunctioning pump will require replacement, as it is essential for water drainage.",
+    "equipment_problem": "Washing machine not draining",
+    "tools_required": [
+      "Screwdriver",
+      "Basin or towel",
+      "Flashlight"
+    ],
+    "steps": [
+      "Unplug the washing machine to avoid any electrical hazards during maintenance.",
+      "Locate the drain hose at the back of the machine. Inspect it for any kinks, bends, or blockages and straighten or clear it if needed.",
+      "Find the access panel for the filter (often at the front near the bottom). Use a screwdriver to remove it.",
+      "Remove the filter and clean it of any lint or debris. Place a basin or towel under the filter area to catch any residual water.",
+      "Reassemble the filter and access panel securely before moving on.",
+      "Run a short cycle to test the drainage function; observe whether the drain pump engages."
+    ],
+    "safety_info": "Always unplug the washing machine before attempting any repairs to prevent electrical shock. Wear gloves to protect against sharp objects and dirt.",
+    "tips": [
+      "Ensure the drain hose is not submerged in water, as that can create a siphoning effect preventing proper drainage.",
+      "Keep a towel handy to wipe up any spills from the filter area when removing it.",
+      "Regularly clean the filter and check the drain hose to prevent future drainage issues."
+    ],
+    "id": "qa_045",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "The washing machine won’t drain and leaves clothes soaking wet."
+    },
+    "error": null
+  },
+  {
+    "question": "Why did the shower pressure drop suddenly and barely spray water now?",
+    "answer": "The drop in shower pressure could be due to a clogged showerhead or a problem with the plumbing. Start by removing the showerhead and cleaning it to ensure water can flow freely. If the issue persists, check the water supply lines for any kinks or blockages.",
+    "equipment_problem": "Low shower pressure",
+    "tools_required": [
+      "Adjustable wrench",
+      "Bucket or container",
+      "Old toothbrush or small brush",
+      "Towel"
+    ],
+    "steps": [
+      "Shut off the water supply to the shower.",
+      "Remove the showerhead using an adjustable wrench.",
+      "Soak the showerhead in vinegar for an hour, then scrub with a brush to remove mineral deposits.",
+      "Reattach the showerhead and turn the water supply back on to check for improvement."
+    ],
+    "safety_info": "Always ensure the water supply is turned off before attempting repairs to avoid water damage or injury.",
+    "tips": [
+      "Use a towel to catch any water that may spill when removing the showerhead.",
+      "If the showerhead is still clogged after cleaning, consider replacing it.",
+      "Regularly clean your showerhead to prevent future clogs."
+    ],
+    "id": "qa_046",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "The shower pressure dropped suddenly and barely sprays water now."
+    },
+    "error": null
+  },
+  {
+    "question": "I set the heat to 70 but the house stays cold and the system runs constantly.",
+    "answer": "Check the thermostat, inspect the air filter, and examine the vents to resolve the heating issue.",
+    "equipment_problem": "Thermostat not regulating heat",
+    "tools_required": [
+      "Phillips screwdriver",
+      "Vacuum cleaner with brush attachment",
+      "Ladder (if thermostat is high up)"
+    ],
+    "steps": [
+      "1. Inspect the thermostat: Remove the cover using a Phillips screwdriver. Ensure it is set to 'heat' and set to your desired temperature. If it appears damaged or the display is malfunctioning, consider replacing it.",
+      "2. Replace or clean the air filter: Locate your air filter, usually found in the return air duct or the blower compartment. Remove it and check for dirt buildup. If dirty, replace it with a new filter or vacuum it out thoroughly.",
+      "3. Examine the vents: Check all supply vents to ensure they are open and not obstructed. Clear any obstructions and dust with a vacuum cleaner using a brush attachment.",
+      "4. Reset the system: Turn off the power to your HVAC unit at the circuit breaker, wait a few moments, and then turn it back on to reset the system."
+    ],
+    "safety_info": "When handling electrical components, always turn off power at the circuit breaker to prevent shock. Use a sturdy ladder if accessing high thermostats to avoid falls.",
+    "tips": [
+      "Use a good-quality air filter with a MERV rating suitable for your system to ensure better airflow and efficiency.",
+      "Schedule maintenance in the fall and spring to ensure your heating and cooling systems are ready for peak seasons.",
+      "Consider upgrading to a programmable thermostat, as this can help manage your heating more efficiently, saving energy and improving comfort."
+    ],
+    "id": "qa_047",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "I set the heat to 70 but the house stays cold and the system runs constantly."
+    },
+    "error": null
+  },
+  {
+    "question": "There’s a constant drip from my bathroom faucet even when it’s turned off.",
+    "answer": "You can fix a dripping faucet by replacing the washer or cartridge inside. First, turn off the water supply, then disassemble the faucet to access the internal components.",
+    "equipment_problem": "dripping faucet",
+    "tools_required": [
+      "adjustable wrench",
+      "screwdriver",
+      "plumber's grease"
+    ],
+    "steps": [
+      "1. Turn off the water supply to the faucet under the sink.",
+      "2. Use a screwdriver to remove the handle by taking out the screw and lifting the handle off.",
+      "3. Depending on the faucet type, either replace the rubber washer or the cartridge, then reassemble the faucet."
+    ],
+    "safety_info": "Always ensure the water supply is turned off before starting any repair to prevent flooding or injury.",
+    "tips": [
+      "Keep a towel handy to catch any water that may spill during the repair.",
+      "Take the old washer or cartridge to the hardware store to ensure you purchase an exact replacement.",
+      "Apply plumber's grease to the new parts for better performance."
+    ],
+    "id": "qa_048",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "There’s a constant drip from my bathroom faucet even when it’s turned off."
+    },
+    "error": null
+  },
+  {
+    "question": "My refrigerator is making a loud humming noise and not cooling properly.",
+    "answer": "To repair your refrigerator, check the condenser fan for proper operation, as a malfunctioning fan can cause the sounds and cooling issues. If the fan is obstructed or damaged, clean or replace it. Additionally, inspect the compressor to ensure it is functioning and not overheating.",
+    "equipment_problem": "Refrigerator making loud humming noise and not cooling",
+    "tools_required": [
+      "Screwdriver",
+      "Multimeter",
+      "Vacuum cleaner or brush",
+      "Replacement condenser fan (if needed)"
+    ],
+    "steps": [
+      "UNPLUG the refrigerator to ensure safety before starting any repairs.",
+      "LOCATE the condenser coil, typically at the back or bottom of the refrigerator, and CLEAN it using a vacuum or brush to remove dust and debris that can hinder performance.",
+      "EXAMINE the condenser fan by removing the back panel (if applicable) and TURN it by hand to ensure it moves freely; if it does not, REPLACE it with a new one.",
+      "USE a multimeter to TEST the compressor for continuity to ensure it’s functioning properly; if not, you may need to REPLACE the compressor or seek professional help.",
+      "PLUG the refrigerator back in and MONITOR the unit to ensure that it is cooling properly and the noise has subsided."
+    ],
+    "safety_info": "Always unplug the refrigerator before performing any repairs to avoid electrical shock. Wear safety gloves to protect your hands from sharp edges or debris.",
+    "tips": [
+      "Ensure the refrigerator is level, as uneven placement can cause unusual noises.",
+      "Regularly clean the condenser coils at least twice a year to prevent overheating and maintain efficiency.",
+      "Check the door seals for any gaps that could cause the refrigerator to work harder, which can lead to abnormal noises and cooling problems."
+    ],
+    "id": "qa_049",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "My refrigerator is making a loud humming noise and not cooling properly."
+    },
+    "error": null
+  },
+  {
+    "question": "My refrigerator is making a loud humming noise and not cooling properly.",
+    "answer": "To fix your refrigerator's humming noise and cooling issue, follow these steps: 1. **Unplug the refrigerator** to ensure safety before repairing. 2. **Remove the back panel** of the fridge to access the compressor and condenser fan. 3. **Inspect the compressor** for any obstruction or dust buildup; clean any debris. 4. **Check the condenser fan** to ensure it spins freely and isn’t damaged; replace if necessary. 5. **Reconnect power** and monitor the refrigerator for noise and cooling performance.",
+    "equipment_problem": "Refrigerator making a loud humming noise and not cooling properly",
+    "tools_required": [
+      "Screwdriver",
+      "Vacuum cleaner with hose attachment",
+      "Flashlight"
+    ],
+    "steps": [
+      "Unplug the refrigerator to ensure safety.",
+      "Remove the back panel to access the internal components.",
+      "Inspect the compressor for debris and clean it to enhance airflow.",
+      "Check the condenser fan for obstruction or damage; replace if it doesn't spin.",
+      "Reconnect the refrigerator's power and observe its performance over the next few hours."
+    ],
+    "safety_info": "Always unplug the refrigerator before performing any maintenance work. Handle all tools carefully to avoid injury.",
+    "tips": [
+      "Use a vacuum cleaner to remove fine dust and pet hair from the compressor for better heat dissipation.",
+      "Ensure the refrigerator has enough ventilation space around it to prevent overheating.",
+      "If cooling issues persist after cleaning, consider consulting a professional technician, as refrigerant leaks could be involved."
+    ],
+    "id": "qa_050",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "My refrigerator is making a loud humming noise and not cooling properly."
+    },
+    "error": null
+  }
+]

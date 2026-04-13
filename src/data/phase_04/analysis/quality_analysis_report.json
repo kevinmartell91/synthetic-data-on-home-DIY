@@ -1,0 +1,47 @@
+{
+  "total_samples": 50,
+  "overall_quality_pass_rate": 1.0,
+  "average_quality_score": 1.0,
+  "dimension_analysis": {
+    "answer_coherence": {
+      "pass_count": 50,
+      "fail_count": 0,
+      "pass_rate": 1.0
+    },
+    "step_actionability": {
+      "pass_count": 50,
+      "fail_count": 0,
+      "pass_rate": 1.0
+    },
+    "tool_realism": {
+      "pass_count": 50,
+      "fail_count": 0,
+      "pass_rate": 1.0
+    },
+    "safety_specificity": {
+      "pass_count": 50,
+      "fail_count": 0,
+      "pass_rate": 1.0
+    },
+    "tip_usefulness": {
+      "pass_count": 50,
+      "fail_count": 0,
+      "pass_rate": 1.0
+    },
+    "problem_answer_alignment": {
+      "pass_count": 50,
+      "fail_count": 0,
+      "pass_rate": 1.0
+    },
+    "appropriate_scope": {
+      "pass_count": 50,
+      "fail_count": 0,
+      "pass_rate": 1.0
+    },
+    "category_accuracy": {
+      "pass_count": 50,
+      "fail_count": 0,
+      "pass_rate": 1.0
+    }
+  }
+}

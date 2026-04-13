@@ -1,0 +1,31 @@
+{
+  "total_samples": 50,
+  "overall_failure_rate": 0.22,
+  "overall_quality_pass_rate": 1.0,
+  "failed_samples": 11,
+  "quality_pass_samples": 50,
+  "worst_category_by_failure": {
+    "category": "general_home_repair",
+    "failure_rate": 0.333
+  },
+  "worst_quality_dimension": null,
+  "top_failure_quality_pairs": [],
+  "failure_mode_frequencies": {
+    "incomplete_answer": 8,
+    "safety_violations": 0,
+    "unrealistic_tools": 0,
+    "overcomplicated_solution": 2,
+    "missing_context": 7,
+    "poor_quality_tips": 4
+  },
+  "quality_dimension_pass_rates": {
+    "answer_coherence": 1.0,
+    "step_actionability": 1.0,
+    "tool_realism": 1.0,
+    "safety_specificity": 1.0,
+    "tip_usefulness": 1.0,
+    "problem_answer_alignment": 1.0,
+    "appropriate_scope": 1.0,
+    "category_accuracy": 1.0
+  }
+}

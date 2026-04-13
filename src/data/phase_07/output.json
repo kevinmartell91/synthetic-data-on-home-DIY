@@ -1,0 +1,2763 @@
+[
+  {
+    "question": "My dryer takes too long to dry clothes — is this something I can handle myself?",
+    "answer": "Tools: dryer vent brush kit, vacuum cleaner, screwdriver set, and dish soap\n\n1. Pull the dryer away from the wall and disconnect the vent hose from the back\n2. Use a dryer vent brush kit to clean lint from inside the vent hose and the wall duct\n3. Go outside and check the exterior vent flap — clear any debris, lint, or bird nests\n4. Clean the lint screen thoroughly with soap and water to remove invisible dryer sheet residue\n5. Reconnect the vent hose securely and push the dryer back into place\n6. Run a test load — clothes should dry in a normal cycle time if airflow is restored\n\nSafety warning: Dryer lint is highly flammable. Clean the vent duct at least once a year to prevent dryer fires, which cause thousands of house fires annually.\n\nAdditional advice: A clogged vent is the number one cause of long drying times — clean the entire vent path, not just the lint trap.",
+    "equipment_problem": "Dryer takes too long to dry clothes",
+    "tools_required": [
+      "dryer vent brush kit",
+      "vacuum cleaner",
+      "screwdriver set",
+      "dish soap"
+    ],
+    "steps": [
+      "Pull the dryer away from the wall and disconnect the vent hose from the back",
+      "Use a dryer vent brush kit to clean lint from inside the vent hose and the wall duct",
+      "Go outside and check the exterior vent flap — clear any debris, lint, or bird nests",
+      "Clean the lint screen thoroughly with soap and water to remove invisible dryer sheet residue",
+      "Reconnect the vent hose securely and push the dryer back into place",
+      "Run a test load — clothes should dry in a normal cycle time if airflow is restored"
+    ],
+    "safety_info": "Dryer lint is highly flammable. Clean the vent duct at least once a year to prevent dryer fires, which cause thousands of house fires annually.",
+    "tips": [
+      "A clogged vent is the number one cause of long drying times — clean the entire vent path, not just the lint trap"
+    ],
+    "id": "benchmark_0000",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "Benchmark: appliance_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0000",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions are met. The answer is coherent and the steps are actionable with specific tools that homeowners can own or buy. The safety information addresses a specific hazard with a precaution, and the tips add useful advice specific to the repair. The answer directly addresses the problem with appropriate steps suitable for a non-expert DIYer, and the category accurately reflects appliance repair."
+    }
+  },
+  {
+    "question": "What should I do about my refrigerator compressor clicking on and off repeatedly?",
+    "answer": "Tools: replacement compressor relay, screwdriver set, flashlight, and work gloves\n\n1. Listen carefully — if you hear a click followed by a hum that stops, the compressor relay may be failing\n2. Unplug the refrigerator and pull it away from the wall to access the compressor area\n3. Locate the compressor relay — a small device plugged into the side of the compressor\n4. Now, unplug the relay and shake it gently — if it rattles, the internal component is broken and it needs replacement\n5. Purchase a matching relay (note the model number on the old one) and plug it into the compressor\n6. Plug the refrigerator back in and listen — the compressor should run steadily without clicking\n\nSafety warning: Unplug the refrigerator before accessing any components near the compressor. The compressor can be extremely hot after running.\n\nAdditional advice: A clicking compressor relay is one of the most common refrigerator repairs and the part typically costs under $20. Also, if replacing the relay does not fix the clicking, the compressor itself may be failing — this usually requires professional service.",
+    "equipment_problem": "Refrigerator compressor clicks on and off repeatedly",
+    "tools_required": [
+      "replacement compressor relay",
+      "screwdriver set",
+      "flashlight",
+      "work gloves"
+    ],
+    "steps": [
+      "Listen carefully — if you hear a click followed by a hum that stops, the compressor relay may be failing",
+      "Unplug the refrigerator and pull it away from the wall to access the compressor area",
+      "Locate the compressor relay — a small device plugged into the side of the compressor",
+      "Now, unplug the relay and shake it gently — if it rattles, the internal component is broken and it needs replacement",
+      "Purchase a matching relay (note the model number on the old one) and plug it into the compressor",
+      "Plug the refrigerator back in and listen — the compressor should run steadily without clicking"
+    ],
+    "safety_info": "Unplug the refrigerator before accessing any components near the compressor. The compressor can be extremely hot after running.",
+    "tips": [
+      "A clicking compressor relay is one of the most common refrigerator repairs and the part typically costs under $20",
+      "If replacing the relay does not fix the clicking, the compressor itself may be failing — this usually requires professional service"
+    ],
+    "id": "benchmark_0001",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "Benchmark: appliance_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0001",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions passed as the response provided a coherent narrative, actionable steps, realistic tool requirements, specific safety information, useful tips, directly addressed the problem, remained within DIY capability, and correctly categorized the repair type."
+    }
+  },
+  {
+    "question": "My refrigerator light is not turning on when I open the door. What is the best approach to fix this?",
+    "answer": "You can handle this repair at home. Grab replacement appliance bulb, multimeter, small flathead screwdriver, and flashlight and follow these steps:\n\n1. Open the door and press the door switch manually — if the light comes on, the switch may be sticking\n2. Remove the light bulb and test it in another fixture to confirm it is burned out\n3. After that, replace with a new appliance-rated bulb of the same wattage — typically 25W or 40W\n4. If the new bulb does not light, test the door switch for continuity with a multimeter\n5. If the switch has no continuity when pressed, pry it out of its housing and replace it\n\nA few things to keep in mind: Unplug the refrigerator before testing or replacing the door switch to avoid electrical shock. If the light socket is corroded, clean it with a small wire brush before inserting the new bulb.",
+    "equipment_problem": "Refrigerator light not turning on when door opens",
+    "tools_required": [
+      "replacement appliance bulb",
+      "multimeter",
+      "small flathead screwdriver",
+      "flashlight"
+    ],
+    "steps": [
+      "Open the door and press the door switch manually — if the light comes on, the switch may be sticking",
+      "Remove the light bulb and test it in another fixture to confirm it is burned out",
+      "After that, replace with a new appliance-rated bulb of the same wattage — typically 25W or 40W",
+      "If the new bulb does not light, test the door switch for continuity with a multimeter",
+      "If the switch has no continuity when pressed, pry it out of its housing and replace it"
+    ],
+    "safety_info": "Unplug the refrigerator before testing or replacing the door switch to avoid electrical shock.",
+    "tips": [
+      "If the light socket is corroded, clean it with a small wire brush before inserting the new bulb"
+    ],
+    "id": "benchmark_0002",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "Benchmark: appliance_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0002",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions fully meet the bar: the answer is coherent, actionable steps are provided, all tools are realistic and available, safety precautions are specific, tips are useful and non-obvious, the problem is directly addressed, the scope is appropriate for a non-expert, and the category accurately matches appliance repair."
+    }
+  },
+  {
+    "question": "My washing machine has a musty mildew smell — what is causing this and how do I fix it?",
+    "answer": "Yes, this is something you can fix yourself. Here is what to do.\n\nTools needed: white vinegar, baking soda, clean cloths, and toothbrush\n\n1. Run an empty hot water cycle with 2 cups of white vinegar in the detergent dispenser\n2. After the cycle, sprinkle half a cup of baking soda directly into the drum\n3. Run another hot empty cycle to deodorize and break down residue\n4. After that, pull back the rubber door gasket and wipe the folds with a cloth soaked in vinegar to remove mold\n5. Clean the detergent dispenser drawer — remove it and scrub with a toothbrush and warm water\n6. Leave the door and dispenser drawer open after every wash to allow the drum to dry completely\n\nBe safe: Never mix bleach and vinegar together — the combination creates toxic chlorine gas. Use them in separate cleaning cycles only.\n\nHelpful tips: Use only HE detergent in front-load washers — excess suds create residue that breeds mold.",
+    "equipment_problem": "Washing machine has a musty mildew smell",
+    "tools_required": [
+      "white vinegar",
+      "baking soda",
+      "clean cloths",
+      "toothbrush"
+    ],
+    "steps": [
+      "Run an empty hot water cycle with 2 cups of white vinegar in the detergent dispenser",
+      "After the cycle, sprinkle half a cup of baking soda directly into the drum",
+      "Run another hot empty cycle to deodorize and break down residue",
+      "After that, pull back the rubber door gasket and wipe the folds with a cloth soaked in vinegar to remove mold",
+      "Clean the detergent dispenser drawer — remove it and scrub with a toothbrush and warm water",
+      "Leave the door and dispenser drawer open after every wash to allow the drum to dry completely"
+    ],
+    "safety_info": "Never mix bleach and vinegar together — the combination creates toxic chlorine gas. Use them in separate cleaning cycles only.",
+    "tips": [
+      "Use only HE detergent in front-load washers — excess suds create residue that breeds mold"
+    ],
+    "id": "benchmark_0003",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "Benchmark: appliance_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0003",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions fully meet the standards; the answer is coherent, actionable, uses realistic tools, specifies safety hazards and precautions effectively, provides useful tips, directly addresses the symptom, remains within DIY capabilities, and accurately falls under appliance repair category."
+    }
+  },
+  {
+    "question": "My washing machine is not draining water — what is causing this and how do I fix it?",
+    "answer": "Yes, this is something you can fix yourself. Here is what to do.\n\nTools needed: towels, shallow pan, and adjustable pliers\n\n1. Cancel any running cycle and unplug the washing machine\n2. Then, locate the drain filter — on front-load washers it is behind a small panel at the bottom front\n3. Place towels and a shallow pan under the filter to catch residual water\n4. Turn the filter cap slowly counterclockwise and pull it out\n5. Remove lint, coins, hair ties, or other debris from the filter and housing\n6. Next, reinstall the filter, plug in the machine, and run a short drain cycle to verify proper drainage\n\nBe safe: Always unplug the washing machine before accessing the drain filter. Be prepared for a large amount of water when removing the filter — open it slowly.\n\nHelpful tips: Check pockets before every load — coins and small items are the most common cause of drain clogs. Also, clean the drain filter every 3 months to prevent slow drainage and odors.",
+    "equipment_problem": "Washing machine not draining water",
+    "tools_required": [
+      "towels",
+      "shallow pan",
+      "adjustable pliers"
+    ],
+    "steps": [
+      "Cancel any running cycle and unplug the washing machine",
+      "Then, locate the drain filter — on front-load washers it is behind a small panel at the bottom front",
+      "Place towels and a shallow pan under the filter to catch residual water",
+      "Turn the filter cap slowly counterclockwise and pull it out",
+      "Remove lint, coins, hair ties, or other debris from the filter and housing",
+      "Next, reinstall the filter, plug in the machine, and run a short drain cycle to verify proper drainage"
+    ],
+    "safety_info": "Always unplug the washing machine before accessing the drain filter. Be prepared for a large amount of water when removing the filter — open it slowly.",
+    "tips": [
+      "Check pockets before every load — coins and small items are the most common cause of drain clogs",
+      "Clean the drain filter every 3 months to prevent slow drainage and odors"
+    ],
+    "id": "benchmark_0004",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "Benchmark: appliance_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0004",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions have been fully met. The answer provides a coherent narrative and actionable steps, includes homeowner-available tools, specifies safety precautions, offers useful tips specific to the repair, addresses the symptom directly, is within DIY capability, and accurately categorizes the issue as appliance repair."
+    }
+  },
+  {
+    "question": "How do I fix an oven light burned out and needs replacement?",
+    "answer": "Before you start, here are some useful things to know: If the light still does not work with a new bulb, the socket or switch may need replacement.\n\nNow, gather replacement 40W appliance bulb and oven mitt and follow these steps:\n\n1. Turn off the oven and let it cool completely\n2. Locate the light bulb cover inside the oven — it is usually a glass dome on the rear or side wall\n3. Turn the glass cover counterclockwise to remove it — use a dry cloth for grip if it is stuck\n4. Unscrew the old bulb and replace it with a new 40-watt appliance-rated bulb\n5. Screw the glass cover back on by turning clockwise until snug\n6. Turn on the oven to verify the new light works when the door is opened\n\nSafety note: Make sure the oven is completely cool before replacing the bulb. Use only appliance-rated bulbs — standard bulbs can shatter at oven temperatures.",
+    "equipment_problem": "Oven light burned out and needs replacement",
+    "tools_required": [
+      "replacement 40W appliance bulb",
+      "oven mitt"
+    ],
+    "steps": [
+      "Turn off the oven and let it cool completely",
+      "Locate the light bulb cover inside the oven — it is usually a glass dome on the rear or side wall",
+      "Turn the glass cover counterclockwise to remove it — use a dry cloth for grip if it is stuck",
+      "Unscrew the old bulb and replace it with a new 40-watt appliance-rated bulb",
+      "Screw the glass cover back on by turning clockwise until snug",
+      "Turn on the oven to verify the new light works when the door is opened"
+    ],
+    "safety_info": "Make sure the oven is completely cool before replacing the bulb. Use only appliance-rated bulbs — standard bulbs can shatter at oven temperatures.",
+    "tips": [
+      "If the light still does not work with a new bulb, the socket or switch may need replacement"
+    ],
+    "id": "benchmark_0005",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "Benchmark: appliance_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0005",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions passed as the answer coherently addresses the specific problem of a burned out oven light, the steps are actionable and specific, tools mentioned are realistic and accessible, safety information is specific, the tip provided is useful and context-specific, and the scope is appropriate for a homeowner without requiring professional help. Category accuracy is also confirmed as appliance repair."
+    }
+  },
+  {
+    "question": "My electric oven bake element is not heating or glowing red — is this something I can handle myself?",
+    "answer": "Before you start, here are some useful things to know: Note the model number on the old element to ensure you purchase an exact replacement.\n\nNow, gather screwdriver set, multimeter, and work gloves and follow these steps:\n\n1. Turn off the oven and disconnect power at the circuit breaker\n2. Open the oven door and locate the bake element at the bottom of the oven cavity\n3. Remove the two screws or bolts securing the element to the rear wall\n4. Gently pull the element forward a few inches to expose the wire terminal connections\n5. Disconnect the wires and test the element for continuity with a multimeter — no continuity means it is burned out\n6. Connect the wires to the new replacement element, push it into position, and secure with mounting screws\n\nSafety note: ALWAYS disconnect power at the circuit breaker before replacing a heating element. Verify power is off with a voltage tester before touching any wires.",
+    "equipment_problem": "Electric oven bake element not heating or glowing red",
+    "tools_required": [
+      "screwdriver set",
+      "multimeter",
+      "work gloves"
+    ],
+    "steps": [
+      "Turn off the oven and disconnect power at the circuit breaker",
+      "Open the oven door and locate the bake element at the bottom of the oven cavity",
+      "Remove the two screws or bolts securing the element to the rear wall",
+      "Gently pull the element forward a few inches to expose the wire terminal connections",
+      "Disconnect the wires and test the element for continuity with a multimeter — no continuity means it is burned out",
+      "Connect the wires to the new replacement element, push it into position, and secure with mounting screws"
+    ],
+    "safety_info": "ALWAYS disconnect power at the circuit breaker before replacing a heating element. Verify power is off with a voltage tester before touching any wires.",
+    "tips": [
+      "Note the model number on the old element to ensure you purchase an exact replacement"
+    ],
+    "id": "benchmark_0006",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "Benchmark: appliance_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0006",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions passed. The answer provides a cohesive and actionable set of steps with clear tools, safety information, useful tips, and appropriately addresses the specific problem of the electric oven bake element not heating. The content aligns perfectly with the DIY repair category."
+    }
+  },
+  {
+    "question": "My oven door is not closing or sealing properly. What should I do?",
+    "answer": "This is usually a straightforward fix. You will need screwdriver set and work gloves.\n\nFollow these steps to resolve it:\n1. Open the oven door fully and inspect both hinges for damage or obstruction\n2. Look for a hinge lock tab on each hinge — flip it to unlock the hinge for removal\n3. Close the door to the broil-stop position (partially open) and lift straight up to remove the door\n4. Examine the hinges for bending, rust, or broken springs\n5. Replace a damaged hinge with a matching replacement — slide the hinge arms back into the frame slots\n6. Lower the door down firmly onto the hinges and flip the lock tabs back to the locked position\n\nImportant: Oven doors are heavy (20-40 pounds). Support the door firmly when removing or reinstalling to prevent it from falling.\n\nOne more thing — Never use the oven self-clean function if the door is not sealing properly — the extreme heat requires a tight seal. Also, if the door does not close flush, a bent hinge is the most likely cause — replacement hinges are inexpensive.",
+    "equipment_problem": "Oven door not closing or sealing properly",
+    "tools_required": [
+      "screwdriver set",
+      "work gloves"
+    ],
+    "steps": [
+      "Open the oven door fully and inspect both hinges for damage or obstruction",
+      "Look for a hinge lock tab on each hinge — flip it to unlock the hinge for removal",
+      "Close the door to the broil-stop position (partially open) and lift straight up to remove the door",
+      "Examine the hinges for bending, rust, or broken springs",
+      "Replace a damaged hinge with a matching replacement — slide the hinge arms back into the frame slots",
+      "Lower the door down firmly onto the hinges and flip the lock tabs back to the locked position"
+    ],
+    "safety_info": "Oven doors are heavy (20-40 pounds). Support the door firmly when removing or reinstalling to prevent it from falling.",
+    "tips": [
+      "Never use the oven self-clean function if the door is not sealing properly — the extreme heat requires a tight seal",
+      "If the door does not close flush, a bent hinge is the most likely cause — replacement hinges are inexpensive"
+    ],
+    "id": "benchmark_0007",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "Benchmark: appliance_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0007",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions passed because the answer is coherent, actionable steps are provided, tools are realistic and purchasable, safety is explicitly stated with a specific precaution, tips are useful and unique to the repair, the solution directly addresses the problem, the scope is appropriate for a DIYer, and the category of repair matches the context."
+    }
+  },
+  {
+    "question": "My refrigerator ice maker has stopped producing ice — is this something I can handle myself?",
+    "answer": "You can handle this repair at home. Grab replacement water filter, thermometer, and adjustable wrench and follow these steps:\n\n1. Check that the ice maker is turned on — look for the on/off switch or lever arm on the unit\n2. Verify the water supply valve behind the refrigerator is fully open\n3. Inspect the water supply line for kinks that could restrict flow\n4. Replace the water filter if it has not been changed in over 6 months — a clogged filter reduces water flow\n5. Check the freezer temperature — it must be at 0°F or below for the ice maker to function\n6. Wait 24 hours after making adjustments for the ice maker to resume production\n\nA few things to keep in mind: Turn off the water supply before disconnecting or replacing the water line. Have towels ready for minor spills when changing the filter. If ice cubes are small or hollow, water pressure may be low — check the supply valve and filter. Also, a clogged water filter is the most common cause of ice maker failure — replace it every 6 months.",
+    "equipment_problem": "Refrigerator ice maker stopped producing ice",
+    "tools_required": [
+      "replacement water filter",
+      "thermometer",
+      "adjustable wrench"
+    ],
+    "steps": [
+      "Check that the ice maker is turned on — look for the on/off switch or lever arm on the unit",
+      "Verify the water supply valve behind the refrigerator is fully open",
+      "Inspect the water supply line for kinks that could restrict flow",
+      "Replace the water filter if it has not been changed in over 6 months — a clogged filter reduces water flow",
+      "Check the freezer temperature — it must be at 0°F or below for the ice maker to function",
+      "Wait 24 hours after making adjustments for the ice maker to resume production"
+    ],
+    "safety_info": "Turn off the water supply before disconnecting or replacing the water line. Have towels ready for minor spills when changing the filter.",
+    "tips": [
+      "If ice cubes are small or hollow, water pressure may be low — check the supply valve and filter",
+      "A clogged water filter is the most common cause of ice maker failure — replace it every 6 months"
+    ],
+    "id": "benchmark_0008",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "Benchmark: appliance_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0008",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions passed as the answer provided a coherent solution specific to the refrigerator ice maker problem, with clear and actionable steps, realistic tools, specific safety precautions, useful tips, direct alignment with the equipment problem, appropriate scope for DIY capability, and accurate category classification."
+    }
+  },
+  {
+    "question": "Can I repair a dishwasher leaving white film or residue on glasses without calling a professional?",
+    "answer": "Before you begin, an important safety note: Use caution when handling hot glassware or opening the dishwasher mid-cycle — steam can cause burns.\n\nGather these tools: rinse aid, white vinegar, and thermometer.\n\nHere is how to fix this:\n1. Check and refill the rinse aid dispenser — rinse aid prevents mineral deposits from drying on glass\n2. Run an empty hot cycle with 2 cups of white vinegar placed upright on the top rack\n3. Check your water heater temperature — it should be set to 120°F for effective dishwasher cleaning\n4. Switch to a detergent formulated for hard water if you have mineral-rich water\n5. Avoid overloading the racks — dishes need space for water to reach all surfaces\n6. Run the kitchen faucet hot before starting the dishwasher to ensure the first fill uses hot water\n\nWhite film on glasses is almost always caused by hard water minerals — rinse aid and a water softener are the solution.",
+    "equipment_problem": "Dishwasher leaving white film or residue on glasses",
+    "tools_required": [
+      "rinse aid",
+      "white vinegar",
+      "thermometer"
+    ],
+    "steps": [
+      "Check and refill the rinse aid dispenser — rinse aid prevents mineral deposits from drying on glass",
+      "Run an empty hot cycle with 2 cups of white vinegar placed upright on the top rack",
+      "Check your water heater temperature — it should be set to 120°F for effective dishwasher cleaning",
+      "Switch to a detergent formulated for hard water if you have mineral-rich water",
+      "Avoid overloading the racks — dishes need space for water to reach all surfaces",
+      "Run the kitchen faucet hot before starting the dishwasher to ensure the first fill uses hot water"
+    ],
+    "safety_info": "Use caution when handling hot glassware or opening the dishwasher mid-cycle — steam can cause burns.",
+    "tips": [
+      "White film on glasses is almost always caused by hard water minerals — rinse aid and a water softener are the solution"
+    ],
+    "id": "benchmark_0009",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "Benchmark: appliance_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0009",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 0,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": false,
+      "overall_score": 0.875,
+      "reasoning": "Tip usefulness failed because the tip provided is generic: 'White film on glasses is almost always caused by hard water minerals — rinse aid and a water softener are the solution' is already implied by the steps and doesn't offer additional specific advice for this repair."
+    }
+  },
+  {
+    "question": "My garbage disposal is jammed and not spinning. Can I fix this without calling a professional?",
+    "answer": "This is usually a straightforward fix. You will need quarter-inch Allen wrench, tongs or pliers, and flashlight.\n\nFollow these steps to resolve it:\n1. Turn off the garbage disposal at the wall switch and unplug it or shut off the circuit breaker\n2. Insert a quarter-inch Allen wrench into the hex socket at the bottom center of the disposal unit\n3. Turn the wrench back and forth to manually rotate the grinding plate and free the jam\n4. Use long tongs or pliers to reach in and remove any object stuck between the impellers — never use your hand\n5. Press the red reset button on the bottom of the disposal unit\n6. Turn power back on, run cold water, and test the disposal\n\nImportant: NEVER put your hand inside a garbage disposal, even when it is turned off. Always use tongs or pliers to remove stuck objects.\n\nOne more thing — Most disposals come with an Allen wrench designed to fit the bottom hex socket — check under the sink or in your junk drawer. Also, always run cold water when using the disposal — cold water solidifies grease so it can be chopped up rather than coating the pipes.",
+    "equipment_problem": "Garbage disposal jammed and not spinning",
+    "tools_required": [
+      "quarter-inch Allen wrench",
+      "tongs or pliers",
+      "flashlight"
+    ],
+    "steps": [
+      "Turn off the garbage disposal at the wall switch and unplug it or shut off the circuit breaker",
+      "Insert a quarter-inch Allen wrench into the hex socket at the bottom center of the disposal unit",
+      "Turn the wrench back and forth to manually rotate the grinding plate and free the jam",
+      "Use long tongs or pliers to reach in and remove any object stuck between the impellers — never use your hand",
+      "Press the red reset button on the bottom of the disposal unit",
+      "Turn power back on, run cold water, and test the disposal"
+    ],
+    "safety_info": "NEVER put your hand inside a garbage disposal, even when it is turned off. Always use tongs or pliers to remove stuck objects.",
+    "tips": [
+      "Most disposals come with an Allen wrench designed to fit the bottom hex socket — check under the sink or in your junk drawer",
+      "Always run cold water when using the disposal — cold water solidifies grease so it can be chopped up rather than coating the pipes"
+    ],
+    "id": "benchmark_0010",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "Benchmark: plumbing_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0010",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions are met without any failures. The answer provides a coherent and actionable guide to resolving the specific issue of a jammed garbage disposal using common tools, includes specific safety precautions, and offers useful tips that are not included in the steps."
+    }
+  },
+  {
+    "question": "My shower drain is clogged with hair and soap buildup. What tools do I need and how hard is this to do?",
+    "answer": "This is usually a straightforward fix. You will need zip-it drain tool, drain snake, rubber gloves, and plastic bag for debris.\n\nFollow these steps to resolve it:\n1. Remove the drain cover or strainer by unscrewing it or prying it up\n2. Insert a zip-it drain cleaning tool straight down into the drain opening\n3. Slowly pull the tool back up — it will grab accumulated hair and soap scum on its barbs\n4. Repeat several times until no more debris comes out\n5. For deeper clogs, feed a drain snake into the opening and crank clockwise until the clog clears\n6. Flush the drain with very hot water for 2 minutes and replace the drain cover\n\nImportant: Wear rubber gloves when pulling hair and debris from drains. Dispose of the debris in a trash bag, not back down the drain.\n\nOne more thing — A zip-it tool costs about $3 and is the most effective tool for shower hair clogs. Also, install a drain hair catcher to prevent future clogs — they catch hair before it enters the pipe.",
+    "equipment_problem": "Shower drain clogged with hair and soap buildup",
+    "tools_required": [
+      "zip-it drain tool",
+      "drain snake",
+      "rubber gloves",
+      "plastic bag for debris"
+    ],
+    "steps": [
+      "Remove the drain cover or strainer by unscrewing it or prying it up",
+      "Insert a zip-it drain cleaning tool straight down into the drain opening",
+      "Slowly pull the tool back up — it will grab accumulated hair and soap scum on its barbs",
+      "Repeat several times until no more debris comes out",
+      "For deeper clogs, feed a drain snake into the opening and crank clockwise until the clog clears",
+      "Flush the drain with very hot water for 2 minutes and replace the drain cover"
+    ],
+    "safety_info": "Wear rubber gloves when pulling hair and debris from drains. Dispose of the debris in a trash bag, not back down the drain.",
+    "tips": [
+      "A zip-it tool costs about $3 and is the most effective tool for shower hair clogs",
+      "Install a drain hair catcher to prevent future clogs — they catch hair before it enters the pipe"
+    ],
+    "id": "benchmark_0011",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "Benchmark: plumbing_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0011",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions passed as the answer provided a coherent, actionable, and specific method for addressing the clogged shower drain, used commonly available tools, included specific safety information, offered useful tips, and correctly aligned with the problem described, staying within non-expert capabilities."
+    }
+  },
+  {
+    "question": "Step-by-step guide to fixing a bathroom faucet handle stiff and hard to turn?",
+    "answer": "Yes, this is something you can fix yourself. Here is what to do.\n\nTools needed: adjustable wrench, screwdriver, white vinegar, plumber's grease, and replacement O-rings\n\n1. Turn off the water supply valves under the bathroom sink\n2. Remove the faucet handle by unscrewing the set screw (often hidden under a decorative cap)\n3. Then, unscrew the packing nut beneath the handle with an adjustable wrench\n4. Pull out the valve stem and inspect it for mineral buildup or corroded O-rings\n5. Clean mineral deposits with white vinegar and a soft brush, and replace worn O-rings\n6. After that, coat the stem with plumber's grease, reassemble, and test — the handle should turn smoothly\n\nBe safe: Turn off water supply valves before disassembling. Avoid overtightening the packing nut when reassembling — it should be snug, not forced.\n\nHelpful tips: Soaking the stem in vinegar for 30 minutes dissolves most mineral deposits. Also, hard water mineral buildup is the most common cause of a stiff faucet handle.",
+    "equipment_problem": "Bathroom faucet handle stiff and hard to turn",
+    "tools_required": [
+      "adjustable wrench",
+      "screwdriver",
+      "white vinegar",
+      "plumber's grease",
+      "replacement O-rings"
+    ],
+    "steps": [
+      "Turn off the water supply valves under the bathroom sink",
+      "Remove the faucet handle by unscrewing the set screw (often hidden under a decorative cap)",
+      "Then, unscrew the packing nut beneath the handle with an adjustable wrench",
+      "Pull out the valve stem and inspect it for mineral buildup or corroded O-rings",
+      "Clean mineral deposits with white vinegar and a soft brush, and replace worn O-rings",
+      "After that, coat the stem with plumber's grease, reassemble, and test — the handle should turn smoothly"
+    ],
+    "safety_info": "Turn off water supply valves before disassembling. Avoid overtightening the packing nut when reassembling — it should be snug, not forced.",
+    "tips": [
+      "Soaking the stem in vinegar for 30 minutes dissolves most mineral deposits",
+      "Hard water mineral buildup is the most common cause of a stiff faucet handle"
+    ],
+    "id": "benchmark_0012",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "Benchmark: plumbing_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0012",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions meet the bar. The answer provides coherent and actionable steps that align with the problem of a stiff faucet handle, specifies tools that are realistic and accessible, includes detailed safety precautions, offers useful tips that are specific to the repair, and falls within the capability of a non-expert DIYer while being accurately categorized as plumbing repair."
+    }
+  },
+  {
+    "question": "My toilet is running continuously and won't stop filling. Can I fix this without calling a professional?",
+    "answer": "Before you begin, an important safety note: Turn off the water supply valve before replacing internal tank components to prevent flooding.\n\nGather these tools: replacement flapper, food coloring, sponge, and towels.\n\nHere is how to fix this:\n1. Remove the toilet tank lid and observe the mechanism inside while it runs\n2. Next, check the flapper — drop a few drops of food coloring into the tank and wait 15 minutes\n3. If colored water appears in the bowl, the flapper is leaking and needs replacement\n4. Turn off the water supply valve, flush to empty the tank, and sponge out remaining water\n5. Unhook the old flapper from the overflow tube pegs and disconnect the chain\n6. Install the new flapper, attach the chain with about half an inch of slack, and turn the water back on\n\nA leaking flapper is the most common cause of a running toilet and costs under $5 to fix.",
+    "equipment_problem": "Toilet running continuously and won't stop filling",
+    "tools_required": [
+      "replacement flapper",
+      "food coloring",
+      "sponge",
+      "towels"
+    ],
+    "steps": [
+      "Remove the toilet tank lid and observe the mechanism inside while it runs",
+      "Next, check the flapper — drop a few drops of food coloring into the tank and wait 15 minutes",
+      "If colored water appears in the bowl, the flapper is leaking and needs replacement",
+      "Turn off the water supply valve, flush to empty the tank, and sponge out remaining water",
+      "Unhook the old flapper from the overflow tube pegs and disconnect the chain",
+      "Install the new flapper, attach the chain with about half an inch of slack, and turn the water back on"
+    ],
+    "safety_info": "Turn off the water supply valve before replacing internal tank components to prevent flooding.",
+    "tips": [
+      "A leaking flapper is the most common cause of a running toilet and costs under $5 to fix"
+    ],
+    "id": "benchmark_0013",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "Benchmark: plumbing_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0013",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 0,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": false,
+      "overall_score": 0.875,
+      "reasoning": "Tip usefulness scored 0 because the tip provided ('A leaking flapper is the most common cause of a running toilet and costs under $5 to fix') is generic and already implied within the steps provided. It does not offer additional value beyond the main instructions."
+    }
+  },
+  {
+    "question": "My toilet is leaking water at the base onto the floor. Step-by-step guide to fix this?",
+    "answer": "You can handle this repair at home. Grab adjustable wrench, replacement wax ring, sponge, putty knife, rubber gloves, and towels and follow these steps:\n\n1. Tighten the closet bolts (the two bolts at the base of the toilet) gently with a wrench\n2. If tightening does not stop the leak, the wax ring seal has failed and must be replaced\n3. Turn off the water supply, flush the toilet, and sponge out all remaining water\n4. Disconnect the water supply line and remove the closet bolt nuts\n5. Rock the toilet gently to break the old wax seal, then lift the toilet straight up and set it on cardboard\n\nA few things to keep in mind: Wear rubber gloves — the area around the floor flange is unsanitary. Toilets weigh 60-80 pounds — lift with your legs or get a helper. Consider a wax-free rubber gasket as a replacement — they are easier to install and reusable if you ever need to remove the toilet again.",
+    "equipment_problem": "Toilet leaking water at the base onto the floor",
+    "tools_required": [
+      "adjustable wrench",
+      "replacement wax ring",
+      "sponge",
+      "putty knife",
+      "rubber gloves",
+      "towels"
+    ],
+    "steps": [
+      "Tighten the closet bolts (the two bolts at the base of the toilet) gently with a wrench",
+      "If tightening does not stop the leak, the wax ring seal has failed and must be replaced",
+      "Turn off the water supply, flush the toilet, and sponge out all remaining water",
+      "Disconnect the water supply line and remove the closet bolt nuts",
+      "Rock the toilet gently to break the old wax seal, then lift the toilet straight up and set it on cardboard"
+    ],
+    "safety_info": "Wear rubber gloves — the area around the floor flange is unsanitary. Toilets weigh 60-80 pounds — lift with your legs or get a helper.",
+    "tips": [
+      "Consider a wax-free rubber gasket as a replacement — they are easier to install and reusable if you ever need to remove the toilet again"
+    ],
+    "id": "benchmark_0014",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "Benchmark: plumbing_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0014",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions pass as the response provides a coherent answer, actionable steps with clear verbs and objects, realistic tools, specific safety information, useful tips, directly addresses the symptom described, is suitable for DIY capability, and matches the appliance repair category."
+    }
+  },
+  {
+    "question": "My toilet fill valve is making a whistling or hissing noise — how can I fix this myself?",
+    "answer": "You can handle this repair at home. Grab replacement fill valve, adjustable wrench, sponge, towels, and bucket and follow these steps:\n\n1. Remove the tank lid and identify the fill valve — it is the tall mechanism on the left side of the tank\n2. After that, turn off the water supply valve and flush the toilet to empty the tank\n3. Remove the fill valve cap and clean the diaphragm seal — rinse debris under running water\n4. If cleaning does not stop the noise, the fill valve should be replaced entirely\n5. Disconnect the water supply line and unscrew the lock nut under the tank to remove the old valve\n6. Install the new fill valve, adjust height, reconnect the supply line, and set the water level to the tank line mark\n\nA few things to keep in mind: Turn off the water supply before working inside the tank. Place a towel under the supply line connection to catch drips. A whistling fill valve means the internal diaphragm is worn — replacement is easier and more reliable than repair. Also, adjust the float so the water level sits about 1 inch below the top of the overflow tube.",
+    "equipment_problem": "Toilet fill valve making whistling or hissing noise",
+    "tools_required": [
+      "replacement fill valve",
+      "adjustable wrench",
+      "sponge",
+      "towels",
+      "bucket"
+    ],
+    "steps": [
+      "Remove the tank lid and identify the fill valve — it is the tall mechanism on the left side of the tank",
+      "After that, turn off the water supply valve and flush the toilet to empty the tank",
+      "Remove the fill valve cap and clean the diaphragm seal — rinse debris under running water",
+      "If cleaning does not stop the noise, the fill valve should be replaced entirely",
+      "Disconnect the water supply line and unscrew the lock nut under the tank to remove the old valve",
+      "Install the new fill valve, adjust height, reconnect the supply line, and set the water level to the tank line mark"
+    ],
+    "safety_info": "Turn off the water supply before working inside the tank. Place a towel under the supply line connection to catch drips.",
+    "tips": [
+      "A whistling fill valve means the internal diaphragm is worn — replacement is easier and more reliable than repair",
+      "Adjust the float so the water level sits about 1 inch below the top of the overflow tube"
+    ],
+    "id": "benchmark_0015",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "Benchmark: plumbing_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0015",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions fully meet the bar. The answer provides a coherent narrative, actionable steps with specific details, realistic tools, specific safety precautions, useful tips, directly addresses the problem, falls within DIY capabilities, and matches the category of plumbing repair."
+    }
+  },
+  {
+    "question": "My toilet is draining slowly or flushing weakly — is this something I can handle myself?",
+    "answer": "This is usually a straightforward fix. You will need toilet plunger with flange, toilet auger, rubber gloves, and bucket.\n\nFollow these steps to resolve it:\n1. Place a toilet plunger over the drain opening so the flange fits inside the hole\n2. Push down slowly to form a tight seal, then pull up sharply to create strong suction\n3. Repeat the plunge motion 15 to 20 times vigorously\n4. If plunging does not clear the clog, insert a toilet auger into the bowl drain\n5. Crank the auger handle clockwise while feeding the cable in until you feel the obstruction\n6. Pull the auger back out, flush the toilet, and repeat if drainage is still slow\n\nImportant: Wear rubber gloves when plunging or using an auger. Do not use chemical drain cleaners in a toilet — they can damage the wax ring and are ineffective on most toilet clogs.\n\nOne more thing — A flange-style plunger (with the extended rubber lip) works much better than a flat plunger for toilets. Also, if the toilet clogs frequently, there may be a partial obstruction deeper in the drain line — a toilet auger can reach several feet into the pipe.",
+    "equipment_problem": "Toilet bowl draining slowly or flushing weakly",
+    "tools_required": [
+      "toilet plunger with flange",
+      "toilet auger",
+      "rubber gloves",
+      "bucket"
+    ],
+    "steps": [
+      "Place a toilet plunger over the drain opening so the flange fits inside the hole",
+      "Push down slowly to form a tight seal, then pull up sharply to create strong suction",
+      "Repeat the plunge motion 15 to 20 times vigorously",
+      "If plunging does not clear the clog, insert a toilet auger into the bowl drain",
+      "Crank the auger handle clockwise while feeding the cable in until you feel the obstruction",
+      "Pull the auger back out, flush the toilet, and repeat if drainage is still slow"
+    ],
+    "safety_info": "Wear rubber gloves when plunging or using an auger. Do not use chemical drain cleaners in a toilet — they can damage the wax ring and are ineffective on most toilet clogs.",
+    "tips": [
+      "A flange-style plunger (with the extended rubber lip) works much better than a flat plunger for toilets",
+      "If the toilet clogs frequently, there may be a partial obstruction deeper in the drain line — a toilet auger can reach several feet into the pipe"
+    ],
+    "id": "benchmark_0016",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "Benchmark: plumbing_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0016",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions pass because the answer provides a coherent and actionable response to the specific problem of a toilet draining slowly or flushing weakly, with clearly defined steps, appropriate tools, specific safety precautions, and useful tips that enhance the repair process."
+    }
+  },
+  {
+    "question": "My toilet is running continuously and won't stop filling. What is the best approach to fix this?",
+    "answer": "This is usually a straightforward fix. You will need replacement flapper, food coloring, sponge, and towels.\n\nFollow these steps to resolve it:\n1. Remove the toilet tank lid and observe the mechanism inside while it runs\n2. Check the flapper — drop a few drops of food coloring into the tank and wait 15 minutes\n3. If colored water appears in the bowl, the flapper is leaking and needs replacement\n4. Turn off the water supply valve, flush to empty the tank, and sponge out remaining water\n5. Unhook the old flapper from the overflow tube pegs and disconnect the chain\n\nImportant: Turn off the water supply valve before replacing internal tank components to prevent flooding.\n\nOne more thing — A leaking flapper is the most common cause of a running toilet and costs under $5 to fix. Also, adjust the chain so it has just enough slack — too long and it gets caught under the flapper, too short and the flapper can't seat.",
+    "equipment_problem": "Toilet running continuously and won't stop filling",
+    "tools_required": [
+      "replacement flapper",
+      "food coloring",
+      "sponge",
+      "towels"
+    ],
+    "steps": [
+      "Remove the toilet tank lid and observe the mechanism inside while it runs",
+      "Check the flapper — drop a few drops of food coloring into the tank and wait 15 minutes",
+      "If colored water appears in the bowl, the flapper is leaking and needs replacement",
+      "Turn off the water supply valve, flush to empty the tank, and sponge out remaining water",
+      "Unhook the old flapper from the overflow tube pegs and disconnect the chain"
+    ],
+    "safety_info": "Turn off the water supply valve before replacing internal tank components to prevent flooding.",
+    "tips": [
+      "A leaking flapper is the most common cause of a running toilet and costs under $5 to fix",
+      "Adjust the chain so it has just enough slack — too long and it gets caught under the flapper, too short and the flapper can't seat"
+    ],
+    "id": "benchmark_0017",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "Benchmark: plumbing_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0017",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions pass as the answer provides a coherent response, actionable steps with measurable outcomes, realistic tools, specific safety precautions, useful tips, alignment with the problem stated, is within DIY capabilities, and accurately matches the repair category."
+    }
+  },
+  {
+    "question": "My faucet aerator is clogged with mineral deposits, causing low flow. What should I do?",
+    "answer": "You can handle this repair at home. Grab pliers, white vinegar, toothbrush, bowl, and cloth and follow these steps:\n\n1. Unscrew the aerator from the tip of the faucet spout by turning counterclockwise\n2. If the aerator is stuck, wrap it with a cloth and use pliers to grip and turn it\n3. Disassemble the aerator — note the order of the screens, flow restrictor, and housing\n4. Soak all parts in white vinegar for 30 to 60 minutes to dissolve mineral deposits\n5. Scrub each part with a toothbrush to remove remaining buildup\n6. Rinse, reassemble in order, and screw the aerator back onto the faucet hand-tight\n\nA few things to keep in mind: Wrap the aerator with a cloth before using pliers to avoid scratching the chrome finish. Aerator clogs are the most common cause of low faucet water pressure — this fix takes 10 minutes.",
+    "equipment_problem": "Faucet aerator clogged with mineral deposits causing low flow",
+    "tools_required": [
+      "pliers",
+      "white vinegar",
+      "toothbrush",
+      "bowl",
+      "cloth"
+    ],
+    "steps": [
+      "Unscrew the aerator from the tip of the faucet spout by turning counterclockwise",
+      "If the aerator is stuck, wrap it with a cloth and use pliers to grip and turn it",
+      "Disassemble the aerator — note the order of the screens, flow restrictor, and housing",
+      "Soak all parts in white vinegar for 30 to 60 minutes to dissolve mineral deposits",
+      "Scrub each part with a toothbrush to remove remaining buildup",
+      "Rinse, reassemble in order, and screw the aerator back onto the faucet hand-tight"
+    ],
+    "safety_info": "Wrap the aerator with a cloth before using pliers to avoid scratching the chrome finish.",
+    "tips": [
+      "Aerator clogs are the most common cause of low faucet water pressure — this fix takes 10 minutes"
+    ],
+    "id": "benchmark_0018",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "Benchmark: plumbing_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0018",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions passed. The answer is coherent, all steps are actionable with specific verbs and objects, tools listed are realistic for a homeowner, safety precautions are specific and detailed, tips provided are useful and specific to the repair, the answer directly addresses the clogged aerator issue, the scope is appropriate for a non-expert DIYer, and the category accurately matches the domain of plumbing repair."
+    }
+  },
+  {
+    "question": "My toilet fill valve is making a whistling or hissing noise. How do I fix this?",
+    "answer": "You can handle this repair at home. Grab replacement fill valve, adjustable wrench, sponge, towels, and bucket and follow these steps:\n\n1. Remove the tank lid and identify the fill valve — it is the tall mechanism on the left side of the tank\n2. Turn off the water supply valve and flush the toilet to empty the tank\n3. Remove the fill valve cap and clean the diaphragm seal — rinse debris under running water\n4. If cleaning does not stop the noise, the fill valve should be replaced entirely\n5. Disconnect the water supply line and unscrew the lock nut under the tank to remove the old valve\n6. Install the new fill valve, adjust height, reconnect the supply line, and set the water level to the tank line mark\n\nA few things to keep in mind: Turn off the water supply before working inside the tank. Place a towel under the supply line connection to catch drips. Adjust the float so the water level sits about 1 inch below the top of the overflow tube.",
+    "equipment_problem": "Toilet fill valve making whistling or hissing noise",
+    "tools_required": [
+      "replacement fill valve",
+      "adjustable wrench",
+      "sponge",
+      "towels",
+      "bucket"
+    ],
+    "steps": [
+      "Remove the tank lid and identify the fill valve — it is the tall mechanism on the left side of the tank",
+      "Turn off the water supply valve and flush the toilet to empty the tank",
+      "Remove the fill valve cap and clean the diaphragm seal — rinse debris under running water",
+      "If cleaning does not stop the noise, the fill valve should be replaced entirely",
+      "Disconnect the water supply line and unscrew the lock nut under the tank to remove the old valve",
+      "Install the new fill valve, adjust height, reconnect the supply line, and set the water level to the tank line mark"
+    ],
+    "safety_info": "Turn off the water supply before working inside the tank. Place a towel under the supply line connection to catch drips.",
+    "tips": [
+      "Adjust the float so the water level sits about 1 inch below the top of the overflow tube"
+    ],
+    "id": "benchmark_0019",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "Benchmark: plumbing_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0019",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions fully met the criteria. The answer is coherent and follows a unified narrative. Each step is actionable with clear verb-object constructions. All tools are relatable to homeowners and purchasable under $50. The safety information specifies a concrete hazard and precaution exceeding 80 characters. The tip adds value and is specific to this repair. The answer directly addresses the noise issue with actionable steps and is suitable for non-experts, matching the category of appliance repair."
+    }
+  },
+  {
+    "question": "My ceiling fan pull chain for the light has broken off. How do I fix this?",
+    "answer": "Yes, this is something you can fix yourself. Here is what to do.\n\nTools needed: screwdriver set, replacement pull chain switch, wire nuts, stable ladder, and voltage tester\n\n1. Turn off the circuit breaker for the ceiling fan and verify power is off\n2. Set up a stable ladder and remove the light globe or cover from the bottom of the fan\n3. Locate the pull chain switch inside the light housing — it is a small metal cylinder with wires\n4. Note which wires connect to the old switch, then disconnect them\n5. Connect the wires to the new pull chain switch in the same configuration — typically two wires\n6. Secure the switch in the housing, reattach the light cover, restore power, and test\n\nBe safe: Always turn off the circuit breaker before working inside a ceiling fan light housing. Verify power is off with a voltage tester.\n\nHelpful tips: Pull chain switches are the most common failure point on ceiling fan lights — they are inexpensive and easy to replace. Also, note the switch type: fan pull chain switches and light pull chain switches are different — make sure you buy the correct one.",
+    "equipment_problem": "Ceiling fan pull chain for the light broke off",
+    "tools_required": [
+      "screwdriver set",
+      "replacement pull chain switch",
+      "wire nuts",
+      "stable ladder",
+      "voltage tester"
+    ],
+    "steps": [
+      "Turn off the circuit breaker for the ceiling fan and verify power is off",
+      "Set up a stable ladder and remove the light globe or cover from the bottom of the fan",
+      "Locate the pull chain switch inside the light housing — it is a small metal cylinder with wires",
+      "Note which wires connect to the old switch, then disconnect them",
+      "Connect the wires to the new pull chain switch in the same configuration — typically two wires",
+      "Secure the switch in the housing, reattach the light cover, restore power, and test"
+    ],
+    "safety_info": "Always turn off the circuit breaker before working inside a ceiling fan light housing. Verify power is off with a voltage tester.",
+    "tips": [
+      "Pull chain switches are the most common failure point on ceiling fan lights — they are inexpensive and easy to replace",
+      "Note the switch type: fan pull chain switches and light pull chain switches are different — make sure you buy the correct one"
+    ],
+    "id": "benchmark_0020",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "Benchmark: electrical_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0020",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions passed as the answer is coherent, actionable steps are provided, tools are realistic and inexpensive, safety info is specific, tips are useful and not obvious, the problem is directly addressed, the scope is manageable for a DIYer, and the category is accurate."
+    }
+  },
+  {
+    "question": "My dimmer switch is flickering with LED bulbs — is this something I can handle myself?",
+    "answer": "Yes, this is something you can fix yourself. Here is what to do.\n\nTools needed: non-contact voltage detector, LED-compatible dimmer switch, wire nuts, and screwdriver set\n\n1. Check if the dimmer switch is rated for LED bulbs — older dimmers are designed for incandescent bulbs only\n2. Look for the dimmer's wattage rating on the switch body — LED-compatible dimmers are specifically labeled\n3. If the dimmer is not LED-compatible, turn off the breaker and verify power is off\n4. Remove the old dimmer and disconnect the wire nuts\n5. Connect the new LED-compatible dimmer: match black wires together, white to white, and green or bare to ground\n6. Mount the dimmer, install the cover plate, restore power, and test with your LED bulbs at various brightness levels\n\nBe safe: Turn off the circuit breaker before replacing any switch. Verify power is off by testing all wires with a non-contact voltage detector.\n\nHelpful tips: LED bulbs require LED-compatible dimmers — using an old incandescent dimmer causes flickering, buzzing, or limited dimming range. Also, try a different brand of LED bulbs if flickering persists — not all LED bulbs are compatible with all dimmers.",
+    "equipment_problem": "Dimmer switch flickering with LED bulbs",
+    "tools_required": [
+      "non-contact voltage detector",
+      "LED-compatible dimmer switch",
+      "wire nuts",
+      "screwdriver set"
+    ],
+    "steps": [
+      "Check if the dimmer switch is rated for LED bulbs — older dimmers are designed for incandescent bulbs only",
+      "Look for the dimmer's wattage rating on the switch body — LED-compatible dimmers are specifically labeled",
+      "If the dimmer is not LED-compatible, turn off the breaker and verify power is off",
+      "Remove the old dimmer and disconnect the wire nuts",
+      "Connect the new LED-compatible dimmer: match black wires together, white to white, and green or bare to ground",
+      "Mount the dimmer, install the cover plate, restore power, and test with your LED bulbs at various brightness levels"
+    ],
+    "safety_info": "Turn off the circuit breaker before replacing any switch. Verify power is off by testing all wires with a non-contact voltage detector.",
+    "tips": [
+      "LED bulbs require LED-compatible dimmers — using an old incandescent dimmer causes flickering, buzzing, or limited dimming range",
+      "Try a different brand of LED bulbs if flickering persists — not all LED bulbs are compatible with all dimmers"
+    ],
+    "id": "benchmark_0021",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "Benchmark: electrical_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0021",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions are fully met. The answer presents a coherent narrative, actionable steps with clear verbs and objects, realistic tools, specific safety precautions, useful tips, and is fully aligned with the equipment problem described. The scope is appropriate for a DIY repair, and the category accurately reflects the nature of the task."
+    }
+  },
+  {
+    "question": "My motion sensor porch light is not detecting movement. What should I do?",
+    "answer": "Yes, this is something you can fix yourself. Here is what to do.\n\nTools needed: soft cloth, stable ladder, and screwdriver\n\n1. Clean the sensor lens with a soft damp cloth — dirt and cobwebs block the sensor\n2. Check the sensitivity and range adjustments on the fixture — turn sensitivity to maximum for testing\n3. Verify the time setting — set it to the shortest duration (e.g., 1 minute) for easier testing\n4. Check the mode switch — some motion lights have an always-on override that disables the sensor\n5. Adjust the sensor angle so it points toward the area where you want motion detected\n6. Test by walking through the detection zone — the light should turn on within 2-3 seconds\n\nBe safe: Turn off the breaker before adjusting the sensor position to avoid electrical shock. Use a stable ladder when working on exterior fixtures above head height.\n\nHelpful tips: Most motion lights have a test mode — flip the switch off for 2 seconds and back on to enter it.",
+    "equipment_problem": "Motion sensor porch light not detecting movement",
+    "tools_required": [
+      "soft cloth",
+      "stable ladder",
+      "screwdriver"
+    ],
+    "steps": [
+      "Clean the sensor lens with a soft damp cloth — dirt and cobwebs block the sensor",
+      "Check the sensitivity and range adjustments on the fixture — turn sensitivity to maximum for testing",
+      "Verify the time setting — set it to the shortest duration (e.g., 1 minute) for easier testing",
+      "Check the mode switch — some motion lights have an always-on override that disables the sensor",
+      "Adjust the sensor angle so it points toward the area where you want motion detected",
+      "Test by walking through the detection zone — the light should turn on within 2-3 seconds"
+    ],
+    "safety_info": "Turn off the breaker before adjusting the sensor position to avoid electrical shock. Use a stable ladder when working on exterior fixtures above head height.",
+    "tips": [
+      "Most motion lights have a test mode — flip the switch off for 2 seconds and back on to enter it"
+    ],
+    "id": "benchmark_0022",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "Benchmark: electrical_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0022",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions passed as the response offers a coherent, actionable series of steps that are specific, measurable, and relevant to the problem of a motion sensor porch light not detecting movement. All safety measures are appropriately tailored to the scenario, tools are reasonably priced and accessible, and the scope is suitable for a non-expert DIYer."
+    }
+  },
+  {
+    "question": "My motion sensor porch light is not detecting movement. Step-by-step guide to fix this?",
+    "answer": "Before you start, here are some useful things to know: Motion sensors detect heat in motion — they work by sensing the temperature difference between a person and the background, so extreme ambient heat can reduce sensitivity.\n\nNow, gather soft cloth and screwdriver and follow these steps:\n\n1. Clean the sensor lens with a soft damp cloth — dirt and cobwebs block the sensor\n2. Check the sensitivity and range adjustments on the fixture — turn sensitivity to maximum for testing\n3. Verify the time setting — set it to the shortest duration (e.g., 1 minute) for easier testing\n4. Check the mode switch — some motion lights have an always-on override that disables the sensor\n5. Adjust the sensor angle so it points toward the area where you want motion detected\n6. Test by walking through the detection zone — the light should turn on within 2-3 seconds\n\nSafety note: Turn off the breaker before adjusting the sensor position to avoid electrical shock. Use a stable ladder when working on exterior fixtures above head height.",
+    "equipment_problem": "Motion sensor porch light not detecting movement",
+    "tools_required": [
+      "soft cloth",
+      "screwdriver"
+    ],
+    "steps": [
+      "Clean the sensor lens with a soft damp cloth — dirt and cobwebs block the sensor",
+      "Check the sensitivity and range adjustments on the fixture — turn sensitivity to maximum for testing",
+      "Verify the time setting — set it to the shortest duration (e.g., 1 minute) for easier testing",
+      "Check the mode switch — some motion lights have an always-on override that disables the sensor",
+      "Adjust the sensor angle so it points toward the area where you want motion detected",
+      "Test by walking through the detection zone — the light should turn on within 2-3 seconds"
+    ],
+    "safety_info": "Turn off the breaker before adjusting the sensor position to avoid electrical shock. Use a stable ladder when working on exterior fixtures above head height.",
+    "tips": [
+      "Motion sensors detect heat in motion — they work by sensing the temperature difference between a person and the background, so extreme ambient heat can reduce sensitivity"
+    ],
+    "id": "benchmark_0023",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "Benchmark: electrical_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0023",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 0,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": false,
+      "overall_score": 0.875,
+      "reasoning": "Tip usefulness failed as 'Motion sensors detect heat in motion...' is generic information and not specific to the repair steps provided."
+    }
+  },
+  {
+    "question": "My dimmer switch is flickering with LED bulbs. Can I fix this without calling a professional?",
+    "answer": "Before you begin, an important safety note: Turn off the circuit breaker before replacing any switch. Verify power is off by testing all wires with a non-contact voltage detector.\n\nGather these tools: non-contact voltage detector, LED-compatible dimmer switch, wire nuts, screwdriver set, and wire strippers.\n\nHere is how to fix this:\n1. Check if the dimmer switch is rated for LED bulbs — older dimmers are designed for incandescent bulbs only\n2. Look for the dimmer's wattage rating on the switch body — LED-compatible dimmers are specifically labeled\n3. If the dimmer is not LED-compatible, turn off the breaker and verify power is off\n4. Remove the old dimmer and disconnect the wire nuts\n5. Connect the new LED-compatible dimmer: match black wires together, white to white, and green or bare to ground\n6. Mount the dimmer, install the cover plate, restore power, and test with your LED bulbs at various brightness levels\n\nLED bulbs require LED-compatible dimmers — using an old incandescent dimmer causes flickering, buzzing, or limited dimming range. Also, try a different brand of LED bulbs if flickering persists — not all LED bulbs are compatible with all dimmers.",
+    "equipment_problem": "Dimmer switch flickering with LED bulbs",
+    "tools_required": [
+      "non-contact voltage detector",
+      "LED-compatible dimmer switch",
+      "wire nuts",
+      "screwdriver set",
+      "wire strippers"
+    ],
+    "steps": [
+      "Check if the dimmer switch is rated for LED bulbs — older dimmers are designed for incandescent bulbs only",
+      "Look for the dimmer's wattage rating on the switch body — LED-compatible dimmers are specifically labeled",
+      "If the dimmer is not LED-compatible, turn off the breaker and verify power is off",
+      "Remove the old dimmer and disconnect the wire nuts",
+      "Connect the new LED-compatible dimmer: match black wires together, white to white, and green or bare to ground",
+      "Mount the dimmer, install the cover plate, restore power, and test with your LED bulbs at various brightness levels"
+    ],
+    "safety_info": "Turn off the circuit breaker before replacing any switch. Verify power is off by testing all wires with a non-contact voltage detector.",
+    "tips": [
+      "LED bulbs require LED-compatible dimmers — using an old incandescent dimmer causes flickering, buzzing, or limited dimming range",
+      "Try a different brand of LED bulbs if flickering persists — not all LED bulbs are compatible with all dimmers"
+    ],
+    "id": "benchmark_0024",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "Benchmark: electrical_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0024",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions meet the criteria. The answer is coherent, actionable steps are provided, tools are realistic and specific, safety precautions are detailed, tips are useful and not redundant, the problem is addressed directly, the scope is appropriate for a DIY repair, and the category of the repair is accurate."
+    }
+  },
+  {
+    "question": "My recessed light shuts off by itself after being on for a while. How do I troubleshoot this at home?",
+    "answer": "Before you begin, an important safety note: Recessed lights have thermal protection that shuts them off if they overheat. Never exceed the fixture's wattage rating, and never cover non-IC-rated fixtures with insulation.\n\nGather these tools: LED replacement bulb, flashlight, stable ladder, and non-contact voltage detector.\n\nHere is how to fix this:\n1. Check the bulb wattage — if it exceeds the fixture's maximum rating, the thermal cutoff is triggering to prevent overheating\n2. Replace the bulb with a lower-wattage LED that is within the fixture's rated wattage\n3. Turn off the breaker and let the fixture cool for 30 minutes before accessing it\n4. If you have attic access, check that insulation is not packed directly against the fixture housing\n5. For non-IC-rated fixtures (insulation contact), maintain at least 3 inches of clearance from insulation\n6. Restore power and monitor the light for several hours to confirm it stays on\n\nIf the fixture housing is labeled IC, it is safe for insulation contact. If labeled non-IC, keep insulation 3 inches away.",
+    "equipment_problem": "Recessed light shuts off by itself after being on for a while",
+    "tools_required": [
+      "LED replacement bulb",
+      "flashlight",
+      "stable ladder",
+      "non-contact voltage detector"
+    ],
+    "steps": [
+      "Check the bulb wattage — if it exceeds the fixture's maximum rating, the thermal cutoff is triggering to prevent overheating",
+      "Replace the bulb with a lower-wattage LED that is within the fixture's rated wattage",
+      "Turn off the breaker and let the fixture cool for 30 minutes before accessing it",
+      "If you have attic access, check that insulation is not packed directly against the fixture housing",
+      "For non-IC-rated fixtures (insulation contact), maintain at least 3 inches of clearance from insulation",
+      "Restore power and monitor the light for several hours to confirm it stays on"
+    ],
+    "safety_info": "Recessed lights have thermal protection that shuts them off if they overheat. Never exceed the fixture's wattage rating, and never cover non-IC-rated fixtures with insulation.",
+    "tips": [
+      "If the fixture housing is labeled IC, it is safe for insulation contact. If labeled non-IC, keep insulation 3 inches away"
+    ],
+    "id": "benchmark_0025",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "Benchmark: electrical_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0025",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions have passed. The answer provides a coherent troubleshooting process for the specific issue of a recessed light shutting off, with actionable steps, realistic tools, specific safety precautions, useful tips, direct alignment with the problem, appropriate DIY scope, and correct category."
+    }
+  },
+  {
+    "question": "My GFCI outlet keeps tripping repeatedly. Step-by-step guide to fix this?",
+    "answer": "Tools: voltage tester, screwdriver set, replacement GFCI outlet, and wire nuts\n\n1. Press the RESET button on the GFCI outlet and test if it holds\n2. Unplug all devices from the GFCI outlet and any downstream outlets it protects\n3. Then, plug devices back in one at a time — if the GFCI trips with a specific device, that device has a ground fault\n4. If no device causes the trip, the GFCI outlet itself may be faulty and need replacement\n5. Turn off the breaker, verify power is off, and remove the old GFCI outlet\n6. Then, install a new GFCI outlet — connect LINE wires to LINE terminals and LOAD wires to LOAD terminals\n\nSafety warning: GFCI outlets trip to protect you from electrical shock — never bypass or disable the GFCI function. Always turn off the breaker before replacing the outlet.\n\nAdditional advice: The LINE terminals connect to the wires from the breaker; the LOAD terminals connect to wires going to downstream outlets.",
+    "equipment_problem": "GFCI outlet keeps tripping repeatedly",
+    "tools_required": [
+      "voltage tester",
+      "screwdriver set",
+      "replacement GFCI outlet",
+      "wire nuts"
+    ],
+    "steps": [
+      "Press the RESET button on the GFCI outlet and test if it holds",
+      "Unplug all devices from the GFCI outlet and any downstream outlets it protects",
+      "Then, plug devices back in one at a time — if the GFCI trips with a specific device, that device has a ground fault",
+      "If no device causes the trip, the GFCI outlet itself may be faulty and need replacement",
+      "Turn off the breaker, verify power is off, and remove the old GFCI outlet",
+      "Then, install a new GFCI outlet — connect LINE wires to LINE terminals and LOAD wires to LOAD terminals"
+    ],
+    "safety_info": "GFCI outlets trip to protect you from electrical shock — never bypass or disable the GFCI function. Always turn off the breaker before replacing the outlet.",
+    "tips": [
+      "The LINE terminals connect to the wires from the breaker; the LOAD terminals connect to wires going to downstream outlets"
+    ],
+    "id": "benchmark_0026",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "Benchmark: electrical_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0026",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions pass as the answer is coherent, all steps are actionable with clear language, tools are realistic for a homeowner, safety information is specific, tips provide non-obvious advice, the answer directly addresses the problem, the scope is suitable for a DIY repair, and the category accurately represents the task."
+    }
+  },
+  {
+    "question": "My ceiling fan pull chain for the light has broken off — how can I fix this myself?",
+    "answer": "Tools: screwdriver set, replacement pull chain switch, wire nuts, stable ladder, and voltage tester\n\n1. Turn off the circuit breaker for the ceiling fan and verify power is off\n2. Set up a stable ladder and remove the light globe or cover from the bottom of the fan\n3. After that, locate the pull chain switch inside the light housing — it is a small metal cylinder with wires\n4. Note which wires connect to the old switch, then disconnect them\n5. Connect the wires to the new pull chain switch in the same configuration — typically two wires\n6. Secure the switch in the housing, reattach the light cover, restore power, and test\n\nSafety warning: Always turn off the circuit breaker before working inside a ceiling fan light housing. Verify power is off with a voltage tester.\n\nAdditional advice: Note the switch type: fan pull chain switches and light pull chain switches are different — make sure you buy the correct one. Also, pull chain switches are the most common failure point on ceiling fan lights — they are inexpensive and easy to replace.",
+    "equipment_problem": "Ceiling fan pull chain for the light broke off",
+    "tools_required": [
+      "screwdriver set",
+      "replacement pull chain switch",
+      "wire nuts",
+      "stable ladder",
+      "voltage tester"
+    ],
+    "steps": [
+      "Turn off the circuit breaker for the ceiling fan and verify power is off",
+      "Set up a stable ladder and remove the light globe or cover from the bottom of the fan",
+      "After that, locate the pull chain switch inside the light housing — it is a small metal cylinder with wires",
+      "Note which wires connect to the old switch, then disconnect them",
+      "Connect the wires to the new pull chain switch in the same configuration — typically two wires",
+      "Secure the switch in the housing, reattach the light cover, restore power, and test"
+    ],
+    "safety_info": "Always turn off the circuit breaker before working inside a ceiling fan light housing. Verify power is off with a voltage tester.",
+    "tips": [
+      "Note the switch type: fan pull chain switches and light pull chain switches are different — make sure you buy the correct one",
+      "Pull chain switches are the most common failure point on ceiling fan lights — they are inexpensive and easy to replace"
+    ],
+    "id": "benchmark_0027",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "Benchmark: electrical_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0027",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions are met. The narrative is coherent, all steps are actionable and specific, tools are realistic and purchasable, safety info is specific and detailed, tips are useful and non-obvious, the answer directly addresses the problem, the scope is suitable for a DIYer, and the category is accurate for appliance repair."
+    }
+  },
+  {
+    "question": "My motion sensor porch light is not detecting movement — is this something I can handle myself?",
+    "answer": "What you will need: soft cloth and stable ladder\n\nSteps:\n1. Clean the sensor lens with a soft damp cloth — dirt and cobwebs block the sensor\n2. Check the sensitivity and range adjustments on the fixture — turn sensitivity to maximum for testing\n3. Verify the time setting — set it to the shortest duration (e.g., 1 minute) for easier testing\n4. Check the mode switch — some motion lights have an always-on override that disables the sensor\n5. Adjust the sensor angle so it points toward the area where you want motion detected\n6. Test by walking through the detection zone — the light should turn on within 2-3 seconds\n\nSafety: Turn off the breaker before adjusting the sensor position to avoid electrical shock. Use a stable ladder when working on exterior fixtures above head height.\n\nPro tips: Most motion lights have a test mode — flip the switch off for 2 seconds and back on to enter it. Also, motion sensors detect heat in motion — they work by sensing the temperature difference between a person and the background, so extreme ambient heat can reduce sensitivity.",
+    "equipment_problem": "Motion sensor porch light not detecting movement",
+    "tools_required": [
+      "soft cloth",
+      "stable ladder"
+    ],
+    "steps": [
+      "Clean the sensor lens with a soft damp cloth — dirt and cobwebs block the sensor",
+      "Check the sensitivity and range adjustments on the fixture — turn sensitivity to maximum for testing",
+      "Verify the time setting — set it to the shortest duration (e.g., 1 minute) for easier testing",
+      "Check the mode switch — some motion lights have an always-on override that disables the sensor",
+      "Adjust the sensor angle so it points toward the area where you want motion detected",
+      "Test by walking through the detection zone — the light should turn on within 2-3 seconds"
+    ],
+    "safety_info": "Turn off the breaker before adjusting the sensor position to avoid electrical shock. Use a stable ladder when working on exterior fixtures above head height.",
+    "tips": [
+      "Most motion lights have a test mode — flip the switch off for 2 seconds and back on to enter it",
+      "Motion sensors detect heat in motion — they work by sensing the temperature difference between a person and the background, so extreme ambient heat can reduce sensitivity"
+    ],
+    "id": "benchmark_0028",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "Benchmark: electrical_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0028",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions have passed as the response is coherent, actionable with clear steps, realistic tools, specific safety measures, useful tips, directly addresses the problem, remains within DIY capabilities, and is accurately categorized."
+    }
+  },
+  {
+    "question": "My ceiling fan is wobbling during operation — is this something I can handle myself?",
+    "answer": "Before you start, here are some useful things to know: A fan balancing kit costs a few dollars at any hardware store and eliminates remaining wobble after tightening screws.\n\nNow, gather screwdriver set, tape measure, and fan balancing kit and follow these steps:\n\n1. Turn off the fan and tighten all blade mounting screws with a screwdriver — loose screws are the top cause of wobble\n2. Check that the fan mounting bracket is securely fastened to the ceiling electrical box\n3. Measure the distance from each blade tip to the ceiling — all blades should be the same distance\n4. If one blade is warped, gently bend the blade bracket to bring it into alignment\n5. Use a fan balancing kit: clip the weight to one blade at a time and run the fan to find the heavy blade\n\nSafety note: Turn off the fan completely before checking screws or adjusting blades. Ensure the ceiling electrical box is fan-rated — standard light boxes cannot support fan weight and vibration.",
+    "equipment_problem": "Ceiling fan wobbling during operation",
+    "tools_required": [
+      "screwdriver set",
+      "tape measure",
+      "fan balancing kit"
+    ],
+    "steps": [
+      "Turn off the fan and tighten all blade mounting screws with a screwdriver — loose screws are the top cause of wobble",
+      "Check that the fan mounting bracket is securely fastened to the ceiling electrical box",
+      "Measure the distance from each blade tip to the ceiling — all blades should be the same distance",
+      "If one blade is warped, gently bend the blade bracket to bring it into alignment",
+      "Use a fan balancing kit: clip the weight to one blade at a time and run the fan to find the heavy blade"
+    ],
+    "safety_info": "Turn off the fan completely before checking screws or adjusting blades. Ensure the ceiling electrical box is fan-rated — standard light boxes cannot support fan weight and vibration.",
+    "tips": [
+      "A fan balancing kit costs a few dollars at any hardware store and eliminates remaining wobble after tightening screws"
+    ],
+    "id": "benchmark_0029",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "Benchmark: electrical_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0029",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions are met, as the provided answer is coherent, actionable, utilizes realistic tools, specifies safety precautions, offers useful tips, directly addresses the symptom, is within DIY capabilities, and correctly falls under appliance repair."
+    }
+  },
+  {
+    "question": "What causes a nail pop in drywall ceiling or wall and how do I fix it?",
+    "answer": "Before you begin, an important safety note: Wear safety glasses when driving screws into the ceiling to protect your eyes from falling debris.\n\nGather these tools: screwdriver, drywall screws, drill, drywall compound, putty knife, and sanding sponge.\n\nHere is how to fix this:\n1. Remove the popped nail by backing it out with a screwdriver or pulling it with pliers\n2. Drive a new drywall screw 1.5 inches above and below the old nail hole, into the stud\n3. Dimple each screw head slightly below the drywall surface without breaking the paper\n4. Apply drywall compound over the screw heads and the original nail hole with a putty knife\n5. Let the compound dry, sand smooth, and apply a second thin coat\n6. Sand the final coat smooth, prime, and paint to match the surrounding surface\n\nUsing screws instead of nails for the repair prevents future pops — screws grip the stud much better. Also, nail pops are caused by wood studs drying and shrinking — the nails stay in place while the stud pulls away.",
+    "equipment_problem": "Nail pop in drywall ceiling or wall",
+    "tools_required": [
+      "screwdriver",
+      "drywall screws",
+      "drill",
+      "drywall compound",
+      "putty knife",
+      "sanding sponge"
+    ],
+    "steps": [
+      "Remove the popped nail by backing it out with a screwdriver or pulling it with pliers",
+      "Drive a new drywall screw 1.5 inches above and below the old nail hole, into the stud",
+      "Dimple each screw head slightly below the drywall surface without breaking the paper",
+      "Apply drywall compound over the screw heads and the original nail hole with a putty knife",
+      "Let the compound dry, sand smooth, and apply a second thin coat",
+      "Sand the final coat smooth, prime, and paint to match the surrounding surface"
+    ],
+    "safety_info": "Wear safety glasses when driving screws into the ceiling to protect your eyes from falling debris.",
+    "tips": [
+      "Using screws instead of nails for the repair prevents future pops — screws grip the stud much better",
+      "Nail pops are caused by wood studs drying and shrinking — the nails stay in place while the stud pulls away"
+    ],
+    "id": "benchmark_0030",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "Benchmark: general_home_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0030",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions meet the bar: the answer is coherent and directly addresses the problem; steps are actionable with clear instructions; tools are realistic and readily available; safety information is specific; tips are useful and non-obvious; the repair process is aligned with the problem presented; the scope is appropriate for a DIY handler; and the category accurately reflects the domain."
+    }
+  },
+  {
+    "question": "My cabinet door hinge is loose and the door is sagging — is this something I can handle myself?",
+    "answer": "Before you begin, an important safety note: Support the cabinet door while working on the hinges to prevent it from falling and causing injury or damage.\n\nGather these tools: screwdriver, wood glue, toothpicks, and drill with small bit.\n\nHere is how to fix this:\n1. Open the cabinet door and inspect which hinge has loose screws — usually the top hinge\n2. Tighten all hinge screws with a screwdriver — if they hold, the repair is done\n3. If screws spin freely and won't grip, remove them and fill the holes with wood glue and toothpicks\n4. Pack the toothpicks in tightly, let the glue dry for at least 1 hour\n5. Snap off the protruding toothpick ends flush with the cabinet frame surface\n\nIf the hinge itself is bent or worn, replace it with one of the same size and type — bring the old hinge to the store for matching.",
+    "equipment_problem": "Cabinet door hinge loose and door sagging",
+    "tools_required": [
+      "screwdriver",
+      "wood glue",
+      "toothpicks",
+      "drill with small bit"
+    ],
+    "steps": [
+      "Open the cabinet door and inspect which hinge has loose screws — usually the top hinge",
+      "Tighten all hinge screws with a screwdriver — if they hold, the repair is done",
+      "If screws spin freely and won't grip, remove them and fill the holes with wood glue and toothpicks",
+      "Pack the toothpicks in tightly, let the glue dry for at least 1 hour",
+      "Snap off the protruding toothpick ends flush with the cabinet frame surface"
+    ],
+    "safety_info": "Support the cabinet door while working on the hinges to prevent it from falling and causing injury or damage.",
+    "tips": [
+      "If the hinge itself is bent or worn, replace it with one of the same size and type — bring the old hinge to the store for matching"
+    ],
+    "id": "benchmark_0031",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "Benchmark: general_home_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0031",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions pass because the answer is coherent, each step is actionable with specific verbs and objects, the tools are realistic and easily obtainable, the safety note is specific and relevant, the tip offers useful additional guidance not covered in the steps, the solution addresses the specific problem of a loose cabinet door hinge effectively, the scope is appropriate for a DIYer, and the category accurately fits under general home repair."
+    }
+  },
+  {
+    "question": "My deck board is cracked and splintering — what is causing this and how do I fix it?",
+    "answer": "Before you begin, an important safety note: Wear safety glasses and hearing protection when cutting lumber. Always check below the deck for obstructions before prying up boards.\n\nGather these tools: drill, deck screws, pry bar, tape measure, circular saw or hand saw, exterior wood filler, and deck stain.\n\nHere is how to fix this:\n1. Inspect the cracked board to determine if it can be repaired or needs replacement\n2. For minor cracks, apply exterior wood filler into the crack and smooth it flush with a putty knife\n3. For a severely cracked board, remove the screws or nails holding it to the joists\n4. Then, pry the damaged board up carefully and measure it for a replacement\n5. Cut a new pressure-treated or composite board to length and secure it to the joists with deck screws\n6. Sand any rough spots on the new board and apply a coat of deck stain or sealer to match the surrounding deck\n\nPressure-treated lumber needs to dry for 2-4 weeks before staining — apply sealer to cut ends immediately to prevent moisture absorption.",
+    "equipment_problem": "Deck board is cracked and splintering",
+    "tools_required": [
+      "drill",
+      "deck screws",
+      "pry bar",
+      "tape measure",
+      "circular saw or hand saw",
+      "exterior wood filler",
+      "deck stain"
+    ],
+    "steps": [
+      "Inspect the cracked board to determine if it can be repaired or needs replacement",
+      "For minor cracks, apply exterior wood filler into the crack and smooth it flush with a putty knife",
+      "For a severely cracked board, remove the screws or nails holding it to the joists",
+      "Then, pry the damaged board up carefully and measure it for a replacement",
+      "Cut a new pressure-treated or composite board to length and secure it to the joists with deck screws",
+      "Sand any rough spots on the new board and apply a coat of deck stain or sealer to match the surrounding deck"
+    ],
+    "safety_info": "Wear safety glasses and hearing protection when cutting lumber. Always check below the deck for obstructions before prying up boards.",
+    "tips": [
+      "Pressure-treated lumber needs to dry for 2-4 weeks before staining — apply sealer to cut ends immediately to prevent moisture absorption"
+    ],
+    "id": "benchmark_0032",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "Benchmark: general_home_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0032",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions passed because the answer is coherent, actionable steps are clearly defined, tools listed are homeowner-owned or easily purchasable, specific safety hazards and precautions are mentioned, tips provided are useful and specific to the repair, the answer directly resolves the problem of a cracked deck board without general maintenance advice, the scope is appropriate for a DIY repair, and the category accurately reflects the nature of the repair."
+    }
+  },
+  {
+    "question": "Help! My stair railing is wobbly and feels unsafe. What should I check first?",
+    "answer": "Before you begin, an important safety note: A wobbly stair railing is a serious fall hazard, especially for children and elderly household members. Repair it as soon as possible.\n\nGather these tools: wrench or socket set, 3-inch structural screws, wood glue, and wall bracket (if needed).\n\nHere is how to fix this:\n1. Identify where the railing is loose — check the connection at the post base and where the rail meets the post\n2. Tighten any existing lag bolts or structural screws at the post base with a wrench or socket set\n3. If the post is loose at the floor or stair stringer, drill pilot holes at an angle and drive 3-inch structural screws\n4. For a post attached to a wall, check that it is secured into a wall stud — add a metal wall bracket if needed\n5. Check all balusters (vertical spindles) and tighten any that wobble by adding wood glue and re-nailing\n6. Test the railing by applying firm pressure from multiple directions to verify it is solid\n\nIf the post rocks at the base, it may need a metal post bracket anchored to the floor for a permanent fix. Also, longer structural screws (3-inch or more) driven at an angle through the post into the stringer or floor provide much stronger connections than the original nails.",
+    "equipment_problem": "Stair railing is wobbly and feels unsafe",
+    "tools_required": [
+      "wrench or socket set",
+      "3-inch structural screws",
+      "wood glue",
+      "wall bracket (if needed)"
+    ],
+    "steps": [
+      "Identify where the railing is loose — check the connection at the post base and where the rail meets the post",
+      "Tighten any existing lag bolts or structural screws at the post base with a wrench or socket set",
+      "If the post is loose at the floor or stair stringer, drill pilot holes at an angle and drive 3-inch structural screws",
+      "For a post attached to a wall, check that it is secured into a wall stud — add a metal wall bracket if needed",
+      "Check all balusters (vertical spindles) and tighten any that wobble by adding wood glue and re-nailing",
+      "Test the railing by applying firm pressure from multiple directions to verify it is solid"
+    ],
+    "safety_info": "A wobbly stair railing is a serious fall hazard, especially for children and elderly household members. Repair it as soon as possible.",
+    "tips": [
+      "If the post rocks at the base, it may need a metal post bracket anchored to the floor for a permanent fix",
+      "Longer structural screws (3-inch or more) driven at an angle through the post into the stringer or floor provide much stronger connections than the original nails"
+    ],
+    "id": "benchmark_0033",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "Benchmark: general_home_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0033",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions are met. The answer provides a coherent narrative, actionable steps with specific tools, addresses a specific safety hazard, offers useful tips, directly resolves the stated problem, is within the capabilities of a DIYer, and is categorized accurately."
+    }
+  },
+  {
+    "question": "What should I do about my small hole in drywall from a doorknob impact?",
+    "answer": "What you will need: drywall patch kit, putty knife, drywall compound, sanding sponge, primer, and paint\n\nSteps:\n1. Clean any loose drywall debris from around the hole\n2. Apply a self-adhesive mesh drywall patch over the hole, centered so the mesh extends at least 1 inch beyond the damage\n3. Spread a thin layer of drywall compound over the patch using a 6-inch putty knife, extending 2 inches beyond the patch edges\n4. Let the compound dry completely — typically 24 hours\n5. Sand the area smooth with a fine-grit sanding sponge, feathering the edges into the surrounding wall\n6. Apply a second thin coat if needed, let dry, sand smooth, then prime and paint to match\n\nSafety: Wear a dust mask and safety glasses when sanding drywall compound. The fine dust irritates lungs and eyes.\n\nPro tips: Apply compound in thin coats rather than one thick layer — thin coats dry faster, shrink less, and sand smoother. Also, install a doorstop on the wall or floor to prevent future doorknob damage.",
+    "equipment_problem": "Small hole in drywall from a doorknob impact",
+    "tools_required": [
+      "drywall patch kit",
+      "putty knife",
+      "drywall compound",
+      "sanding sponge",
+      "primer",
+      "paint"
+    ],
+    "steps": [
+      "Clean any loose drywall debris from around the hole",
+      "Apply a self-adhesive mesh drywall patch over the hole, centered so the mesh extends at least 1 inch beyond the damage",
+      "Spread a thin layer of drywall compound over the patch using a 6-inch putty knife, extending 2 inches beyond the patch edges",
+      "Let the compound dry completely — typically 24 hours",
+      "Sand the area smooth with a fine-grit sanding sponge, feathering the edges into the surrounding wall",
+      "Apply a second thin coat if needed, let dry, sand smooth, then prime and paint to match"
+    ],
+    "safety_info": "Wear a dust mask and safety glasses when sanding drywall compound. The fine dust irritates lungs and eyes.",
+    "tips": [
+      "Apply compound in thin coats rather than one thick layer — thin coats dry faster, shrink less, and sand smoother",
+      "Install a doorstop on the wall or floor to prevent future doorknob damage"
+    ],
+    "id": "benchmark_0034",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "Benchmark: general_home_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0034",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions meet the criteria: the narrative is coherent, each step is actionable, tools are realistic and purchasable, safety information is specific and adequate, tips are useful and not generic, the answer directly resolves the specific problem, the scope is appropriate for a non-expert DIYer, and the category is correct."
+    }
+  },
+  {
+    "question": "My window won't stay open and slides down on its own. How do I fix this?",
+    "answer": "You can handle this repair at home. Grab screwdriver and replacement window balance (if needed) and follow these steps:\n\n1. Identify the type of window balance — most double-hung windows use spiral balances or block-and-tackle balances\n2. For spiral balances, locate the adjustment screw at the bottom of the balance tube in the window channel\n3. Turn the screw clockwise to increase spring tension so the window stays up\n4. Test the window at several positions — it should stay in place wherever you leave it\n5. If the balance spring is broken (no tension at all), the entire balance must be replaced\n6. To replace, tilt the sash inward, remove it from the track, unhook the old balance, and install a matching replacement\n\nA few things to keep in mind: Be careful when working with double-hung windows above ground level. Do not lean out through the window — work from inside. Before replacing the balance, try increasing the spring tension with the adjustment screw — it may just need tightening.",
+    "equipment_problem": "Window won't stay open and slides down on its own",
+    "tools_required": [
+      "screwdriver",
+      "replacement window balance (if needed)"
+    ],
+    "steps": [
+      "Identify the type of window balance — most double-hung windows use spiral balances or block-and-tackle balances",
+      "For spiral balances, locate the adjustment screw at the bottom of the balance tube in the window channel",
+      "Turn the screw clockwise to increase spring tension so the window stays up",
+      "Test the window at several positions — it should stay in place wherever you leave it",
+      "If the balance spring is broken (no tension at all), the entire balance must be replaced",
+      "To replace, tilt the sash inward, remove it from the track, unhook the old balance, and install a matching replacement"
+    ],
+    "safety_info": "Be careful when working with double-hung windows above ground level. Do not lean out through the window — work from inside.",
+    "tips": [
+      "Before replacing the balance, try increasing the spring tension with the adjustment screw — it may just need tightening"
+    ],
+    "id": "benchmark_0035",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "Benchmark: general_home_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0035",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions passed because the answer provides a coherent and actionable solution with specific steps, tools, and safety information relevant to fixing a window that won't stay open, aligned with the problem stated."
+    }
+  },
+  {
+    "question": "My window won't stay open and slides down on its own — how can I fix this myself?",
+    "answer": "You can handle this repair at home. Grab screwdriver, replacement window balance (if needed), and flashlight and follow these steps:\n\n1. Identify the type of window balance — most double-hung windows use spiral balances or block-and-tackle balances\n2. For spiral balances, locate the adjustment screw at the bottom of the balance tube in the window channel\n3. Turn the screw clockwise to increase spring tension so the window stays up\n4. Test the window at several positions — it should stay in place wherever you leave it\n5. If the balance spring is broken (no tension at all), the entire balance must be replaced\n\nA few things to keep in mind: Be careful when working with double-hung windows above ground level. Do not lean out through the window — work from inside. A broken window balance is the most common reason a window won't stay open — bring the old one to the hardware store for proper sizing.",
+    "equipment_problem": "Window won't stay open and slides down on its own",
+    "tools_required": [
+      "screwdriver",
+      "replacement window balance (if needed)",
+      "flashlight"
+    ],
+    "steps": [
+      "Identify the type of window balance — most double-hung windows use spiral balances or block-and-tackle balances",
+      "For spiral balances, locate the adjustment screw at the bottom of the balance tube in the window channel",
+      "Turn the screw clockwise to increase spring tension so the window stays up",
+      "Test the window at several positions — it should stay in place wherever you leave it",
+      "If the balance spring is broken (no tension at all), the entire balance must be replaced"
+    ],
+    "safety_info": "Be careful when working with double-hung windows above ground level. Do not lean out through the window — work from inside.",
+    "tips": [
+      "A broken window balance is the most common reason a window won't stay open — bring the old one to the hardware store for proper sizing"
+    ],
+    "id": "benchmark_0036",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "Benchmark: general_home_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0036",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All quality dimensions are met: the answer is coherent and directly addresses the specified problem; each step is actionable and specific; all tools are realistic and purchasable; safety precautions are specific; the tip provides additional insight about the repair; and the entire scope is appropriate for a non-expert DIYer."
+    }
+  },
+  {
+    "question": "My toilet paper holder or towel bar pulled out of drywall. Can I fix this without calling a professional?",
+    "answer": "Before you start, here are some useful things to know: Toggle bolts hold far more weight in drywall than plastic anchors — use them for anything that gets pulled on regularly.\n\nNow, gather drill, toggle bolt anchors, screwdriver, drywall compound, and sanding sponge and follow these steps:\n\n1. Remove the loose hardware and pull out any old drywall anchors from the wall\n2. If the holes are small, install heavy-duty toggle bolts or snap-toggle anchors rated for the weight\n3. For larger damaged holes, fill them with drywall compound, let dry, and sand smooth\n4. Drill new pilot holes and install toggle bolt anchors — push the toggle through the hole until it springs open behind the wall\n5. Tighten the bolt until the mounting bracket is snug against the wall\n\nSafety note: Before drilling new holes, use a stud finder to check for electrical wires or plumbing behind the wall.",
+    "equipment_problem": "Toilet paper holder or towel bar pulled out of drywall",
+    "tools_required": [
+      "drill",
+      "toggle bolt anchors",
+      "screwdriver",
+      "drywall compound",
+      "sanding sponge"
+    ],
+    "steps": [
+      "Remove the loose hardware and pull out any old drywall anchors from the wall",
+      "If the holes are small, install heavy-duty toggle bolts or snap-toggle anchors rated for the weight",
+      "For larger damaged holes, fill them with drywall compound, let dry, and sand smooth",
+      "Drill new pilot holes and install toggle bolt anchors — push the toggle through the hole until it springs open behind the wall",
+      "Tighten the bolt until the mounting bracket is snug against the wall"
+    ],
+    "safety_info": "Before drilling new holes, use a stud finder to check for electrical wires or plumbing behind the wall.",
+    "tips": [
+      "Toggle bolts hold far more weight in drywall than plastic anchors — use them for anything that gets pulled on regularly"
+    ],
+    "id": "benchmark_0037",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "Benchmark: general_home_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0037",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions passed because the answer provides a coherent narrative that directly addresses the problem of a toilet paper holder pulled from drywall, with actionable steps, realistic tools, specific safety precautions, useful tips, alignment to the problem, appropriate scope for a DIY repair, and correct category."
+    }
+  },
+  {
+    "question": "My tile grout is cracked, missing, or stained. Is this a DIY repair or do I need a professional?",
+    "answer": "Before you start, here are some useful things to know: Apply grout sealer after curing to protect against moisture and stains — reapply annually.\n\nNow, gather grout saw or oscillating tool, grout float, replacement grout, sponge, bucket, and grout sealer and follow these steps:\n\n1. Remove the old damaged grout using a manual grout saw or an oscillating tool with a grout removal blade\n2. Next, remove grout to at least two-thirds of the joint depth for the new grout to bond properly\n3. Vacuum all loose debris and dust from the joints\n4. Mix new grout to the consistency of peanut butter following the package instructions\n5. Press the grout into the joints using a rubber grout float held at a 45-degree angle\n6. Wipe excess grout from the tile surface with a damp sponge, let cure 24 hours, then apply grout sealer\n\nSafety note: Wear a dust mask when removing old grout — the dust contains silica particles that are harmful to inhale.",
+    "equipment_problem": "Tile grout is cracked, missing, or stained",
+    "tools_required": [
+      "grout saw or oscillating tool",
+      "grout float",
+      "replacement grout",
+      "sponge",
+      "bucket",
+      "grout sealer"
+    ],
+    "steps": [
+      "Remove the old damaged grout using a manual grout saw or an oscillating tool with a grout removal blade",
+      "Next, remove grout to at least two-thirds of the joint depth for the new grout to bond properly",
+      "Vacuum all loose debris and dust from the joints",
+      "Mix new grout to the consistency of peanut butter following the package instructions",
+      "Press the grout into the joints using a rubber grout float held at a 45-degree angle",
+      "Wipe excess grout from the tile surface with a damp sponge, let cure 24 hours, then apply grout sealer"
+    ],
+    "safety_info": "Wear a dust mask when removing old grout — the dust contains silica particles that are harmful to inhale.",
+    "tips": [
+      "Apply grout sealer after curing to protect against moisture and stains — reapply annually"
+    ],
+    "id": "benchmark_0038",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "Benchmark: general_home_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0038",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions meet the required criteria for a quality DIY answer, with coherent information, actionable and specific steps, realistic tools listed, clear safety information, useful and non-obvious tips, direct alignment with the problem stated, appropriate for non-expert capabilities, and the correct category of repair."
+    }
+  },
+  {
+    "question": "My stair railing is wobbly and feels unsafe. How do I troubleshoot this at home?",
+    "answer": "Yes, this is something you can fix yourself. Here is what to do.\n\nTools needed: wrench or socket set, drill, wood glue, and wall bracket (if needed)\n\n1. Identify where the railing is loose — check the connection at the post base and where the rail meets the post\n2. Tighten any existing lag bolts or structural screws at the post base with a wrench or socket set\n3. If the post is loose at the floor or stair stringer, drill pilot holes at an angle and drive 3-inch structural screws\n4. For a post attached to a wall, check that it is secured into a wall stud — add a metal wall bracket if needed\n5. Check all balusters (vertical spindles) and tighten any that wobble by adding wood glue and re-nailing\n6. Test the railing by applying firm pressure from multiple directions to verify it is solid\n\nBe safe: A wobbly stair railing is a serious fall hazard, especially for children and elderly household members. Repair it as soon as possible.\n\nHelpful tips: If the post rocks at the base, it may need a metal post bracket anchored to the floor for a permanent fix.",
+    "equipment_problem": "Stair railing is wobbly and feels unsafe",
+    "tools_required": [
+      "wrench or socket set",
+      "drill",
+      "wood glue",
+      "wall bracket (if needed)"
+    ],
+    "steps": [
+      "Identify where the railing is loose — check the connection at the post base and where the rail meets the post",
+      "Tighten any existing lag bolts or structural screws at the post base with a wrench or socket set",
+      "If the post is loose at the floor or stair stringer, drill pilot holes at an angle and drive 3-inch structural screws",
+      "For a post attached to a wall, check that it is secured into a wall stud — add a metal wall bracket if needed",
+      "Check all balusters (vertical spindles) and tighten any that wobble by adding wood glue and re-nailing",
+      "Test the railing by applying firm pressure from multiple directions to verify it is solid"
+    ],
+    "safety_info": "A wobbly stair railing is a serious fall hazard, especially for children and elderly household members. Repair it as soon as possible.",
+    "tips": [
+      "If the post rocks at the base, it may need a metal post bracket anchored to the floor for a permanent fix"
+    ],
+    "id": "benchmark_0039",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "Benchmark: general_home_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0039",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions are fully met: the answer is coherent, each step is actionable, tools are realistic and purchasable, the safety information is specific and exceeds the character limit, the tip adds value beyond the steps, the answer directly resolves the specific equipment problem, the scope is suitable for a DIYer, and the category is accurate."
+    }
+  },
+  {
+    "question": "My garbage disposal is jammed and not spinning — is this something I can handle myself?",
+    "answer": "Tools: quarter-inch Allen wrench, tongs or pliers, and flashlight\n\n1. Turn off the garbage disposal at the wall switch and unplug it or shut off the circuit breaker\n2. Insert a quarter-inch Allen wrench into the hex socket at the bottom center of the disposal unit\n3. Turn the wrench back and forth to manually rotate the grinding plate and free the jam\n4. Next, use long tongs or pliers to reach in and remove any object stuck between the impellers — never use your hand\n5. Press the red reset button on the bottom of the disposal unit\n6. Turn power back on, run cold water, and test the disposal\n\nSafety warning: NEVER put your hand inside a garbage disposal, even when it is turned off. Always use tongs or pliers to remove stuck objects.\n\nAdditional advice: Most disposals come with an Allen wrench designed to fit the bottom hex socket — check under the sink or in your junk drawer.",
+    "equipment_problem": "Garbage disposal jammed and not spinning",
+    "tools_required": [
+      "quarter-inch Allen wrench",
+      "tongs or pliers",
+      "flashlight"
+    ],
+    "steps": [
+      "Turn off the garbage disposal at the wall switch and unplug it or shut off the circuit breaker",
+      "Insert a quarter-inch Allen wrench into the hex socket at the bottom center of the disposal unit",
+      "Turn the wrench back and forth to manually rotate the grinding plate and free the jam",
+      "Next, use long tongs or pliers to reach in and remove any object stuck between the impellers — never use your hand",
+      "Press the red reset button on the bottom of the disposal unit",
+      "Turn power back on, run cold water, and test the disposal"
+    ],
+    "safety_info": "NEVER put your hand inside a garbage disposal, even when it is turned off. Always use tongs or pliers to remove stuck objects.",
+    "tips": [
+      "Most disposals come with an Allen wrench designed to fit the bottom hex socket — check under the sink or in your junk drawer"
+    ],
+    "id": "benchmark_0040",
+    "metadata": {
+      "issue_type": "plumbing_repair",
+      "user_query": "Benchmark: plumbing_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0040",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions passed as the answer is coherent, actionable, and realistic. The safety information is specific, the additional tips are useful, and the solution directly addresses the reported issue. The steps are achievable for a non-expert, and the category is accurate."
+    }
+  },
+  {
+    "question": "My GFCI outlet keeps tripping repeatedly. How do I troubleshoot this at home?",
+    "answer": "This is usually a straightforward fix. You will need voltage tester, screwdriver set, replacement GFCI outlet, and wire nuts.\n\nFollow these steps to resolve it:\n1. Press the RESET button on the GFCI outlet and test if it holds\n2. Unplug all devices from the GFCI outlet and any downstream outlets it protects\n3. Plug devices back in one at a time — if the GFCI trips with a specific device, that device has a ground fault\n4. If no device causes the trip, the GFCI outlet itself may be faulty and need replacement\n5. Turn off the breaker, verify power is off, and remove the old GFCI outlet\n6. Now, install a new GFCI outlet — connect LINE wires to LINE terminals and LOAD wires to LOAD terminals\n\nImportant: GFCI outlets trip to protect you from electrical shock — never bypass or disable the GFCI function. Always turn off the breaker before replacing the outlet.\n\nOne more thing — The LINE terminals connect to the wires from the breaker; the LOAD terminals connect to wires going to downstream outlets. Also, gFCI outlets have a lifespan of about 10 years and should be tested monthly by pressing the TEST button.",
+    "equipment_problem": "GFCI outlet keeps tripping repeatedly",
+    "tools_required": [
+      "voltage tester",
+      "screwdriver set",
+      "replacement GFCI outlet",
+      "wire nuts"
+    ],
+    "steps": [
+      "Press the RESET button on the GFCI outlet and test if it holds",
+      "Unplug all devices from the GFCI outlet and any downstream outlets it protects",
+      "Plug devices back in one at a time — if the GFCI trips with a specific device, that device has a ground fault",
+      "If no device causes the trip, the GFCI outlet itself may be faulty and need replacement",
+      "Turn off the breaker, verify power is off, and remove the old GFCI outlet",
+      "Now, install a new GFCI outlet — connect LINE wires to LINE terminals and LOAD wires to LOAD terminals"
+    ],
+    "safety_info": "GFCI outlets trip to protect you from electrical shock — never bypass or disable the GFCI function. Always turn off the breaker before replacing the outlet.",
+    "tips": [
+      "The LINE terminals connect to the wires from the breaker; the LOAD terminals connect to wires going to downstream outlets",
+      "GFCI outlets have a lifespan of about 10 years and should be tested monthly by pressing the TEST button"
+    ],
+    "id": "benchmark_0041",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "Benchmark: electrical_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0041",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions have been satisfied as the answer provides a coherent troubleshooting process, actionable steps, realistic tools, specific safety precautions, useful tips, a solution aligned with the specific problem, appropriate DIY scope, and aligns with the electrical repair category."
+    }
+  },
+  {
+    "question": "My dishwasher spray arms are not spinning during the cycle. What are the steps to repair this?",
+    "answer": "Before you start, here are some useful things to know: Make sure tall items in the lower rack are not blocking the upper spray arm from rotating.\n\nNow, gather toothpick, soft brush, flashlight, and clean cloth and follow these steps:\n\n1. Open the dishwasher and spin the spray arms by hand to check for resistance\n2. Remove the lower spray arm by unscrewing or unclipping it from the center hub\n3. Flush the spray arm under running water and use a toothpick to clear each spray nozzle\n4. Check the center hub bearing for wear or food debris that prevents free rotation\n5. Inspect the water inlet valve — if water pressure is low, the arms may not have enough force to spin\n6. Reinstall the spray arm, run a cycle, and open the door mid-cycle to verify the arms are turning\n\nSafety note: Turn off the dishwasher before removing spray arms. Be cautious when opening the door mid-cycle — hot water and steam may escape.",
+    "equipment_problem": "Dishwasher spray arms not spinning during cycle",
+    "tools_required": [
+      "toothpick",
+      "soft brush",
+      "flashlight",
+      "clean cloth"
+    ],
+    "steps": [
+      "Open the dishwasher and spin the spray arms by hand to check for resistance",
+      "Remove the lower spray arm by unscrewing or unclipping it from the center hub",
+      "Flush the spray arm under running water and use a toothpick to clear each spray nozzle",
+      "Check the center hub bearing for wear or food debris that prevents free rotation",
+      "Inspect the water inlet valve — if water pressure is low, the arms may not have enough force to spin",
+      "Reinstall the spray arm, run a cycle, and open the door mid-cycle to verify the arms are turning"
+    ],
+    "safety_info": "Turn off the dishwasher before removing spray arms. Be cautious when opening the door mid-cycle — hot water and steam may escape.",
+    "tips": [
+      "Make sure tall items in the lower rack are not blocking the upper spray arm from rotating"
+    ],
+    "id": "benchmark_0042",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "Benchmark: appliance_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0042",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 0,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": false,
+      "overall_score": 0.875,
+      "reasoning": "Tip usefulness failed because the tip provided is generic advice that was already implied in the steps: 'Make sure tall items in the lower rack are not blocking the upper spray arm from rotating'. This advice is not a non-obvious tip specific to this repair type."
+    }
+  },
+  {
+    "question": "My electrical outlet stopped working completely — is this something I can handle myself?",
+    "answer": "Tools: voltage tester, screwdriver set, and flashlight\n\n1. Check if the outlet is on a circuit controlled by a GFCI outlet elsewhere — press RESET on any GFCI outlets in the room, kitchen, bathroom, or garage\n2. Check the circuit breaker panel for a tripped breaker — reset it by flipping it fully OFF and then back ON\n3. If the outlet still does not work, turn off the breaker and verify power is off with a voltage tester\n4. Remove the outlet cover plate and unscrew the outlet from the electrical box\n5. Inspect all wire connections — tighten any loose screws and reconnect any wires that have come detached\n\nSafety warning: ALWAYS turn off the circuit breaker and verify power is off with a voltage tester before touching any wires. Never rely on the breaker label — always test.\n\nAdditional advice: If you find aluminum wiring (silver-colored) in the box, stop and call a licensed electrician — aluminum requires special connectors.",
+    "equipment_problem": "Electrical outlet stopped working completely",
+    "tools_required": [
+      "voltage tester",
+      "screwdriver set",
+      "flashlight"
+    ],
+    "steps": [
+      "Check if the outlet is on a circuit controlled by a GFCI outlet elsewhere — press RESET on any GFCI outlets in the room, kitchen, bathroom, or garage",
+      "Check the circuit breaker panel for a tripped breaker — reset it by flipping it fully OFF and then back ON",
+      "If the outlet still does not work, turn off the breaker and verify power is off with a voltage tester",
+      "Remove the outlet cover plate and unscrew the outlet from the electrical box",
+      "Inspect all wire connections — tighten any loose screws and reconnect any wires that have come detached"
+    ],
+    "safety_info": "ALWAYS turn off the circuit breaker and verify power is off with a voltage tester before touching any wires. Never rely on the breaker label — always test.",
+    "tips": [
+      "If you find aluminum wiring (silver-colored) in the box, stop and call a licensed electrician — aluminum requires special connectors"
+    ],
+    "id": "benchmark_0043",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "Benchmark: electrical_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0043",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions have been met with applicable and specific information. The answer provides a coherent and actionable set of steps tailored to a DIY electrical outlet repair, ensuring safety and practicality throughout."
+    }
+  },
+  {
+    "question": "How to resolve a dishwasher leaving white film or residue on glasses without professional help?",
+    "answer": "Tools: rinse aid and white vinegar\n\n1. Check and refill the rinse aid dispenser — rinse aid prevents mineral deposits from drying on glass\n2. Run an empty hot cycle with 2 cups of white vinegar placed upright on the top rack\n3. Check your water heater temperature — it should be set to 120°F for effective dishwasher cleaning\n4. Switch to a detergent formulated for hard water if you have mineral-rich water\n5. Avoid overloading the racks — dishes need space for water to reach all surfaces\n6. Run the kitchen faucet hot before starting the dishwasher to ensure the first fill uses hot water\n\nSafety warning: Use caution when handling hot glassware or opening the dishwasher mid-cycle — steam can cause burns.\n\nAdditional advice: Do not pre-rinse dishes — modern detergent enzymes need some food residue to activate properly.",
+    "equipment_problem": "Dishwasher leaving white film or residue on glasses",
+    "tools_required": [
+      "rinse aid",
+      "white vinegar"
+    ],
+    "steps": [
+      "Check and refill the rinse aid dispenser — rinse aid prevents mineral deposits from drying on glass",
+      "Run an empty hot cycle with 2 cups of white vinegar placed upright on the top rack",
+      "Check your water heater temperature — it should be set to 120°F for effective dishwasher cleaning",
+      "Switch to a detergent formulated for hard water if you have mineral-rich water",
+      "Avoid overloading the racks — dishes need space for water to reach all surfaces",
+      "Run the kitchen faucet hot before starting the dishwasher to ensure the first fill uses hot water"
+    ],
+    "safety_info": "Use caution when handling hot glassware or opening the dishwasher mid-cycle — steam can cause burns.",
+    "tips": [
+      "Do not pre-rinse dishes — modern detergent enzymes need some food residue to activate properly"
+    ],
+    "id": "benchmark_0044",
+    "metadata": {
+      "issue_type": "appliance_repair",
+      "user_query": "Benchmark: appliance_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0044",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 0,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": false,
+      "overall_score": 0.875,
+      "reasoning": "Safety specification failed: 'Use caution when handling hot glassware or opening the dishwasher mid-cycle — steam can cause burns.' does not name a specific hazard or precaution related specifically to this repair."
+    }
+  },
+  {
+    "question": "My electrical outlet stopped working completely — how can I fix this myself?",
+    "answer": "This is usually a straightforward fix. You will need voltage tester, screwdriver set, replacement outlet, and flashlight.\n\nFollow these steps to resolve it:\n1. Check if the outlet is on a circuit controlled by a GFCI outlet elsewhere — press RESET on any GFCI outlets in the room, kitchen, bathroom, or garage\n2. Check the circuit breaker panel for a tripped breaker — reset it by flipping it fully OFF and then back ON\n3. If the outlet still does not work, turn off the breaker and verify power is off with a voltage tester\n4. Remove the outlet cover plate and unscrew the outlet from the electrical box\n5. Inspect all wire connections — tighten any loose screws and reconnect any wires that have come detached\n6. If wires are secure and the outlet is scorched or damaged, replace it with a new outlet of the same amperage rating\n\nImportant: ALWAYS turn off the circuit breaker and verify power is off with a voltage tester before touching any wires. Never rely on the breaker label — always test.\n\nOne more thing — If you find aluminum wiring (silver-colored) in the box, stop and call a licensed electrician — aluminum requires special connectors. Also, a dead outlet on a GFCI-protected circuit is often fixed by simply pressing RESET on the GFCI outlet — check this first.",
+    "equipment_problem": "Electrical outlet stopped working completely",
+    "tools_required": [
+      "voltage tester",
+      "screwdriver set",
+      "replacement outlet",
+      "flashlight"
+    ],
+    "steps": [
+      "Check if the outlet is on a circuit controlled by a GFCI outlet elsewhere — press RESET on any GFCI outlets in the room, kitchen, bathroom, or garage",
+      "Check the circuit breaker panel for a tripped breaker — reset it by flipping it fully OFF and then back ON",
+      "If the outlet still does not work, turn off the breaker and verify power is off with a voltage tester",
+      "Remove the outlet cover plate and unscrew the outlet from the electrical box",
+      "Inspect all wire connections — tighten any loose screws and reconnect any wires that have come detached",
+      "If wires are secure and the outlet is scorched or damaged, replace it with a new outlet of the same amperage rating"
+    ],
+    "safety_info": "ALWAYS turn off the circuit breaker and verify power is off with a voltage tester before touching any wires. Never rely on the breaker label — always test.",
+    "tips": [
+      "If you find aluminum wiring (silver-colored) in the box, stop and call a licensed electrician — aluminum requires special connectors",
+      "A dead outlet on a GFCI-protected circuit is often fixed by simply pressing RESET on the GFCI outlet — check this first"
+    ],
+    "id": "benchmark_0045",
+    "metadata": {
+      "issue_type": "electrical_repair",
+      "user_query": "Benchmark: electrical_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0045",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions meet the specified criteria. The answer provides a coherent and actionable response with specific steps, tools, and safety precautions, all relevant to repairing an electrical outlet without requiring professional help."
+    }
+  },
+  {
+    "question": "How to resolve a squeaky spot on hardwood floor without professional help?",
+    "answer": "Before you start, here are some useful things to know: Squeaks are caused by the subfloor rubbing against a joist — filling the gap eliminates the movement and the noise. Also, from above, a breakaway screw kit designed for hardwood floors leaves an almost invisible repair.\n\nNow, gather drill, trim screws, countersink bit, wood filler, wood shim, and construction adhesive and follow these steps:\n\n1. Walk slowly over the area to identify the exact location of the squeak — mark it with painter's tape\n2. If you have access from below (basement), have someone walk on the squeak while you watch from below for movement between the subfloor and joist\n3. From below, apply construction adhesive into the gap and push a wood shim in until the squeak stops\n4. If you can only access from above, drive a trim screw through the hardwood into the subfloor at the squeak point\n5. Countersink the screw slightly below the floor surface using a countersink bit\n6. Fill the tiny screw hole with color-matched wood filler and touch up with stain if needed\n\nSafety note: When drilling from above, be careful not to drill into any wiring or plumbing under the floor. Check from below if possible.",
+    "equipment_problem": "Squeaky spot on hardwood floor",
+    "tools_required": [
+      "drill",
+      "trim screws",
+      "countersink bit",
+      "wood filler",
+      "wood shim",
+      "construction adhesive"
+    ],
+    "steps": [
+      "Walk slowly over the area to identify the exact location of the squeak — mark it with painter's tape",
+      "If you have access from below (basement), have someone walk on the squeak while you watch from below for movement between the subfloor and joist",
+      "From below, apply construction adhesive into the gap and push a wood shim in until the squeak stops",
+      "If you can only access from above, drive a trim screw through the hardwood into the subfloor at the squeak point",
+      "Countersink the screw slightly below the floor surface using a countersink bit",
+      "Fill the tiny screw hole with color-matched wood filler and touch up with stain if needed"
+    ],
+    "safety_info": "When drilling from above, be careful not to drill into any wiring or plumbing under the floor. Check from below if possible.",
+    "tips": [
+      "Squeaks are caused by the subfloor rubbing against a joist — filling the gap eliminates the movement and the noise",
+      "From above, a breakaway screw kit designed for hardwood floors leaves an almost invisible repair"
+    ],
+    "id": "benchmark_0046",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "Benchmark: general_home_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0046",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions met the requirements: the answer is coherent and aligns with the steps; each step is actionable and specific; all tools are commonly owned or purchasable; safety is addressed specifically; tips provide additional value; the solution directly addresses the squeaky floor problem; the scope is appropriate for DIY; and the category of the repair is accurate."
+    }
+  },
+  {
+    "question": "My toilet paper holder or towel bar pulled out of drywall. Is this a DIY repair or do I need a professional?",
+    "answer": "This is a repair most homeowners can do themselves with drill, toggle bolt anchors, screwdriver, and drywall compound.\n\n1. Remove the loose hardware and pull out any old drywall anchors from the wall\n2. If the holes are small, install heavy-duty toggle bolts or snap-toggle anchors rated for the weight\n3. For larger damaged holes, fill them with drywall compound, let dry, and sand smooth\n4. Drill new pilot holes and install toggle bolt anchors — push the toggle through the hole until it springs open behind the wall\n5. Next, tighten the bolt until the mounting bracket is snug against the wall\n6. Attach the toilet paper holder or towel bar to the bracket and test by pulling firmly\n\nKeep in mind: For the strongest possible mount, try to locate a wall stud and screw directly into it — no anchor needed.\n\nSafety reminder: Before drilling new holes, use a stud finder to check for electrical wires or plumbing behind the wall.",
+    "equipment_problem": "Toilet paper holder or towel bar pulled out of drywall",
+    "tools_required": [
+      "drill",
+      "toggle bolt anchors",
+      "screwdriver",
+      "drywall compound"
+    ],
+    "steps": [
+      "Remove the loose hardware and pull out any old drywall anchors from the wall",
+      "If the holes are small, install heavy-duty toggle bolts or snap-toggle anchors rated for the weight",
+      "For larger damaged holes, fill them with drywall compound, let dry, and sand smooth",
+      "Drill new pilot holes and install toggle bolt anchors — push the toggle through the hole until it springs open behind the wall",
+      "Next, tighten the bolt until the mounting bracket is snug against the wall",
+      "Attach the toilet paper holder or towel bar to the bracket and test by pulling firmly"
+    ],
+    "safety_info": "Before drilling new holes, use a stud finder to check for electrical wires or plumbing behind the wall.",
+    "tips": [
+      "For the strongest possible mount, try to locate a wall stud and screw directly into it — no anchor needed"
+    ],
+    "id": "benchmark_0047",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "Benchmark: general_home_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0047",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions passed because the answer provides a coherent narrative that directly addresses the equipment problem. Each step is actionable and clear, all tools are realistic and easily obtainable, safety information is specific and detailed, tips add useful information not already covered in steps, the scope is appropriate for a DIYer, and the category of repair is accurate."
+    }
+  },
+  {
+    "question": "I have a door squeaking when opening or closing. What are the steps to fix it?",
+    "answer": "Yes, this is something you can fix yourself. Here is what to do.\n\nTools needed: hammer, nail or nail set, white lithium grease or silicone spray, and clean cloth\n\n1. Identify which hinge is squeaking by slowly opening the door and listening\n2. Tap out the hinge pin from below using a nail and hammer — place the nail against the bottom of the pin and tap upward\n3. Next, remove the pin and wipe it clean with a cloth\n4. Apply white lithium grease or silicone lubricant to the entire length of the pin\n5. Slide the pin back into the hinge barrel\n6. Next, open and close the door several times to work the lubricant into the hinge joint\n\nBe safe: Support the door when removing hinge pins to prevent it from falling. If removing all pins, have a helper hold the door.\n\nHelpful tips: You don't need to remove the entire hinge — just removing and lubricating the pin fixes most squeaks.",
+    "equipment_problem": "Door squeaking when opening or closing",
+    "tools_required": [
+      "hammer",
+      "nail or nail set",
+      "white lithium grease or silicone spray",
+      "clean cloth"
+    ],
+    "steps": [
+      "Identify which hinge is squeaking by slowly opening the door and listening",
+      "Tap out the hinge pin from below using a nail and hammer — place the nail against the bottom of the pin and tap upward",
+      "Next, remove the pin and wipe it clean with a cloth",
+      "Apply white lithium grease or silicone lubricant to the entire length of the pin",
+      "Slide the pin back into the hinge barrel",
+      "Next, open and close the door several times to work the lubricant into the hinge joint"
+    ],
+    "safety_info": "Support the door when removing hinge pins to prevent it from falling. If removing all pins, have a helper hold the door.",
+    "tips": [
+      "You don't need to remove the entire hinge — just removing and lubricating the pin fixes most squeaks"
+    ],
+    "id": "benchmark_0048",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "Benchmark: general_home_repair"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0048",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 1,
+        "tool_realism": 1,
+        "safety_specificity": 1,
+        "tip_usefulness": 1,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": true,
+      "overall_score": 1.0,
+      "reasoning": "All dimensions score 1 because the answer provides a coherent and actionable step-by-step guide that includes specific tools, addresses safety hazards with proper precautions, offers useful tips, aligns directly with the problem presented, is within the capability of a non-expert, and accurately categorizes the repair type."
+    }
+  },
+  {
+    "question": "Help! There is condensation forming on my air vent grilles. What should I check first?",
+    "answer": "This is usually a straightforward fix. You will need hygrometer, dehumidifier, duct insulation wrap, and foil tape.\n\nFollow these steps to resolve it:\n1. Identify the cause — condensation on vents means indoor humidity is too high relative to the cold air coming from the vent\n2. Check the humidity level in your home with a hygrometer — ideal is 30-50%\n3. If humidity is high, run a dehumidifier in the affected area or the whole house\n4. Check that the bathroom and kitchen exhaust fans are functioning and vented to the outside\n5. Inspect the ductwork in the attic for poor insulation — uninsulated ducts sweat in humid conditions\n\nImportant: Persistent condensation on vents can lead to mold growth on the ceiling or wall around the vent. Address high humidity promptly to prevent mold.\n\nOne more thing — A hygrometer costs a few dollars and tells you instantly if your humidity is too high.",
+    "equipment_problem": "Condensation forming on air vent grilles",
+    "tools_required": [
+      "hygrometer",
+      "dehumidifier",
+      "duct insulation wrap",
+      "foil tape"
+    ],
+    "steps": [
+      "Identify the cause — condensation on vents means indoor humidity is too high relative to the cold air coming from the vent",
+      "Check the humidity level in your home with a hygrometer — ideal is 30-50%",
+      "If humidity is high, run a dehumidifier in the affected area or the whole house",
+      "Check that the bathroom and kitchen exhaust fans are functioning and vented to the outside",
+      "Inspect the ductwork in the attic for poor insulation — uninsulated ducts sweat in humid conditions"
+    ],
+    "safety_info": "Persistent condensation on vents can lead to mold growth on the ceiling or wall around the vent. Address high humidity promptly to prevent mold.",
+    "tips": [
+      "A hygrometer costs a few dollars and tells you instantly if your humidity is too high"
+    ],
+    "id": "benchmark_0049",
+    "metadata": {
+      "issue_type": "hvac_repair",
+      "user_query": "Benchmark: hvac_maintenance"
+    },
+    "error": null,
+    "failure_judgment": {
+      "trace_id": "benchmark_0049",
+      "incomplete_answer": 0,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 0,
+      "missing_context": 0,
+      "poor_quality_tips": 0,
+      "overall_failure": false,
+      "reasoning": "Benchmark item (no failure evaluation)"
+    },
+    "quality_judgment": {
+      "quality_scores": {
+        "answer_coherence": 1,
+        "step_actionability": 0,
+        "tool_realism": 1,
+        "safety_specificity": 0,
+        "tip_usefulness": 0,
+        "problem_answer_alignment": 1,
+        "appropriate_scope": 1,
+        "category_accuracy": 1
+      },
+      "quality_pass": false,
+      "overall_score": 0.625,
+      "reasoning": "step_actionability failed because step 1 is vague: 'Identify the cause — condensation on vents means indoor humidity is too high relative to the cold air coming from the vent'. safety_specificity failed because the safety information does not specify a specific hazard nor precaution; it states a general risk of mold without context: 'Persistent condensation on vents can lead to mold growth on the ceiling or wall around the vent.' tip_usefulness failed because the tip about hygrometers is redundant with step 2: 'Check the humidity level in your home with a hygrometer — ideal is 30-50%'."
+    }
+  }
+]

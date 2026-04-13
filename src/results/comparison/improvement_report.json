@@ -1,0 +1,99 @@
+{
+  "overall": {
+    "failure_rate": {
+      "pass_1": 0.24,
+      "pass_2": 0.22,
+      "absolute_reduction": 0.02,
+      "percent_reduction": 8.3
+    },
+    "quality_pass_rate": {
+      "pass_1": 0.96,
+      "pass_2": 1.0,
+      "delta": 0.04
+    }
+  },
+  "failure_mode_frequencies": {
+    "incomplete_answer": {
+      "pass_1": 10,
+      "pass_2": 8,
+      "delta": -2
+    },
+    "safety_violations": {
+      "pass_1": 0,
+      "pass_2": 0,
+      "delta": 0
+    },
+    "unrealistic_tools": {
+      "pass_1": 0,
+      "pass_2": 0,
+      "delta": 0
+    },
+    "overcomplicated_solution": {
+      "pass_1": 0,
+      "pass_2": 2,
+      "delta": 2
+    },
+    "missing_context": {
+      "pass_1": 9,
+      "pass_2": 7,
+      "delta": -2
+    },
+    "poor_quality_tips": {
+      "pass_1": 3,
+      "pass_2": 4,
+      "delta": 1
+    }
+  },
+  "quality_dimension_pass_rates": {
+    "answer_coherence": {
+      "pass_1": 1.0,
+      "pass_2": 1.0,
+      "delta": 0.0
+    },
+    "step_actionability": {
+      "pass_1": 1.0,
+      "pass_2": 1.0,
+      "delta": 0.0
+    },
+    "tool_realism": {
+      "pass_1": 0.98,
+      "pass_2": 1.0,
+      "delta": 0.02
+    },
+    "safety_specificity": {
+      "pass_1": 0.98,
+      "pass_2": 1.0,
+      "delta": 0.02
+    },
+    "tip_usefulness": {
+      "pass_1": 1.0,
+      "pass_2": 1.0,
+      "delta": 0.0
+    },
+    "problem_answer_alignment": {
+      "pass_1": 1.0,
+      "pass_2": 1.0,
+      "delta": 0.0
+    },
+    "appropriate_scope": {
+      "pass_1": 1.0,
+      "pass_2": 1.0,
+      "delta": 0.0
+    },
+    "category_accuracy": {
+      "pass_1": 1.0,
+      "pass_2": 1.0,
+      "delta": 0.0
+    }
+  },
+  "success_criteria": {
+    "requirement": ">=80% reduction in overall failure rate",
+    "achieved_reduction_pct": 8.3,
+    "target_met": false,
+    "status": "⚠️  NOT MET"
+  },
+  "samples": {
+    "pass_1_total": 50,
+    "pass_2_total": 50
+  }
+}

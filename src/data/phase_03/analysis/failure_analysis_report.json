@@ -1,0 +1,86 @@
+{
+  "common_failures": {
+    "failure_counts": {
+      "incomplete_answer": 8,
+      "safety_violations": 0,
+      "unrealistic_tools": 0,
+      "overcomplicated_solution": 2,
+      "missing_context": 7,
+      "poor_quality_tips": 4
+    },
+    "failure_percentages": {
+      "incomplete_answer": 16.0,
+      "safety_violations": 0.0,
+      "unrealistic_tools": 0.0,
+      "overcomplicated_solution": 4.0,
+      "missing_context": 14.0,
+      "poor_quality_tips": 8.0
+    },
+    "most_common_failure": [
+      "incomplete_answer",
+      8
+    ],
+    "least_common_failure": [
+      "safety_violations",
+      0
+    ],
+    "samples_with_multiple_failures": 8,
+    "average_failures_per_sample": 0.42
+  },
+  "correlations": [
+    {
+      "mode1": "incomplete_answer",
+      "mode2": "missing_context",
+      "correlation": 0.924
+    },
+    {
+      "mode1": "incomplete_answer",
+      "mode2": "overcomplicated_solution",
+      "correlation": 0.468
+    }
+  ],
+  "issue_type_analysis": {
+    "incomplete_answer": {
+      "appliance_repair": 2,
+      "electrical_repair": 1,
+      "general_home_repair": 3,
+      "hvac_repair": 1,
+      "plumbing_repair": 1
+    },
+    "safety_violations": {
+      "appliance_repair": 0,
+      "electrical_repair": 0,
+      "general_home_repair": 0,
+      "hvac_repair": 0,
+      "plumbing_repair": 0
+    },
+    "unrealistic_tools": {
+      "appliance_repair": 0,
+      "electrical_repair": 0,
+      "general_home_repair": 0,
+      "hvac_repair": 0,
+      "plumbing_repair": 0
+    },
+    "overcomplicated_solution": {
+      "appliance_repair": 1,
+      "electrical_repair": 0,
+      "general_home_repair": 1,
+      "hvac_repair": 0,
+      "plumbing_repair": 0
+    },
+    "missing_context": {
+      "appliance_repair": 1,
+      "electrical_repair": 1,
+      "general_home_repair": 3,
+      "hvac_repair": 1,
+      "plumbing_repair": 1
+    },
+    "poor_quality_tips": {
+      "appliance_repair": 3,
+      "electrical_repair": 0,
+      "general_home_repair": 0,
+      "hvac_repair": 0,
+      "plumbing_repair": 1
+    }
+  }
+}

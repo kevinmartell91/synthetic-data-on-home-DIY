@@ -337,6 +337,159 @@ class BenchmarkAnalyzer:
             "average_score": score_sum / total if total > 0 else 0.0,
         }
 
+    def create_calibration_diagnostic_charts(
+        self,
+        evaluated_items: List[DIYRepairWithQualityScores],
+        output_dir: str,
+    ):
+        """
+        Generate two calibration diagnostic charts:
+        1. benchmark_calibration_impact.png  — which dimension to relax to reach 95%
+        2. benchmark_failure_heatmap.png     — per-failed-item dimension breakdown
+        """
+        os.makedirs(output_dir, exist_ok=True)
+
+        total = len(evaluated_items)
+        baseline_pass_count = sum(
+            1 for it in evaluated_items if it.quality_judgment.quality_pass
+        )
+        baseline_pass_rate = baseline_pass_count / total if total > 0 else 0.0
+
+        # Build per-item score matrix  {item_id: {dim: 0|1}}
+        item_scores = {}
+        for it in evaluated_items:
+            item_scores[it.id] = it.quality_judgment.quality_scores.model_dump()
+
+        # ------------------------------------------------------------------ #
+        # Chart 1: Rubric Relaxation Impact
+        # ------------------------------------------------------------------ #
+        impact_data = []
+        for dim in self.QUALITY_DIMENSIONS:
+            # Simulate forgiving this dimension for every item
+            simulated_passes = sum(
+                1
+                for it in evaluated_items
+                if all(
+                    (item_scores[it.id][d] == 1 if d != dim else True)
+                    for d in self.QUALITY_DIMENSIONS
+                )
+            )
+            simulated_rate = simulated_passes / total if total > 0 else 0.0
+            additional = simulated_passes - baseline_pass_count
+            # Only include dimensions that actually have failures
+            if additional > 0:
+                impact_data.append(
+                    {
+                        "dim": dim,
+                        "simulated_rate": simulated_rate,
+                        "additional_passes": additional,
+                        "simulated_passes": simulated_passes,
+                    }
+                )
+
+        # Sort by impact descending
+        impact_data.sort(key=lambda x: x["simulated_rate"], reverse=True)
+
+        if impact_data:
+            fig, ax = plt.subplots(figsize=(10, max(4, len(impact_data) * 1.1)))
+            dims = [d["dim"] for d in impact_data]
+            rates = [d["simulated_rate"] for d in impact_data]
+            colors = ["#27ae60" if r >= self.CALIBRATION_THRESHOLD else "#e67e22" for r in rates]
+
+            bars = ax.barh(dims, rates, color=colors, edgecolor="black", linewidth=1.1, height=0.55)
+
+            # Annotate each bar
+            for bar, d in zip(bars, impact_data):
+                ax.text(
+                    bar.get_width() + 0.005,
+                    bar.get_y() + bar.get_height() / 2,
+                    f"+{d['additional_passes']} items → {d['simulated_rate']:.0%}",
+                    va="center",
+                    fontsize=10,
+                    fontweight="bold",
+                )
+
+            # 95% threshold line
+            ax.axvline(x=self.CALIBRATION_THRESHOLD, color="crimson", linestyle="--",
+                       linewidth=2, label=f"{self.CALIBRATION_THRESHOLD:.0%} target")
+            # Current baseline line
+            ax.axvline(x=baseline_pass_rate, color="navy", linestyle=":",
+                       linewidth=1.5, label=f"Current: {baseline_pass_rate:.0%}")
+
+            ax.set_xlim(0, 1.12)
+            ax.set_xlabel("Simulated Overall Pass Rate", fontsize=12, fontweight="bold")
+            ax.set_title(
+                "Rubric Relaxation Impact\n"
+                "Simulated overall pass rate if each dimension is individually forgiven",
+                fontsize=13, fontweight="bold", pad=14,
+            )
+            ax.legend(fontsize=10, loc="lower right")
+            ax.grid(axis="x", alpha=0.3, linestyle="--")
+            ax.invert_yaxis()
+
+            plt.tight_layout()
+            chart1_path = os.path.join(output_dir, "benchmark_calibration_impact.png")
+            plt.savefig(chart1_path, dpi=150, bbox_inches="tight")
+            plt.close()
+            print(f"📊 Calibration impact chart saved to: {chart1_path}")
+        else:
+            print("ℹ️  No dimension failures found — calibration impact chart skipped.")
+
+        # ------------------------------------------------------------------ #
+        # Chart 2: Failed-Items Heatmap
+        # ------------------------------------------------------------------ #
+        failed_items = [it for it in evaluated_items if not it.quality_judgment.quality_pass]
+
+        if failed_items:
+            # Build matrix: rows=failed items, cols=8 dimensions
+            matrix = np.array(
+                [[item_scores[it.id][d] for d in self.QUALITY_DIMENSIONS] for it in failed_items],
+                dtype=float,
+            )
+            item_ids = [it.id for it in failed_items]
+
+            fig, ax = plt.subplots(figsize=(14, max(3, len(failed_items) * 0.8)))
+            cmap = plt.cm.RdYlGn  # Red=fail, Green=pass
+            im = ax.imshow(matrix, cmap=cmap, vmin=0, vmax=1, aspect="auto")
+
+            # Cell annotations
+            for r in range(len(failed_items)):
+                for c, dim in enumerate(self.QUALITY_DIMENSIONS):
+                    val = int(matrix[r, c])
+                    symbol = "✓" if val == 1 else "✗"
+                    color = "black" if val == 1 else "white"
+                    ax.text(c, r, symbol, ha="center", va="center",
+                            fontsize=13, fontweight="bold", color=color)
+
+            ax.set_xticks(range(len(self.QUALITY_DIMENSIONS)))
+            ax.set_xticklabels(self.QUALITY_DIMENSIONS, rotation=40, ha="right", fontsize=10)
+            ax.set_yticks(range(len(item_ids)))
+            ax.set_yticklabels(item_ids, fontsize=10)
+
+            ax.set_title(
+                f"Benchmark Failure Breakdown — Failed Items Only\n"
+                f"{len(failed_items)} of {total} items failed  |  "
+                f"Current pass rate: {baseline_pass_rate:.0%}  |  Target: {self.CALIBRATION_THRESHOLD:.0%}",
+                fontsize=12, fontweight="bold", pad=14,
+            )
+
+            # Find which single dimension fix covers the most failures
+            best = max(impact_data, key=lambda x: x["simulated_rate"]) if impact_data else None
+            if best and best["simulated_rate"] >= self.CALIBRATION_THRESHOLD:
+                fig.text(
+                    0.5, -0.04,
+                    f"💡 Relaxing '{best['dim']}' alone → {best['simulated_rate']:.0%} pass rate ✅",
+                    ha="center", fontsize=11, color="#27ae60", fontweight="bold",
+                )
+
+            plt.tight_layout()
+            chart2_path = os.path.join(output_dir, "benchmark_failure_heatmap.png")
+            plt.savefig(chart2_path, dpi=150, bbox_inches="tight")
+            plt.close()
+            print(f"📊 Failure heatmap saved to: {chart2_path}")
+        else:
+            print("ℹ️  No failed items — heatmap skipped.")
+
     def print_final_summary(
         self,
         calibrated: bool,
