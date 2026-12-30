@@ -1,5 +1,5 @@
 # Synthetic Data Pipeline: DIY Repair Q&A
-**An AI systems project that generates, evaluates, debugs, and improves synthetic training data in production.**
+**An AI systems project that generates, evaluates and debugs synthetic training data.**
 
 > **Generate diverse synthetic data → validate structure → detect quality failures with LLM judges → analyze failure patterns → correct generation prompts → measure improvement. A real-world MLOps workflow applied to data generation.**
 
@@ -7,12 +7,12 @@
 
 ## What This Is
 
-A **production-grade data generation pipeline** that demonstrates **debugging-first and evaluation-centric principles**. Rather than hoping generated data is good, every sample is scored, every failure is analyzed, and every prompt is iteratively improved based on quantified evidence.
+A **data generation pipeline** that demonstrates **debugging-first and evaluation-centric principles**. Rather than hoping generated data is good, every sample is scored, every failure is analyzed, and every prompt is iteratively improved based on quantified evidence.
 
 This mirrors real MLOps teams who generate datasets, run evals, diagnose failures, and ship improvements—but applied to the **data generation pipeline itself**.
 
 ### Core Capability
-Generate 1000s of high-quality DIY home repair Q&A pairs by:
+Generate and evaluate DIY home repair Q&A pairs by:
 - Building structured, domain-expert prompts
 - Running rigorous quality judgment across 8 dimensions
 - Detecting semantic failures a schema validator can't catch
@@ -90,11 +90,11 @@ Iteratively re-engineers generation prompts:
 - Output: Improved samples ready for re-evaluation
 
 ### **Phase 7: Benchmark Comparison & Judge Calibration**
-Validates the entire system and measures production readiness:
+Validates the entire system and compares quality with a benchmark:
 - Runs judge against 50+ benchmark samples from professional dataset
-- Verifies judge calibration (≥95% pass rate = trustworthy)
+- Verifies judge calibration (target: ≥95% pass rate on benchmark samples)
 - Compares your generated quality vs. benchmark standards
-- Identifies quality gaps and production readiness
+- Identifies quality gaps
 - Output: Calibration report + benchmark comparison charts
 
 ---
@@ -105,11 +105,11 @@ Validates the entire system and measures production readiness:
 
 **Evaluation-Centric**: Every claim is backed by structured metrics. Quality isn't subjective—it's scored on 8 dimensions against benchmarks.
 
-**Production-Ready**: By Phase 7, you know:
-- ✅ Your judge is trustworthy (calibrated against baselines)
-- ✅ Your data quality gap vs. professionals (measured quantitatively)
-- ✅ Exactly which prompts need work (pinpointed by failure analysis)
-- ✅ Your iteration strategy (data-driven, not guesswork)
+**What the pipeline tells you** by Phase 7:
+- Whether the judge meets its calibration target (currently it does not)
+- How the generated data scores next to a benchmark dataset
+- Which prompts and failure modes need work
+- Whether a prompt change made a measurable difference
 
 This is **how real MLOps teams operate**. Generate → Evaluate → Diagnose → Iterate.
 
@@ -117,30 +117,30 @@ This is **how real MLOps teams operate**. Generate → Evaluate → Diagnose →
 
 ## Key Results
 
-**Sample Benchmark Run (50 items)**:
-```json
-{
-  "total_samples": 50,
-  "quality_pass_rate": 86%,
-  "dimension_scores": {
-    "answer_coherence": 100%,
-    "step_actionability": 98%,
-    "safety_specificity": 94%,
-    "tip_usefulness": 92%
-  },
-  "judge_calibration": "well_calibrated"
-}
-```
+All numbers come from the saved runs in [`src/results/`](src/results/) and [`src/data/`](src/data/), with 50 samples per run.
 
-**Pattern Example**:
-```
-Failure Analysis reveals:
-  - Missing context ↔ Incomplete answer (0.72 correlation)
-  → Solution: Add explicit safety checklists to prompts
-  
-  - Electrical repair has 3× more failures
-  → Solution: Tighten electrical safety template
-```
+| Check | Target | Result | Status |
+|---|---|---|---|
+| Drop in failure rate after prompt correction | 80% or more | 8.3% (24% → 22%) | Not met |
+| Quality judge passes benchmark samples | 95% or more | 88% (44 of 50) | Not met |
+| Repeated questions (pass 2) | none set | 40% (30 unique of 50) | Needs work |
+
+| Failure mode | Pass 1 | Pass 2 |
+|---|---:|---:|
+| Incomplete answer | 10 | 8 |
+| Missing context | 9 | 7 |
+| Poor-quality tips | 3 | 4 |
+| Overcomplicated solution | 0 | 2 |
+| Safety violations | 0 | 0 |
+| Unrealistic tools | 0 | 0 |
+| **Samples that failed** | **12 of 50** | **11 of 50** |
+
+**What this shows:**
+- **The prompt fix had no measurable effect.** One fewer failure in 50 is within noise.
+- **The two judges conflict.** The quality judge passed every sample that the failure judge flagged, so they need checking against human labels.
+- **The judge settings weren't applied.** The line in `src/pipeline_core/llm.py` that sends the temperature is commented out, so the judges ran on the provider's defaults.
+
+**Next:** apply the judge settings, label samples by hand to measure judge agreement, and repeat both passes on the same unique questions.
 
 ---
 
@@ -165,7 +165,7 @@ export OPENROUTER_API_KEY=your_key
 export BRAINTRUST_API_KEY=your_key
 
 # Run the full pipeline
-python -m src.pipeline_core.orchestrator
+bash RUN_PIPELINE.sh 50 all   # edit the conda path and environment name in the script first
 
 # Or run individual phases
 python -m src.Phase_01_generation.run
@@ -184,9 +184,9 @@ src/
 ├── Phase_02_structural_validation/  # Schema + domain validation
 ├── Phase_03_failure_labeling/    # LLM judge, failure detection, pattern analysis
 ├── Phase_04_quality_evaluation/  # Quality dimension scoring
-├── Phase_05_failure_analysis/    # Root cause analysis
+├── Phase_05_failure_quality_analysis/ # Root cause analysis
 ├── Phase_06_prompt_correction/   # Iterative prompt refinement
-├── Phase_07_benchmark_comparison/  # Judge calibration & production readiness
+├── Phase_07_benchmark_comparison/  # Judge calibration & benchmark comparison
 └── pipeline_core/                # Shared orchestration, I/O, utilities
 
 data/
